@@ -1,0 +1,9583 @@
+{
+ "model": {
+  "repo": "Qwen/Qwen3-4B-GGUF",
+  "file": "Qwen3-4B-Q4_K_M.gguf",
+  "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+  "llama_cpp_python": "0.3.38",
+  "system": "You fill in tables from passages. Use only the passages. Reply with JSON only.",
+  "template": "Passages:\n\n\n\nTask: {question}\nAdd one row for each passage that matches, and leave out passages that do not match. Columns: name (copy the title in square brackets exactly), {column} ({label}). Give one short value per cell, years as four digits, and an empty string if the passage does not say. /no_think"
+ },
+ "outputs": [
+  {
+   "task": "album-coldplay",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Ghost Stories (Coldplay album)]",
+     "release_year": "2014",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[X&Y] X&Y is the third studio album by the British rock band Coldplay",
+     "release_year": "2005",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Parachutes (Coldplay album)]",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Everyday Life (Coldplay album)]",
+     "release_year": "2019",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Rush of Blood to the Head] A Rush of Blood to the Head is the second studio album by the British rock band Coldplay",
+     "release_year": "2002",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Head Full of Dreams] A Head Full of Dreams is the seventh studio album by British rock band Coldplay",
+     "release_year": "2015",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Music of the Spheres (Coldplay album)]",
+     "release_year": "2021",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Mylo Xyloto] Mylo Xyloto ( MY-loh ZY-lə-toh) is the fifth studio album by British rock band Coldplay",
+     "release_year": "2011",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Viva la Vida or Death and All His Friends] Viva la Vida or Death and All His Friends is the fourth studio album by the",
+     "release_year": "2008",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[New Adventures in Hi-Fi] New Adventures in Hi-Fi is the tenth studio album by the American alternative rock band R.E.M.",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[72 Seasons] 72 Seasons is the eleventh studio album by American heavy metal band Metallica",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[Collapse into Now] Collapse into Now is the fifteenth and final studio album by American alternative rock band R.E.M.",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Rush (Rush album)] Rush is the debut studio album by Canadian rock band Rush",
+     "release_year": "1974",
+     "label": "Moon Records"
+    },
+    {
+     "name": "[Songs of Innocence (U2 album)] Songs of Innocence is the thirteenth studio album by the Irish rock band U2",
+     "release_year": "2014",
+     "label": "Island"
+    },
+    {
+     "name": "[No Line on the Horizon] No Line on the Horizon is the twelfth studio album by Irish rock band U2",
+     "release_year": "2009",
+     "label": "Island"
+    },
+    {
+     "name": "[2112 (album)] 2112 (pronounced ",
+     "release_year": "1976",
+     "label": "Mercury Records"
+    },
+    {
+     "name": "[Come Taste the Band] Come Taste the Band is the tenth studio album by English rock band Deep Purple",
+     "release_year": "1975",
+     "label": "PolyGram"
+    },
+    {
+     "name": "[The Unforgettable Fire] The Unforgettable Fire is the fourth studio album by Irish rock band U2",
+     "release_year": "1984",
+     "label": "Island"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-coldplay",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Parachutes",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Everyday Life",
+     "release_year": "2019",
+     "label": "Parlophone"
+    },
+    {
+     "name": "X&Y",
+     "release_year": "2005",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Ghost Stories",
+     "release_year": "2014",
+     "label": "Parlophone"
+    },
+    {
+     "name": "A Head Full of Dreams",
+     "release_year": "2015",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Music of the Spheres",
+     "release_year": "2021",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Viva la Vida or Death and All His Friends",
+     "release_year": "2008",
+     "label": "Parlophone"
+    },
+    {
+     "name": "A Rush of Blood to the Head",
+     "release_year": "2002",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Parlophone"
+    },
+    {
+     "name": "The Unforgettable Fire",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "72 Seasons",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "Splat! (album)",
+     "release_year": "2026",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Black Ice (album)",
+     "release_year": "2008",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "The Miracle (album)",
+     "release_year": "1989",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "New Adventures in Hi-Fi",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Come Taste the Band",
+     "release_year": "1975",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Presence (album)",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Ummagumma",
+     "release_year": "1969",
+     "label": "Harvest Records"
+    },
+    {
+     "name": "Rush (Rush album)",
+     "release_year": "1974",
+     "label": "Moon Records"
+    },
+    {
+     "name": "72 Seasons",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "Splat! (album)",
+     "release_year": "2026",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Black Ice (album)",
+     "release_year": "2008",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "The Miracle (album)",
+     "release_year": "1989",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "New Adventures in Hi-Fi",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Come Taste the Band",
+     "release_year": "1975",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Presence (album)",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Ummagumma",
+     "release_year": "1969",
+     "label": "Harvest Records"
+    },
+    {
+     "name": "Rush (Rush album)",
+     "release_year": "1974",
+     "label": "Moon Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-coldplay",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Ghost Stories]",
+     "release_year": "2014",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[X&Y]",
+     "release_year": "2005",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Moon Music]",
+     "release_year": "2024",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Everyday Life (Coldplay album)]",
+     "release_year": "2019",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Rush of Blood to the Head]",
+     "release_year": "2002",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Parachutes (Coldplay album)]",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Mylo Xyloto]",
+     "release_year": "2011",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Music of the Spheres (Coldplay album)]",
+     "release_year": "2021",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Head Full of Dreams]",
+     "release_year": "2015",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Viva la Vida or Death and All His Friends]",
+     "release_year": "2008",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[The Cure (The Cure album)]",
+     "release_year": "2004",
+     "label": "Geffen Records"
+    },
+    {
+     "name": "[The Top (album)]",
+     "release_year": "1984",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[The Cosmos Rocks]",
+     "release_year": "2008",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[Rock or Bust]",
+     "release_year": "2014",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[Reveal (R.E.M. album)]",
+     "release_year": "2001",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Wild Mood Swings]",
+     "release_year": "1996",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[Murmur (album)]",
+     "release_year": "1983",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "[Faith (The Cure album)]",
+     "release_year": "1981",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[Sounds of the Universe]",
+     "release_year": "2009",
+     "label": "Mute Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-led-zeppelin",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[In Through the Out Door]",
+     "release_year": "1979",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Led Zeppelin IV]",
+     "release_year": "1971",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Led Zeppelin (album)]",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Coda (Led Zeppelin album)]",
+     "release_year": "1982",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Led Zeppelin II]",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Presence (album)]",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Physical Graffiti]",
+     "release_year": "1975",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Led Zeppelin III]",
+     "release_year": "1970",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Houses of the Holy]",
+     "release_year": "1973",
+     "label": "Atlantic Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-led-zeppelin",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Led Zeppelin",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "Led Zeppelin II",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "Led Zeppelin III",
+     "release_year": "1970",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "In Through the Out Door",
+     "release_year": "1979",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Physical Graffiti",
+     "release_year": "1975",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Coda",
+     "release_year": "1982",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Led Zeppelin IV",
+     "release_year": "1971",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "Houses of the Holy",
+     "release_year": "1973",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "Presence",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Led Zeppelin IV",
+     "release_year": "1971",
+     "label": "Atlantic Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-led-zeppelin",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Led Zeppelin IV]",
+     "release_year": "1971",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Led Zeppelin (album)]",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Led Zeppelin II]",
+     "release_year": "1969",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Houses of the Holy]",
+     "release_year": "1973",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Physical Graffiti]",
+     "release_year": "1975",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Led Zeppelin III]",
+     "release_year": "1970",
+     "label": "Atlantic Records"
+    },
+    {
+     "name": "[Presence (album)]",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[In Through the Out Door]",
+     "release_year": "1979",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Coda (Led Zeppelin album)]",
+     "release_year": "1982",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Delta Machine]",
+     "release_year": "",
+     "label": ""
+    },
+    {
+     "name": "[In Rainbows]",
+     "release_year": "2007",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[Hail to the Thief]",
+     "release_year": "2003",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Dehumanizer]",
+     "release_year": "1992",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "[Never Say Die!]",
+     "release_year": "1978",
+     "label": "Reprise Records"
+    },
+    {
+     "name": "[Machine Head (album)]",
+     "release_year": "1972",
+     "label": "Purple Records"
+    },
+    {
+     "name": "[Vol. 4 (Black Sabbath album)]",
+     "release_year": "1972",
+     "label": "Vertigo Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-metallica",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Hardwired... to Self-Destruct]",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[72 Seasons]",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[Death Magnetic]",
+     "release_year": "2008",
+     "label": "Warner Bros. Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1991",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Kill 'Em All]",
+     "release_year": "1983",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Ride the Lightning]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Load (album)]",
+     "release_year": "1996",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Reload (Metallica album)]",
+     "release_year": "1997",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Master of Puppets]",
+     "release_year": "1986",
+     "label": "Elektra Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-metallica",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Hardwired... to Self-Destruct]",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[72 Seasons]",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[Death Magnetic]",
+     "release_year": "2008",
+     "label": "Warner Bros. Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Kill 'Em All]",
+     "release_year": "1983",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[Load (album)]",
+     "release_year": "1996",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1991",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Reload (Metallica album)]",
+     "release_year": "1997",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Kill 'Em All]",
+     "release_year": "1983",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1991",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Reload (Metallica album)]",
+     "release_year": "1997",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1991",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-metallica",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Metallica (album)]",
+     "release_year": "1991",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Death Magnetic]",
+     "release_year": "2008",
+     "label": "Warner Bros. Records"
+    },
+    {
+     "name": "[Load (album)]",
+     "release_year": "1996",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Master of Puppets]",
+     "release_year": "1986",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Kill 'Em All]",
+     "release_year": "1983",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[Reload (Metallica album)]",
+     "release_year": "1997",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[72 Seasons]",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[Hardwired... to Self-Destruct]",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Vol. 4 (Black Sabbath album)]",
+     "release_year": "1972",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[Paranoid (album)]",
+     "release_year": "1970",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[Ride the Lightning]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[Never Say Die!]",
+     "release_year": "1978",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[2112 (album)]",
+     "release_year": "1976",
+     "label": "Mercury Records"
+    },
+    {
+     "name": "[Born Again (Black Sabbath album)]",
+     "release_year": "1983",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[Tyr (album)]",
+     "release_year": "1990",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "[The Final Frontier]",
+     "release_year": "2010",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Cross Purposes]",
+     "release_year": "1994",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[...And Justice for All (album)]",
+     "release_year": "1988",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Master of Puppets]",
+     "release_year": "1986",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Kill 'Em All]",
+     "release_year": "1983",
+     "label": "Megaforce Records"
+    },
+    {
+     "name": "[Reload (Metallica album)]",
+     "release_year": "1997",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[72 Seasons]",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[Hardwired... to Self-Destruct]",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[St. Anger]",
+     "release_year": "2003",
+     "label": "Elektra Records"
+    },
+    {
+     "name": "[Vol. 4 (Black Sabbath album)]",
+     "release_year": "1972",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[Paranoid (album)]",
+     "release_year": "1970",
+     "label": "Vertigo Records"
+    },
+    {
+     "name": "[Ride the Lightning]",
+     "release_year": "1984",
+     "label": "Megaforce Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-queen",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[The Works]",
+     "release_year": "1984",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[The Miracle]",
+     "release_year": "1989",
+     "label": "Parlophone and Capitol Records"
+    },
+    {
+     "name": "[The Cosmos Rocks]",
+     "release_year": "2008",
+     "label": "Capitol Records"
+    },
+    {
+     "name": "[A Night at the Opera]",
+     "release_year": "1975",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Queen II]",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Queen]",
+     "release_year": "1973",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[The Game]",
+     "release_year": "1980",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Made in Heaven]",
+     "release_year": "1995",
+     "label": "Parlophone Records"
+    },
+    {
+     "name": "[Innuendo]",
+     "release_year": "1991",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Hot Space]",
+     "release_year": "1982",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Jazz]",
+     "release_year": "1978",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[News of the World]",
+     "release_year": "1977",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[Sheer Heart Attack]",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[A Day at the Races]",
+     "release_year": "1976",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[A Kind of Magic]",
+     "release_year": "1986",
+     "label": "EMI Records"
+    },
+    {
+     "name": "[New Adventures in Hi-Fi]",
+     "release_year": "1996",
+     "label": "Warner Bros. Records"
+    },
+    {
+     "name": "[Collapse into Now]",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Songs of a Lost World]",
+     "release_year": "2024",
+     "label": "Fiction, Lost Music, Universal, Polydor, and Capitol Records"
+    },
+    {
+     "name": "[Come Taste the Band]",
+     "release_year": "1975",
+     "label": "Capitol Records"
+    },
+    {
+     "name": "[2112 (album)]",
+     "release_year": "1976",
+     "label": "Mercury Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-queen",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "The Miracle",
+     "release_year": "1989",
+     "label": "Parlophone and Capitol Records"
+    },
+    {
+     "name": "Innuendo",
+     "release_year": "1991",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Made in Heaven",
+     "release_year": "1995",
+     "label": "Parlophone Records"
+    },
+    {
+     "name": "Queen",
+     "release_year": "1973",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Queen II",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Sheer Heart Attack",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Jazz",
+     "release_year": "1978",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Hot Space",
+     "release_year": "1982",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Works",
+     "release_year": "1984",
+     "label": "Capitol Records"
+    },
+    {
+     "name": "A Night at the Opera",
+     "release_year": "1975",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Game",
+     "release_year": "1980",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Queen II",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Cosmos Rocks",
+     "release_year": "2008",
+     "label": "Capitol Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-queen",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "The Works",
+     "release_year": "1984",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Queen",
+     "release_year": "1973",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Made in Heaven",
+     "release_year": "1995",
+     "label": "Parlophone Records"
+    },
+    {
+     "name": "News of the World",
+     "release_year": "1977",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Game",
+     "release_year": "1980",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Jazz",
+     "release_year": "1978",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Innuendo",
+     "release_year": "1991",
+     "label": "Parlophone"
+    },
+    {
+     "name": "The Miracle",
+     "release_year": "1989",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Sheer Heart Attack",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Queen II",
+     "release_year": "1974",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Hot Space",
+     "release_year": "1982",
+     "label": "EMI Records"
+    },
+    {
+     "name": "A Night at the Opera",
+     "release_year": "1975",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Cosmos Rocks",
+     "release_year": "2008",
+     "label": "Capitol Records"
+    },
+    {
+     "name": "A Day at the Races",
+     "release_year": "1976",
+     "label": "EMI Records"
+    },
+    {
+     "name": "A Kind of Magic",
+     "release_year": "1986",
+     "label": "EMI Records"
+    },
+    {
+     "name": "The Top",
+     "release_year": "1984",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "The Cure",
+     "release_year": "2004",
+     "label": "Geffen Records"
+    },
+    {
+     "name": "Machine Head",
+     "release_year": "1972",
+     "label": "Purple Records"
+    },
+    {
+     "name": "Tyr",
+     "release_year": "1990",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "Cross Purposes",
+     "release_year": "1994",
+     "label": "I.R.S. Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-radiohead",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[The Bends]",
+     "release_year": "1995",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[In Rainbows]",
+     "release_year": "2007",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[Hail to the Thief]",
+     "release_year": "2003",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Moon Shaped Pool]",
+     "release_year": "2016",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[Pablo Honey]",
+     "release_year": "1993",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[The King of Limbs]",
+     "release_year": "2011",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[Amnesiac (album)]",
+     "release_year": "2001",
+     "label": "EMI"
+    },
+    {
+     "name": "[Kid A]",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[OK Computer]",
+     "release_year": "1997",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Collapse into Now]",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Rush (Rush album)]",
+     "release_year": "1974",
+     "label": "Moon Records"
+    },
+    {
+     "name": "[Hardwired... to Self-Destruct]",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "[2112 (album)]",
+     "release_year": "1976",
+     "label": "Mercury Records"
+    },
+    {
+     "name": "[Songs of a Lost World]",
+     "release_year": "2024",
+     "label": "Fiction, Lost Music, Universal, Polydor, and Capitol Records"
+    },
+    {
+     "name": "[No Line on the Horizon]",
+     "release_year": "2009",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Coda (Led Zeppelin album)]",
+     "release_year": "1982",
+     "label": "Capitol Records"
+    },
+    {
+     "name": "[New Adventures in Hi-Fi]",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Permanent Waves]",
+     "release_year": "1980",
+     "label": "Anthem Records"
+    },
+    {
+     "name": "[The Unforgettable Fire]",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Out of Time (album)]",
+     "release_year": "1991",
+     "label": "Warner Bros."
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-radiohead",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Pablo Honey",
+     "release_year": "1993",
+     "label": "Parlophone"
+    },
+    {
+     "name": "The Bends",
+     "release_year": "1995",
+     "label": "Parlophone"
+    },
+    {
+     "name": "OK Computer",
+     "release_year": "1997",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Kid A",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Amnesiac",
+     "release_year": "2001",
+     "label": "EMI"
+    },
+    {
+     "name": "The King of Limbs",
+     "release_year": "2011",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "In Rainbows",
+     "release_year": "2007",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "A Moon Shaped Pool",
+     "release_year": "2016",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "Hail to the Thief",
+     "release_year": "2003",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[The Unforgettable Fire]",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "Ummagumma",
+     "release_year": "1969",
+     "label": "Harvest Records"
+    },
+    {
+     "name": "Splat! (album)",
+     "release_year": "2026",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "72 Seasons",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Black Ice (album)",
+     "release_year": "2008",
+     "label": "Elektra"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-radiohead",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Hail to the Thief]",
+     "release_year": "2003",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Pablo Honey]",
+     "release_year": "1993",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[In Rainbows]",
+     "release_year": "2007",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[The Bends (album)]",
+     "release_year": "1995",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[A Moon Shaped Pool]",
+     "release_year": "2016",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[Kid A]",
+     "release_year": "2000",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Amnesiac (album)]",
+     "release_year": "2001",
+     "label": "EMI"
+    },
+    {
+     "name": "[The King of Limbs]",
+     "release_year": "2011",
+     "label": "XL Recordings"
+    },
+    {
+     "name": "[OK Computer]",
+     "release_year": "1997",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Feedback (EP)]",
+     "release_year": "",
+     "label": ""
+    },
+    {
+     "name": "[Out of Time (album)]",
+     "release_year": "1991",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[A Rush of Blood to the Head]",
+     "release_year": "2002",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Headless Cross (album)]",
+     "release_year": "1989",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "[2112 (album)]",
+     "release_year": "1976",
+     "label": "Mercury Records"
+    },
+    {
+     "name": "[Permanent Waves]",
+     "release_year": "1980",
+     "label": "Anthem Records"
+    },
+    {
+     "name": "[A Head Full of Dreams]",
+     "release_year": "2015",
+     "label": "Parlophone"
+    },
+    {
+     "name": "[Reveal (R.E.M. album)]",
+     "release_year": "2001",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Songs of a Lost World]",
+     "release_year": "2024",
+     "label": "Fiction"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-rem",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Reveal",
+     "release_year": "2001",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Automatic for the People",
+     "release_year": "1992",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Up",
+     "release_year": "1998",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Document",
+     "release_year": "1987",
+     "label": "I.R.S."
+    },
+    {
+     "name": "New Adventures in Hi-Fi",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Reckoning",
+     "release_year": "1984",
+     "label": "I.R.S."
+    },
+    {
+     "name": "Murmur",
+     "release_year": "1983",
+     "label": "I.R.S."
+    },
+    {
+     "name": "Green",
+     "release_year": "1988",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Accelerate",
+     "release_year": "2008",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Out of Time",
+     "release_year": "1991",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Monster",
+     "release_year": "1994",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Lifes Rich Pageant",
+     "release_year": "1986",
+     "label": "I.R.S."
+    },
+    {
+     "name": "Around the Sun",
+     "release_year": "2004",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Hardwired... to Self-Destruct",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "Black Ice",
+     "release_year": "2008",
+     "label": "Elektra"
+    },
+    {
+     "name": "Headless Cross",
+     "release_year": "1989",
+     "label": "I.R.S."
+    },
+    {
+     "name": "The Miracle",
+     "release_year": "1989",
+     "label": "Parlophone"
+    },
+    {
+     "name": "Songs of a Lost World",
+     "release_year": "2024",
+     "label": "Fiction, Lost Music, Universal, Polydor, and Capitol Records"
+    },
+    {
+     "name": "Songs of Innocence (U2 album)",
+     "release_year": "2014",
+     "label": "Island and Interscope Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-rem",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[New Adventures in Hi-Fi]",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Automatic for the People]",
+     "release_year": "1992",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Up (R.E.M. album)]",
+     "release_year": "1998",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Reveal (R.E.M. album)]",
+     "release_year": "2001",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Collapse into Now]",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Reckoning (R.E.M. album)]",
+     "release_year": "1984",
+     "label": "I.R.S."
+    },
+    {
+     "name": "[Document (album)]",
+     "release_year": "1987",
+     "label": "I.R.S."
+    },
+    {
+     "name": "[Lifes Rich Pageant]",
+     "release_year": "1986",
+     "label": "I.R.S."
+    },
+    {
+     "name": "[Accelerate (R.E.M. album)]",
+     "release_year": "2008",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Monster (R.E.M. album)]",
+     "release_year": "1994",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Green (R.E.M. album)]",
+     "release_year": "1988",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Around the Sun]",
+     "release_year": "2004",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Murmur (album)]",
+     "release_year": "1983",
+     "label": "I.R.S."
+    },
+    {
+     "name": "[Fables of the Reconstruction]",
+     "release_year": "1985",
+     "label": "I.R.S."
+    },
+    {
+     "name": "[Out of Time (album)]",
+     "release_year": "1991",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "[Come Taste the Band]",
+     "release_year": "1975",
+     "label": "Martin Birch"
+    },
+    {
+     "name": "[Ummagumma]",
+     "release_year": "1969",
+     "label": "Harvest Records"
+    },
+    {
+     "name": "[Bloodflowers]",
+     "release_year": "2000",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "[Presence (album)]",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "[Rush (R.E.M. album)]",
+     "release_year": "1974",
+     "label": "Moon Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-rem",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Reveal",
+     "release_year": "2001",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Document",
+     "release_year": "1987",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "Automatic for the People",
+     "release_year": "1992",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Murmur",
+     "release_year": "1983",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "Up",
+     "release_year": "1998",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Out of Time",
+     "release_year": "1991",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Green",
+     "release_year": "1988",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Collapse into Now",
+     "release_year": "2011",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Accelerate",
+     "release_year": "2008",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Reckoning",
+     "release_year": "1984",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "Monster",
+     "release_year": "1994",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "New Adventures in Hi-Fi",
+     "release_year": "1996",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Around the Sun",
+     "release_year": "2004",
+     "label": "Warner Bros."
+    },
+    {
+     "name": "Lifes Rich Pageant",
+     "release_year": "1986",
+     "label": "I.R.S. Records"
+    },
+    {
+     "name": "The Top",
+     "release_year": "1984",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "The Works",
+     "release_year": "1984",
+     "label": "EMI Records"
+    },
+    {
+     "name": "News of the World",
+     "release_year": "1977",
+     "label": "EMI Records"
+    },
+    {
+     "name": "Hardwired... to Self-Destruct",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-u2",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Songs of Innocence (U2 album)]",
+     "release_year": "2014",
+     "label": "Island and Interscope Records"
+    },
+    {
+     "name": "[No Line on the Horizon]",
+     "release_year": "2009",
+     "label": "Island Records"
+    },
+    {
+     "name": "[War (U2 album)]",
+     "release_year": "1983",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Pop (U2 album)]",
+     "release_year": "1997",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Songs of Experience (U2 album)]",
+     "release_year": "2017",
+     "label": "Island Records"
+    },
+    {
+     "name": "[The Unforgettable Fire]",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "[All That You Can't Leave Behind]",
+     "release_year": "2000",
+     "label": "Island Records"
+    },
+    {
+     "name": "[October (U2 album)]",
+     "release_year": "1981",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Zooropa]",
+     "release_year": "1993",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Boy (album)]",
+     "release_year": "1980",
+     "label": "Island Records"
+    },
+    {
+     "name": "[How to Dismantle an Atomic Bomb]",
+     "release_year": "2004",
+     "label": "Island Records"
+    },
+    {
+     "name": "[The Joshua Tree]",
+     "release_year": "1987",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Achtung Baby]",
+     "release_year": "1991",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Carnaval de Luz]",
+     "release_year": "2026",
+     "label": "Island Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-u2",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "War",
+     "release_year": "1983",
+     "label": "Island Records"
+    },
+    {
+     "name": "The Unforgettable Fire",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "No Line on the Horizon",
+     "release_year": "2009",
+     "label": "Island Records"
+    },
+    {
+     "name": "Songs of Innocence",
+     "release_year": "2014",
+     "label": "Island Records"
+    },
+    {
+     "name": "New Adventures in Hi-Fi",
+     "release_year": "1996",
+     "label": "Warner Bros. Records"
+    },
+    {
+     "name": "Come Taste the Band",
+     "release_year": "1975",
+     "label": "Island Records"
+    },
+    {
+     "name": "Songs of Experience",
+     "release_year": "2017",
+     "label": "Island Records"
+    },
+    {
+     "name": "Pop",
+     "release_year": "1997",
+     "label": "Island Records"
+    },
+    {
+     "name": "All That You Can't Leave Behind",
+     "release_year": "2000",
+     "label": "Island Records"
+    },
+    {
+     "name": "Bloodflowers",
+     "release_year": "2000",
+     "label": "Fiction Records"
+    },
+    {
+     "name": "Presence",
+     "release_year": "1976",
+     "label": "Swan Song Records"
+    },
+    {
+     "name": "Zooropa",
+     "release_year": "1993",
+     "label": "Island Records"
+    },
+    {
+     "name": "October",
+     "release_year": "1981",
+     "label": "Island Records"
+    },
+    {
+     "name": "Rush",
+     "release_year": "1974",
+     "label": "Moon Records"
+    },
+    {
+     "name": "Ummagumma",
+     "release_year": "1969",
+     "label": "Harvest Records"
+    },
+    {
+     "name": "Shot of Love",
+     "release_year": "1981",
+     "label": "Columbia Records"
+    },
+    {
+     "name": "Hardwired... to Self-Destruct",
+     "release_year": "2016",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "How to Dismantle an Atomic Bomb",
+     "release_year": "2004",
+     "label": "Island Records"
+    },
+    {
+     "name": "72 Seasons",
+     "release_year": "2023",
+     "label": "Blackened Recordings"
+    },
+    {
+     "name": "The Joshua Tree",
+     "release_year": "1987",
+     "label": "Island Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "album-u2",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Songs of Innocence (U2 album)]",
+     "release_year": "2014",
+     "label": "Island and Interscope Records"
+    },
+    {
+     "name": "[No Line on the Horizon]",
+     "release_year": "2009",
+     "label": "Island and Interscope Records"
+    },
+    {
+     "name": "[Pop (U2 album)]",
+     "release_year": "1997",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Songs of Experience (U2 album)]",
+     "release_year": "2017",
+     "label": "Island Records"
+    },
+    {
+     "name": "[War (U2 album)]",
+     "release_year": "1983",
+     "label": "Island Records"
+    },
+    {
+     "name": "[October (U2 album)]",
+     "release_year": "1981",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Boy (album)]",
+     "release_year": "1980",
+     "label": "Island Records"
+    },
+    {
+     "name": "[All That You Can't Leave Behind]",
+     "release_year": "2000",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Zooropa]",
+     "release_year": "1993",
+     "label": "Island Records"
+    },
+    {
+     "name": "[How to Dismantle an Atomic Bomb]",
+     "release_year": "2004",
+     "label": "Island Records"
+    },
+    {
+     "name": "[The Unforgettable Fire]",
+     "release_year": "1984",
+     "label": "Island Records"
+    },
+    {
+     "name": "[The Joshua Tree]",
+     "release_year": "1987",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Achtung Baby]",
+     "release_year": "1991",
+     "label": "Island Records"
+    },
+    {
+     "name": "[Carnaval de Luz]",
+     "release_year": "2026",
+     "label": "Island Records"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-asean",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Malaysia",
+     "capital": "Kuala Lumpur"
+    },
+    {
+     "name": "Thailand",
+     "capital": "Bangkok"
+    },
+    {
+     "name": "Vietnam",
+     "capital": "Hanoi"
+    },
+    {
+     "name": "Brunei",
+     "capital": "Bandar Seri Begawan"
+    },
+    {
+     "name": "Laos",
+     "capital": "Vientiane"
+    },
+    {
+     "name": "Cambodia",
+     "capital": "Phnom Penh"
+    },
+    {
+     "name": "Indonesia",
+     "capital": "Jakarta"
+    },
+    {
+     "name": "Philippines",
+     "capital": "Manila"
+    },
+    {
+     "name": "Myanmar",
+     "capital": "Naypyidaw"
+    },
+    {
+     "name": "Sri Lanka",
+     "capital": "Sri Jayawardenepura"
+    },
+    {
+     "name": "Maldives",
+     "capital": "Male"
+    },
+    {
+     "name": "Timor-Leste",
+     "capital": "Dili"
+    },
+    {
+     "name": "Singapore",
+     "capital": "Singapore"
+    },
+    {
+     "name": "Malaysia",
+     "capital": "Kuala Lumpur"
+    },
+    {
+     "name": "Thailand",
+     "capital": "Bangkok"
+    },
+    {
+     "name": "Vietnam",
+     "capital": "Hanoi"
+    },
+    {
+     "name": "Brunei",
+     "capital": "Bandar Seri Begawan"
+    },
+    {
+     "name": "Laos",
+     "capital": "Vientiane"
+    },
+    {
+     "name": "Cambodia",
+     "capital": "Phnom Penh"
+    },
+    {
+     "name": "Indonesia",
+     "capital": "Jakarta"
+    },
+    {
+     "name": "Philippines",
+     "capital": "Manila"
+    },
+    {
+     "name": "Myanmar",
+     "capital": "Naypyidaw"
+    },
+    {
+     "name": "Sri Lanka",
+     "capital": "Sri Jayawardenepura"
+    },
+    {
+     "name": "Maldives",
+     "capital": "Male"
+    },
+    {
+     "name": "Timor-Leste",
+     "capital": "Dili"
+    },
+    {
+     "name": "Singapore",
+     "capital": "Singapore"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-asean",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Malaysia",
+     "capital": "Kuala Lumpur"
+    },
+    {
+     "name": "Indonesia",
+     "capital": "Jakarta"
+    },
+    {
+     "name": "Thailand",
+     "capital": "Bangkok"
+    },
+    {
+     "name": "Vietnam",
+     "capital": "Hanoi"
+    },
+    {
+     "name": "Philippines",
+     "capital": "Manila"
+    },
+    {
+     "name": "Singapore",
+     "capital": "Singapore"
+    },
+    {
+     "name": "Brunei",
+     "capital": "Bandar Seri Begawan"
+    },
+    {
+     "name": "Myanmar",
+     "capital": "Naypyidaw"
+    },
+    {
+     "name": "Laos",
+     "capital": "Vientiane"
+    },
+    {
+     "name": "Cambodia",
+     "capital": "Phnom Penh"
+    },
+    {
+     "name": "Maldives",
+     "capital": "Male"
+    },
+    {
+     "name": "Timor-Leste",
+     "capital": "Dili"
+    },
+    {
+     "name": "Brunei",
+     "capital": "Bandar Seri Begawan"
+    },
+    {
+     "name": "Myanmar",
+     "capital": "Naypyidaw"
+    },
+    {
+     "name": "Laos",
+     "capital": "Vientiane"
+    },
+    {
+     "name": "Cambodia",
+     "capital": "Phnom Penh"
+    },
+    {
+     "name": "Maldives",
+     "capital": "Male"
+    },
+    {
+     "name": "Timor-Leste",
+     "capital": "Dili"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-asean",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Brunei",
+     "capital": "Bandar Seri Begawan"
+    },
+    {
+     "name": "Malaysia",
+     "capital": "Kuala Lumpur"
+    },
+    {
+     "name": "Thailand",
+     "capital": "Bangkok"
+    },
+    {
+     "name": "Myanmar",
+     "capital": "Naypyidaw"
+    },
+    {
+     "name": "Singapore",
+     "capital": "Singapore"
+    },
+    {
+     "name": "Laos",
+     "capital": "Vientiane"
+    },
+    {
+     "name": "Indonesia",
+     "capital": "Jakarta"
+    },
+    {
+     "name": "Vietnam",
+     "capital": "Hanoi"
+    },
+    {
+     "name": "Philippines",
+     "capital": "Manila"
+    },
+    {
+     "name": "Cambodia",
+     "capital": "Phnom Penh"
+    },
+    {
+     "name": "Timor-Leste",
+     "capital": "Dili"
+    },
+    {
+     "name": "Bangladesh",
+     "capital": "Dhaka"
+    },
+    {
+     "name": "China",
+     "capital": "Beijing"
+    },
+    {
+     "name": "Kuwait",
+     "capital": "Kuwait City"
+    },
+    {
+     "name": "Marshall Islands",
+     "capital": "Majuro"
+    },
+    {
+     "name": "Japan",
+     "capital": "Tokyo"
+    },
+    {
+     "name": "Kingdom of the Netherlands",
+     "capital": "The Netherlands"
+    },
+    {
+     "name": "Pakistan",
+     "capital": "Islamabad"
+    },
+    {
+     "name": "Turkmenistan",
+     "capital": "Ashgabat"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-landlocked-africa",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Eswatini",
+     "capital": "Mbabane"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "Ethiopia",
+     "capital": "Addis Ababa"
+    },
+    {
+     "name": "Mauritania",
+     "capital": "Nouakchott"
+    },
+    {
+     "name": "Mali",
+     "capital": "Bamako"
+    },
+    {
+     "name": "Gabon",
+     "capital": "Libreville"
+    },
+    {
+     "name": "Georgia (country)",
+     "capital": "Tbilisi"
+    },
+    {
+     "name": "Rwanda",
+     "capital": "Kigali"
+    },
+    {
+     "name": "Sudan",
+     "capital": "Khartoum"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-landlocked-africa",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Eswatini",
+     "capital": "Mbabane"
+    },
+    {
+     "name": "Benin",
+     "capital": "Porto-Novo"
+    },
+    {
+     "name": "Burkina Faso",
+     "capital": "Ouagadougou"
+    },
+    {
+     "name": "Central African Republic",
+     "capital": "Bangui"
+    },
+    {
+     "name": "Chad",
+     "capital": "N'Djamnara"
+    },
+    {
+     "name": "Comoros",
+     "capital": "Moussa"
+    },
+    {
+     "name": "Congo",
+     "capital": "Brazzaville"
+    },
+    {
+     "name": "Congo (Democratic Republic of the)",
+     "capital": "Kinshasa"
+    },
+    {
+     "name": "Eritrea",
+     "capital": "Asmara"
+    },
+    {
+     "name": "Ethiopia",
+     "capital": "Addis Ababa"
+    },
+    {
+     "name": "Gambia",
+     "capital": "Banjul"
+    },
+    {
+     "name": "Guinea",
+     "capital": "Conakry"
+    },
+    {
+     "name": "Guinea-Bissau",
+     "capital": "Bissau"
+    },
+    {
+     "name": "Kenya",
+     "capital": "Nairobi"
+    },
+    {
+     "name": "Lesotho",
+     "capital": "Maseru"
+    },
+    {
+     "name": "Liberia",
+     "capital": "Monrovia"
+    },
+    {
+     "name": "Madagascar",
+     "capital": "Antananarivo"
+    },
+    {
+     "name": "Malawi",
+     "capital": "Lilongwe"
+    },
+    {
+     "name": "Mali",
+     "capital": "Bamako"
+    },
+    {
+     "name": "Mauritania",
+     "capital": "Nouakchott"
+    },
+    {
+     "name": "Mozambique",
+     "capital": "Maputo"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "Niger",
+     "capital": "Niamey"
+    },
+    {
+     "name": "Sao Tome and Principe",
+     "capital": "São Tomé"
+    },
+    {
+     "name": "Senegal",
+     "capital": "Dakar"
+    },
+    {
+     "name": "Sierra Leone",
+     "capital": "Freetown"
+    },
+    {
+     "name": "Somalia",
+     "capital": "Mogadishu"
+    },
+    {
+     "name": "South Africa",
+     "capital": "Pretoria"
+    },
+    {
+     "name": "Togo",
+     "capital": "Lomé"
+    },
+    {
+     "name": "Uganda",
+     "capital": "Kampala"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-landlocked-africa",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Niger",
+     "capital": "Niamey"
+    },
+    {
+     "name": "Central African Republic",
+     "capital": "Bangui"
+    },
+    {
+     "name": "Uganda",
+     "capital": "Kampala"
+    },
+    {
+     "name": "Burundi",
+     "capital": "Bujumbura"
+    },
+    {
+     "name": "Comoros",
+     "capital": "Antananarasana"
+    },
+    {
+     "name": "Sudan",
+     "capital": "Khartoum"
+    },
+    {
+     "name": "South Sudan",
+     "capital": "Juba"
+    },
+    {
+     "name": "Tanzania",
+     "capital": "Dodoma"
+    },
+    {
+     "name": "Madagascar",
+     "capital": "Antananarivo"
+    },
+    {
+     "name": "Mauritania",
+     "capital": "Nouakchott"
+    },
+    {
+     "name": "Chad",
+     "capital": "N'Djamena"
+    },
+    {
+     "name": "Congo",
+     "capital": "Brazzaville"
+    },
+    {
+     "name": "Djibouti",
+     "capital": "Djibouti"
+    },
+    {
+     "name": "Eritrea",
+     "capital": "Asmara"
+    },
+    {
+     "name": "Gambia",
+     "capital": "Banjul"
+    },
+    {
+     "name": "Guinea",
+     "capital": "Conakry"
+    },
+    {
+     "name": "Guinea-Bissau",
+     "capital": "Bissau"
+    },
+    {
+     "name": "Liberia",
+     "capital": "Monrovia"
+    },
+    {
+     "name": "Malawi",
+     "capital": "Lilongwe"
+    },
+    {
+     "name": "Mali",
+     "capital": "Bamako"
+    },
+    {
+     "name": "Mauritius",
+     "capital": "Port Louis"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "Somalia",
+     "capital": "Mogadishu"
+    },
+    {
+     "name": "Togo",
+     "capital": "Lomé"
+    },
+    {
+     "name": "Zambia",
+     "capital": "Lusaka"
+    },
+    {
+     "name": "Zimbabwe",
+     "capital": "Harare"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-sadc",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Zimbabwe",
+     "capital": "Harare"
+    },
+    {
+     "name": "Botswana",
+     "capital": "Gaborone"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "South Africa",
+     "capital": "Pretoria"
+    },
+    {
+     "name": "Lesotho",
+     "capital": "Maseru"
+    },
+    {
+     "name": "Eswatini",
+     "capital": "Mbabane"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-sadc",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Zimbabwe",
+     "capital": "Harare"
+    },
+    {
+     "name": "Botswana",
+     "capital": "Gaborone"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "South Africa",
+     "capital": "Cape Town"
+    },
+    {
+     "name": "Lesotho",
+     "capital": "Maseru"
+    },
+    {
+     "name": "Eswatini",
+     "capital": "Mbabane"
+    },
+    {
+     "name": "Zambia",
+     "capital": "Lusaka"
+    },
+    {
+     "name": "Madagascar",
+     "capital": "Antananarivo"
+    },
+    {
+     "name": "Mozambique",
+     "capital": "Maputo"
+    },
+    {
+     "name": "Comoros",
+     "capital": "Moroni"
+    },
+    {
+     "name": "Seychelles",
+     "capital": "Victoria"
+    },
+    {
+     "name": "Djibouti",
+     "capital": "Djibouti"
+    },
+    {
+     "name": "Tanzania",
+     "capital": "Dodoma"
+    },
+    {
+     "name": "Rwanda",
+     "capital": "Kigali"
+    },
+    {
+     "name": "Angola",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "Ghana",
+     "capital": "Accra"
+    },
+    {
+     "name": "Togo",
+     "capital": "Lomé"
+    },
+    {
+     "name": "Nigeria",
+     "capital": "Abuja"
+    },
+    {
+     "name": "Cape Verde",
+     "capital": "Praia"
+    },
+    {
+     "name": "Gambia",
+     "capital": "Banjul"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-sadc",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "South Africa",
+     "capital": "Pretoria"
+    },
+    {
+     "name": "Namibia",
+     "capital": "Windhoek"
+    },
+    {
+     "name": "Botswana",
+     "capital": "Gaborone"
+    },
+    {
+     "name": "Zambia",
+     "capital": "Lusaka"
+    },
+    {
+     "name": "Zimbabwe",
+     "capital": "Harare"
+    },
+    {
+     "name": "Lesotho",
+     "capital": "Maseru"
+    },
+    {
+     "name": "Eswatini",
+     "capital": "Mbabane"
+    },
+    {
+     "name": "Madagascar",
+     "capital": "Antananarivo"
+    },
+    {
+     "name": "Comoros",
+     "capital": "Moussala"
+    },
+    {
+     "name": "Mozambique",
+     "capital": "Maputo"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-south-america",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Argentina",
+     "capital": "Buenos"
+    },
+    {
+     "name": "Colombia",
+     "capital": "Bogotá"
+    },
+    {
+     "name": "Peru",
+     "capital": "Lima"
+    },
+    {
+     "name": "Brazil",
+     "capital": "Brasília"
+    },
+    {
+     "name": "Chile",
+     "capital": "Santiago"
+    },
+    {
+     "name": "Paraguay",
+     "capital": "Asunción"
+    },
+    {
+     "name": "Uruguay",
+     "capital": "Montevideo"
+    },
+    {
+     "name": "Venezuela",
+     "capital": "Caracas"
+    },
+    {
+     "name": "Ecuador",
+     "capital": "Quito"
+    },
+    {
+     "name": "Guyana",
+     "capital": "Georgetown"
+    },
+    {
+     "name": "Suriname",
+     "capital": "Paramaribo"
+    },
+    {
+     "name": "Bolivia",
+     "capital": "Sucre"
+    },
+    {
+     "name": "Panama",
+     "capital": "Panama City"
+    },
+    {
+     "name": "Nicaragua",
+     "capital": "Managua"
+    },
+    {
+     "name": "Cuba",
+     "capital": "Havana"
+    },
+    {
+     "name": "Haiti",
+     "capital": "Port-au-Prince"
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "capital": "Port of Spain"
+    },
+    {
+     "name": "Guyana",
+     "capital": "Georgetown"
+    },
+    {
+     "name": "Suriname",
+     "capital": "Paramaribo"
+    },
+    {
+     "name": "Bolivia",
+     "capital": "Sucre"
+    },
+    {
+     "name": "Panama",
+     "capital": "Panama City"
+    },
+    {
+     "name": "Chile",
+     "capital": "Santiago"
+    },
+    {
+     "name": "Paraguay",
+     "capital": "Asunción"
+    },
+    {
+     "name": "Uruguay",
+     "capital": "Montevideo"
+    },
+    {
+     "name": "Peru",
+     "capital": "Lima"
+    },
+    {
+     "name": "Colombia",
+     "capital": "Bogotá"
+    },
+    {
+     "name": "Argentina",
+     "capital": "Buenos"
+    },
+    {
+     "name": "Brazil",
+     "capital": "Brasília"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-south-america",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Argentina",
+     "capital": "Buenos"
+    },
+    {
+     "name": "Brazil",
+     "capital": "Brasília"
+    },
+    {
+     "name": "Colombia",
+     "capital": "Bogotá"
+    },
+    {
+     "name": "Peru",
+     "capital": "Lima"
+    },
+    {
+     "name": "Chile",
+     "capital": "Santiago"
+    },
+    {
+     "name": "Paraguay",
+     "capital": "Asunción"
+    },
+    {
+     "name": "Ecuador",
+     "capital": "Quito"
+    },
+    {
+     "name": "Guyana",
+     "capital": "Georgetown"
+    },
+    {
+     "name": "Suriname",
+     "capital": "Paramaribo"
+    },
+    {
+     "name": "Venezuela",
+     "capital": "Caracas"
+    },
+    {
+     "name": "Bolivia",
+     "capital": "La Paz"
+    },
+    {
+     "name": "Uruguay",
+     "capital": "Montevideo"
+    },
+    {
+     "name": "Panama",
+     "capital": "Panama City"
+    },
+    {
+     "name": "Nicaragua",
+     "capital": "Managua"
+    },
+    {
+     "name": "Honduras",
+     "capital": "Tegucigalpa"
+    },
+    {
+     "name": "Cuba",
+     "capital": "Havana"
+    },
+    {
+     "name": "Costa Rica",
+     "capital": "San José"
+    },
+    {
+     "name": "Mexico",
+     "capital": "Mexico City"
+    },
+    {
+     "name": "Guyana",
+     "capital": "Georgetown"
+    },
+    {
+     "name": "Suriname",
+     "capital": "Paramaribo"
+    },
+    {
+     "name": "Venezuela",
+     "capital": "Caracas"
+    },
+    {
+     "name": "Bolivia",
+     "capital": "La Paz"
+    },
+    {
+     "name": "Uruguay",
+     "capital": "Montevideo"
+    },
+    {
+     "name": "Panama",
+     "capital": "Panama City"
+    },
+    {
+     "name": "Nicaragua",
+     "capital": "Managua"
+    },
+    {
+     "name": "Honduras",
+     "capital": "Tegucigalpa"
+    },
+    {
+     "name": "Cuba",
+     "capital": "Havana"
+    },
+    {
+     "name": "Costa Rica",
+     "capital": "San José"
+    },
+    {
+     "name": "Mexico",
+     "capital": "Mexico City"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "country-south-america",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Uruguay",
+     "capital": "Montevideo"
+    },
+    {
+     "name": "Argentina",
+     "capital": "Buenos Aires"
+    },
+    {
+     "name": "Paraguay",
+     "capital": "Asunción"
+    },
+    {
+     "name": "Bolivia",
+     "capital": "Sucre"
+    },
+    {
+     "name": "Brazil",
+     "capital": "Brasília"
+    },
+    {
+     "name": "Chile",
+     "capital": "Santiago"
+    },
+    {
+     "name": "Peru",
+     "capital": "Lima"
+    },
+    {
+     "name": "Ecuador",
+     "capital": "Quito"
+    },
+    {
+     "name": "Colombia",
+     "capital": "Bogotá"
+    },
+    {
+     "name": "Panama",
+     "capital": "Panama City"
+    },
+    {
+     "name": "Suriname",
+     "capital": "Paramaribo"
+    },
+    {
+     "name": "Venezuela",
+     "capital": "Caracas"
+    },
+    {
+     "name": "South Africa",
+     "capital": "Pretoria"
+    },
+    {
+     "name": "Guyana",
+     "capital": "Georgetown"
+    },
+    {
+     "name": "Costa Rica",
+     "capital": "San José"
+    },
+    {
+     "name": "Honduras",
+     "capital": "Tegucigalpa"
+    },
+    {
+     "name": "Nicaragua",
+     "capital": "Managua"
+    },
+    {
+     "name": "Haiti",
+     "capital": "Port-au-Prince"
+    },
+    {
+     "name": "Guatemala",
+     "capital": "Guatemala City"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-actinide",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Actinium",
+     "symbol": "Ac",
+     "atomic_number": "89"
+    },
+    {
+     "name": "Neptunium",
+     "symbol": "Np",
+     "atomic_number": "93"
+    },
+    {
+     "name": "Protactinium",
+     "symbol": "Pa",
+     "atomic_number": "91"
+    },
+    {
+     "name": "Americium",
+     "symbol": "Am",
+     "atomic_number": "95"
+    },
+    {
+     "name": "Plutonium",
+     "symbol": "Pu",
+     "atomic_number": "94"
+    },
+    {
+     "name": "Uranium",
+     "symbol": "U",
+     "atomic_number": "92"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Bismuth",
+     "symbol": "Bi",
+     "atomic_number": "83"
+    },
+    {
+     "name": "Einsteinium",
+     "symbol": "Es",
+     "atomic_number": "99"
+    },
+    {
+     "name": "Calmium",
+     "symbol": "Cf",
+     "atomic_number": "98"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Nobelium",
+     "symbol": "No",
+     "atomic_number": "102"
+    },
+    {
+     "name": "Seaborgium",
+     "symbol": "Sg",
+     "atomic_number": "106"
+    },
+    {
+     "name": "Darmstadtium",
+     "symbol": "Ds",
+     "atomic_number": "110"
+    },
+    {
+     "name": "Berkelium",
+     "symbol": "Bk",
+     "atomic_number": "97"
+    },
+    {
+     "name": "Lawrencium",
+     "symbol": "Lr",
+     "atomic_number": "103"
+    },
+    {
+     "name": "Strontium",
+     "symbol": "Sr",
+     "atomic_number": "38"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-actinide",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Actinium",
+     "symbol": "Ac",
+     "atomic_number": "89"
+    },
+    {
+     "name": "Lawrencium",
+     "symbol": "Lr",
+     "atomic_number": "103"
+    },
+    {
+     "name": "Americium",
+     "symbol": "Am",
+     "atomic_number": "95"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Bismuth",
+     "symbol": "Bi",
+     "atomic_number": "83"
+    },
+    {
+     "name": "Berkelium",
+     "symbol": "Bk",
+     "atomic_number": "97"
+    },
+    {
+     "name": "Nobelium",
+     "symbol": "No",
+     "atomic_number": "102"
+    },
+    {
+     "name": "Neptunium",
+     "symbol": "Np",
+     "atomic_number": "93"
+    },
+    {
+     "name": "Einsteinium",
+     "symbol": "Es",
+     "atomic_number": "99"
+    },
+    {
+     "name": "Californium",
+     "symbol": "Cf",
+     "atomic_number": "98"
+    },
+    {
+     "name": "Francium",
+     "symbol": "Fr",
+     "atomic_number": "87"
+    },
+    {
+     "name": "Iron",
+     "symbol": "Fe",
+     "atomic_number": "26"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    },
+    {
+     "name": "Darmstadtium",
+     "symbol": "Ds",
+     "atomic_number": "110"
+    },
+    {
+     "name": "Plutonium",
+     "symbol": "Pu",
+     "atomic_number": "94"
+    },
+    {
+     "name": "Strontium",
+     "symbol": "Sr",
+     "atomic_number": "38"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Titanium",
+     "symbol": "Ti",
+     "atomic_number": "22"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-actinide",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Actinium",
+     "symbol": "Ac",
+     "atomic_number": "89"
+    },
+    {
+     "name": "Protactinium",
+     "symbol": "Pa",
+     "atomic_number": "91"
+    },
+    {
+     "name": "Uranium",
+     "symbol": "U",
+     "atomic_number": "92"
+    },
+    {
+     "name": "Neptunium",
+     "symbol": "Np",
+     "atomic_number": "93"
+    },
+    {
+     "name": "Plutonium",
+     "symbol": "Pu",
+     "atomic_number": "94"
+    },
+    {
+     "name": "Americium",
+     "symbol": "Am",
+     "atomic_number": "95"
+    },
+    {
+     "name": "Curium",
+     "symbol": "Cm",
+     "atomic_number": "96"
+    },
+    {
+     "name": "Berkelium",
+     "symbol": "Bk",
+     "atomic_number": "97"
+    },
+    {
+     "name": "Californium",
+     "symbol": "Cf",
+     "atomic_number": "98"
+    },
+    {
+     "name": "Einsteinium",
+     "symbol": "Es",
+     "atomic_number": "99"
+    },
+    {
+     "name": "Fermium",
+     "symbol": "Fm",
+     "atomic_number": "100"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Nobelium",
+     "symbol": "No",
+     "atomic_number": "102"
+    },
+    {
+     "name": "Lawrencium",
+     "symbol": "Lr",
+     "atomic_number": "103"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-lanthanide",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Lanthanum",
+     "symbol": "La",
+     "atomic_number": "57"
+    },
+    {
+     "name": "Lutetium",
+     "symbol": "Lu",
+     "atomic_number": "71"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    },
+    {
+     "name": "Cerium",
+     "symbol": "Ce",
+     "atomic_number": "58"
+    },
+    {
+     "name": "Holmium",
+     "symbol": "Ho",
+     "atomic_number": "67"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Ytterbium",
+     "symbol": "Yb",
+     "atomic_number": "70"
+    },
+    {
+     "name": "Dysprosium",
+     "symbol": "Dy",
+     "atomic_number": "66"
+    },
+    {
+     "name": "Thulium",
+     "symbol": "Tm",
+     "atomic_number": "69"
+    },
+    {
+     "name": "Terbium",
+     "symbol": "Tb",
+     "atomic_number": "65"
+    },
+    {
+     "name": "Samarium",
+     "symbol": "Sm",
+     "atomic_number": "62"
+    },
+    {
+     "name": "Terbium",
+     "symbol": "Tb",
+     "atomic_number": "65"
+    },
+    {
+     "name": "Samarium",
+     "symbol": "Sm",
+     "atomic_number": "62"
+    },
+    {
+     "name": "Europium",
+     "symbol": "Eu",
+     "atomic_number": "63"
+    },
+    {
+     "name": "Dysprosium",
+     "symbol": "Dy",
+     "atomic_number": "66"
+    },
+    {
+     "name": "Ytterbium",
+     "symbol": "Yb",
+     "atomic_number": "70"
+    },
+    {
+     "name": "Holmium",
+     "symbol": "Ho",
+     "atomic_number": "67"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    },
+    {
+     "name": "Cerium",
+     "symbol": "Ce",
+     "atomic_number": "58"
+    },
+    {
+     "name": "Lanthanum",
+     "symbol": "La",
+     "atomic_number": "57"
+    },
+    {
+     "name": "Lutetium",
+     "symbol": "Lu",
+     "atomic_number": "71"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-lanthanide",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Lanthanum",
+     "symbol": "La",
+     "atomic_number": "57"
+    },
+    {
+     "name": "Lutetium",
+     "symbol": "Lu",
+     "atomic_number": "71"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    },
+    {
+     "name": "Cerium",
+     "symbol": "Ce",
+     "atomic_number": "58"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Samarium",
+     "symbol": "Sm",
+     "atomic_number": "62"
+    },
+    {
+     "name": "Dysprosium",
+     "symbol": "Dy",
+     "atomic_number": "66"
+    },
+    {
+     "name": "Thulium",
+     "symbol": "Tm",
+     "atomic_number": "69"
+    },
+    {
+     "name": "Holmium",
+     "symbol": "Ho",
+     "atomic_number": "67"
+    },
+    {
+     "name": "Terbium",
+     "symbol": "Tb",
+     "atomic_number": "65"
+    },
+    {
+     "name": "Ytterbium",
+     "symbol": "Yb",
+     "atomic_number": "70"
+    },
+    {
+     "name": "Yttrium",
+     "symbol": "Y",
+     "atomic_number": "39"
+    },
+    {
+     "name": "Titanium",
+     "symbol": "Ti",
+     "atomic_number": "22"
+    },
+    {
+     "name": "Strontium",
+     "symbol": "Sr",
+     "atomic_number": "38"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-lanthanide",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Lanthanum",
+     "symbol": "La",
+     "atomic_number": "57"
+    },
+    {
+     "name": "Lutetium",
+     "symbol": "Lu",
+     "atomic_number": "71"
+    },
+    {
+     "name": "Holmium",
+     "symbol": "Ho",
+     "atomic_number": "67"
+    },
+    {
+     "name": "Europium",
+     "symbol": "Eu",
+     "atomic_number": "63"
+    },
+    {
+     "name": "Praseodymium",
+     "symbol": "Pr",
+     "atomic_number": "59"
+    },
+    {
+     "name": "Caesium",
+     "symbol": "Cs",
+     "atomic_number": "55"
+    },
+    {
+     "name": "Darmstadtium",
+     "symbol": "Ds",
+     "atomic_number": "110"
+    },
+    {
+     "name": "Gallium",
+     "symbol": "Ga",
+     "atomic_number": "31"
+    },
+    {
+     "name": "Cerium",
+     "symbol": "Ce",
+     "atomic_number": "58"
+    },
+    {
+     "name": "Technetium",
+     "symbol": "Tc",
+     "atomic_number": "43"
+    },
+    {
+     "name": "Bismuth",
+     "symbol": "Bi",
+     "atomic_number": "83"
+    },
+    {
+     "name": "Promethium",
+     "symbol": "Pm",
+     "atomic_number": "61"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Arsenic",
+     "symbol": "As",
+     "atomic_number": "33"
+    },
+    {
+     "name": "Ytterbium",
+     "symbol": "Yb",
+     "atomic_number": "70"
+    },
+    {
+     "name": "Molybdenum",
+     "symbol": "Mo",
+     "atomic_number": "42"
+    },
+    {
+     "name": "Seaborgium",
+     "symbol": "Sg",
+     "atomic_number": "106"
+    },
+    {
+     "name": "Californium",
+     "symbol": "Cf",
+     "atomic_number": "98"
+    },
+    {
+     "name": "Uranium",
+     "symbol": "U",
+     "atomic_number": "92"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-4",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Rutherfordium",
+     "symbol": "Rf",
+     "atomic_number": "104"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Strontium",
+     "symbol": "Sr",
+     "atomic_number": "38"
+    },
+    {
+     "name": "Carbon",
+     "symbol": "C",
+     "atomic_number": "6"
+    },
+    {
+     "name": "Beryllium",
+     "symbol": "Be",
+     "atomic_number": "4"
+    },
+    {
+     "name": "Iron",
+     "symbol": "Fe",
+     "atomic_number": "26"
+    },
+    {
+     "name": "Technetium",
+     "symbol": "Tc",
+     "atomic_number": "43"
+    },
+    {
+     "name": "Rhenium",
+     "symbol": "Re",
+     "atomic_number": "75"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-4",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Rutherfordium",
+     "symbol": "Rf",
+     "atomic_number": "104"
+    },
+    {
+     "name": "Bohrium",
+     "symbol": "Bh",
+     "atomic_number": "107"
+    },
+    {
+     "name": "Darmstadtium",
+     "symbol": "Ds",
+     "atomic_number": "110"
+    },
+    {
+     "name": "Hassium",
+     "symbol": "Hs",
+     "atomic_number": "108"
+    },
+    {
+     "name": "Nihonium",
+     "symbol": "Nh",
+     "atomic_number": "113"
+    },
+    {
+     "name": "Oganesson",
+     "symbol": "Og",
+     "atomic_number": "118"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-4",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Rutherfordium",
+     "symbol": "Rf",
+     "atomic_number": "104"
+    },
+    {
+     "name": "Uranium",
+     "symbol": "U",
+     "atomic_number": "92"
+    },
+    {
+     "name": "Carbon",
+     "symbol": "C",
+     "atomic_number": "6"
+    },
+    {
+     "name": "Cadmium",
+     "symbol": "Cd",
+     "atomic_number": "48"
+    },
+    {
+     "name": "Platinum",
+     "symbol": "Pt",
+     "atomic_number": "78"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Strontium",
+     "symbol": "Sr",
+     "atomic_number": "38"
+    },
+    {
+     "name": "Iron",
+     "symbol": "Fe",
+     "atomic_number": "26"
+    },
+    {
+     "name": "Caesium",
+     "symbol": "Cs",
+     "atomic_number": "55"
+    },
+    {
+     "name": "Protactinium",
+     "symbol": "Pa",
+     "atomic_number": "91"
+    },
+    {
+     "name": "Gold",
+     "symbol": "Au",
+     "atomic_number": "79"
+    },
+    {
+     "name": "Hassium",
+     "symbol": "Hs",
+     "atomic_number": "108"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Bohrium",
+     "symbol": "Bh",
+     "atomic_number": "107"
+    },
+    {
+     "name": "Rhenium",
+     "symbol": "Re",
+     "atomic_number": "75"
+    },
+    {
+     "name": "Astatine",
+     "symbol": "At",
+     "atomic_number": "85"
+    },
+    {
+     "name": "Seaborgium",
+     "symbol": "Sg",
+     "atomic_number": "106"
+    },
+    {
+     "name": "Oxygen",
+     "symbol": "O",
+     "atomic_number": "8"
+    },
+    {
+     "name": "Copernicium",
+     "symbol": "Cn",
+     "atomic_number": "112"
+    },
+    {
+     "name": "Calcium",
+     "symbol": "Ca",
+     "atomic_number": "20"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-5",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Rutherfordium",
+     "symbol": "Rf",
+     "atomic_number": "104"
+    },
+    {
+     "name": "Bohrium",
+     "symbol": "Bh",
+     "atomic_number": "107"
+    },
+    {
+     "name": "Seaborgium",
+     "symbol": "Sg",
+     "atomic_number": "106"
+    },
+    {
+     "name": "Hassium",
+     "symbol": "Hs",
+     "atomic_number": "108"
+    },
+    {
+     "name": "Darmstadtium",
+     "symbol": "Ds",
+     "atomic_number": "110"
+    },
+    {
+     "name": "Meitnerium",
+     "symbol": "Mt",
+     "atomic_number": "109"
+    },
+    {
+     "name": "Fermium",
+     "symbol": "Fm",
+     "atomic_number": "100"
+    },
+    {
+     "name": "Cadmium",
+     "symbol": "Cd",
+     "atomic_number": "48"
+    },
+    {
+     "name": "Tennessine",
+     "symbol": "Ts",
+     "atomic_number": "117"
+    },
+    {
+     "name": "Nitrogen",
+     "symbol": "N",
+     "atomic_number": "7"
+    },
+    {
+     "name": "Gold",
+     "symbol": "Au",
+     "atomic_number": "79"
+    },
+    {
+     "name": "Rhenium",
+     "symbol": "Re",
+     "atomic_number": "75"
+    },
+    {
+     "name": "Iron",
+     "symbol": "Fe",
+     "atomic_number": "26"
+    },
+    {
+     "name": "Technetium",
+     "symbol": "Tc",
+     "atomic_number": "43"
+    },
+    {
+     "name": "Germanium",
+     "symbol": "Ge",
+     "atomic_number": "32"
+    },
+    {
+     "name": "Bismuth",
+     "symbol": "Bi",
+     "atomic_number": "83"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-5",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Tungsten",
+     "symbol": "W",
+     "atomic_number": "76"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "element-period-5",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Uranium",
+     "symbol": "U",
+     "atomic_number": "92"
+    },
+    {
+     "name": "Rutherfordium",
+     "symbol": "Rf",
+     "atomic_number": "104"
+    },
+    {
+     "name": "Carbon",
+     "symbol": "C",
+     "atomic_number": "6"
+    },
+    {
+     "name": "Cadmium",
+     "symbol": "Cd",
+     "atomic_number": "48"
+    },
+    {
+     "name": "Platinum",
+     "symbol": "Pt",
+     "atomic_number": "78"
+    },
+    {
+     "name": "Iron",
+     "symbol": "Fe",
+     "atomic_number": "26"
+    },
+    {
+     "name": "Calcium",
+     "symbol": "Ca",
+     "atomic_number": "20"
+    },
+    {
+     "name": "Caesium",
+     "symbol": "Cs",
+     "atomic_number": "55"
+    },
+    {
+     "name": "Neodymium",
+     "symbol": "Nd",
+     "atomic_number": "60"
+    },
+    {
+     "name": "Mendelevium",
+     "symbol": "Md",
+     "atomic_number": "101"
+    },
+    {
+     "name": "Rhenium",
+     "symbol": "Re",
+     "atomic_number": "75"
+    },
+    {
+     "name": "Protactinium",
+     "symbol": "Pa",
+     "atomic_number": "91"
+    },
+    {
+     "name": "Francium",
+     "symbol": "Fr",
+     "atomic_number": "87"
+    },
+    {
+     "name": "Gold",
+     "symbol": "Au",
+     "atomic_number": "79"
+    },
+    {
+     "name": "Bohrium",
+     "symbol": "Bh",
+     "atomic_number": "107"
+    },
+    {
+     "name": "Fluorine",
+     "symbol": "F",
+     "atomic_number": "9"
+    },
+    {
+     "name": "Barium",
+     "symbol": "Ba",
+     "atomic_number": "56"
+    },
+    {
+     "name": "Fermium",
+     "symbol": "Fm",
+     "atomic_number": "100"
+    },
+    {
+     "name": "Germanium",
+     "symbol": "Ge",
+     "atomic_number": "32"
+    },
+    {
+     "name": "Seaborgium",
+     "symbol": "Sg",
+     "atomic_number": "106"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Andrei Rublev (film)",
+     "release_year": "1966",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Nostalghia",
+     "release_year": "1983",
+     "lead_actor": "Oleg Yankovsky"
+    },
+    {
+     "name": "Ivan's Childhood",
+     "release_year": "1962",
+     "lead_actor": "Nikolai Burlyayev"
+    },
+    {
+     "name": "The Killers (1956 film)",
+     "release_year": "1956",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Voyage in Time",
+     "release_year": "1995",
+     "lead_actor": "Tarkovsky"
+    },
+    {
+     "name": "Mirror (1975 film)",
+     "release_year": "1975",
+     "lead_actor": "Margarita Terekhova"
+    },
+    {
+     "name": "Solaris (1972 film)",
+     "release_year": "1972",
+     "lead_actor": "Donatas Banionis"
+    },
+    {
+     "name": "Stalker (1979 film)",
+     "release_year": "1979",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "The Sacrifice (1986 film)",
+     "release_year": "1986",
+     "lead_actor": "Erland Josephson"
+    },
+    {
+     "name": "Licorice Pizza",
+     "release_year": "2021",
+     "lead_actor": ""
+    },
+    {
+     "name": "One Wonderful Sunday",
+     "release_year": "1947",
+     "lead_actor": ""
+    },
+    {
+     "name": "Mahanagar",
+     "release_year": "1963",
+     "lead_actor": ""
+    },
+    {
+     "name": "Dodes'ka-den",
+     "release_year": "1970",
+     "lead_actor": ""
+    },
+    {
+     "name": "The 50 Year Argument",
+     "release_year": "2015",
+     "lead_actor": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Ivan's Childhood",
+     "release_year": "1962",
+     "lead_actor": "Nikolai Burlyayev"
+    },
+    {
+     "name": "Andrei Rublev",
+     "release_year": "1966",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Nostalghia",
+     "release_year": "1983",
+     "lead_actor": "Oleg Yankovsky"
+    },
+    {
+     "name": "Solaris",
+     "release_year": "1972",
+     "lead_actor": "Donatas Banionis"
+    },
+    {
+     "name": "The Sacrifice",
+     "release_year": "1986",
+     "lead_actor": "Erland Josephson"
+    },
+    {
+     "name": "Voyage in Time",
+     "release_year": "1983",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Mirror",
+     "release_year": "1975",
+     "lead_actor": "Margarita Terekhova"
+    },
+    {
+     "name": "Stalker",
+     "release_year": "1979",
+     "lead_actor": "Anatoly Solonitsyn"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "The Killers",
+     "release_year": "1956",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Nostalghia",
+     "release_year": "1983",
+     "lead_actor": "Oleg Yankovsky"
+    },
+    {
+     "name": "Andrei Rublev",
+     "release_year": "1966",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Ivan's Childhood",
+     "release_year": "1962",
+     "lead_actor": "Nikolai Burlyayev"
+    },
+    {
+     "name": "Mirror",
+     "release_year": "1975",
+     "lead_actor": "Margarita Terekhova"
+    },
+    {
+     "name": "Stalker",
+     "release_year": "1979",
+     "lead_actor": "Anatoly Solonitsyn"
+    },
+    {
+     "name": "Dodes'ka-den",
+     "release_year": "1970",
+     "lead_actor": "Yoshitaka Zushi"
+    },
+    {
+     "name": "Voyage in Time",
+     "release_year": "1995",
+     "lead_actor": "Tonino Guerra"
+    },
+    {
+     "name": "Pratidwandi",
+     "release_year": "1970",
+     "lead_actor": "Sanjeev Kumar"
+    },
+    {
+     "name": "Shakha Proshakha",
+     "release_year": "1990",
+     "lead_actor": "Sanjeev Kumar"
+    },
+    {
+     "name": "Madadayo",
+     "release_year": "1993",
+     "lead_actor": "Toshiro Mifune"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-bong-joon-ho",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Mickey 17]",
+     "release_year": "2025",
+     "lead_actor": "Robert Pattinson"
+    },
+    {
+     "name": "[Tokyo!]",
+     "release_year": "2008",
+     "lead_actor": "Michel Gondry"
+    },
+    {
+     "name": "[Parasite (2019 film)]",
+     "release_year": "2019",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Memories of Murder]",
+     "release_year": "2003",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[The Host (2006 film)]",
+     "release_year": "2006",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[J. Edgar]",
+     "release_year": "2011",
+     "lead_actor": "Leonardo DiCaprio"
+    },
+    {
+     "name": "[Snowpiercer]",
+     "release_year": "2013",
+     "lead_actor": "Chris Evans"
+    },
+    {
+     "name": "[Okja]",
+     "release_year": "2017",
+     "lead_actor": "Ahn Seo-hyun"
+    },
+    {
+     "name": "[Mother (2009 film)]",
+     "release_year": "2009",
+     "lead_actor": "Kim Hye-ja"
+    },
+    {
+     "name": "[The Killer (2023 film)]",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    },
+    {
+     "name": "[Hirak Rajar Deshe]",
+     "release_year": "1980",
+     "lead_actor": "Goopy Gyne Bagha Byne"
+    },
+    {
+     "name": "[Bond 26]",
+     "release_year": "1962",
+     "lead_actor": "Richard Chamberlain"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-bong-joon-ho",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Mickey 17]",
+     "release_year": "2025",
+     "lead_actor": "Robert Pattinson"
+    },
+    {
+     "name": "[Okja]",
+     "release_year": "2017",
+     "lead_actor": "Ahn Seo-hyun"
+    },
+    {
+     "name": "[Mother (2009 film)]",
+     "release_year": "2009",
+     "lead_actor": "Kim Hye-ja"
+    },
+    {
+     "name": "[The Host (2006 film)]",
+     "release_year": "2006",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Snowpiercer]",
+     "release_year": "2013",
+     "lead_actor": "Chris Evans"
+    },
+    {
+     "name": "[Memories of Murder]",
+     "release_year": "2003",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Parasite (2019 film)]",
+     "release_year": "2019",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Tokyo!]",
+     "release_year": "2008",
+     "lead_actor": "Bong Joon-ho"
+    },
+    {
+     "name": "[Barking Dogs Never Bite]",
+     "release_year": "2000",
+     "lead_actor": "Lee Sung-jae"
+    },
+    {
+     "name": "[Hirak Rajar Deshe]",
+     "release_year": "1980",
+     "lead_actor": "Goopy Gyne"
+    },
+    {
+     "name": "[The 39 Steps (1935 film)]",
+     "release_year": "1935",
+     "lead_actor": "Robert Donat"
+    },
+    {
+     "name": "[Ganashatru]",
+     "release_year": "1989",
+     "lead_actor": "Soumitra Chatterjee"
+    },
+    {
+     "name": "[Rear Window]",
+     "release_year": "1954",
+     "lead_actor": "James Stewart"
+    },
+    {
+     "name": "[The Killer (2023 film)]",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    },
+    {
+     "name": "[The Grand Budapest Hotel]",
+     "release_year": "2014",
+     "lead_actor": "Ralph Fiennes"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-bong-joon-ho",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Tokyo!]",
+     "release_year": "2008",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Parasite (2019 film)]",
+     "release_year": "2019",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Memories of Murder]",
+     "release_year": "2003",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Mickey 17]",
+     "release_year": "2025",
+     "lead_actor": "Robert Pattinson"
+    },
+    {
+     "name": "[The Host (2006 film)]",
+     "release_year": "2006",
+     "lead_actor": "Song Kang-ho"
+    },
+    {
+     "name": "[Killers of the Flower Moon]",
+     "release_year": "2023",
+     "lead_actor": ""
+    },
+    {
+     "name": "[J. Edgar]",
+     "release_year": "2011",
+     "lead_actor": "Leonardo DiCaprio"
+    },
+    {
+     "name": "[The Fighting Generation]",
+     "release_year": "1944",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Killing (film)]",
+     "release_year": "1956",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Prestige]",
+     "release_year": "2006",
+     "lead_actor": "Hugh Jackman"
+    },
+    {
+     "name": "[Silence (2016 film)]",
+     "release_year": "2016",
+     "lead_actor": "Liam Neeson"
+    },
+    {
+     "name": "[Yojimbo]",
+     "release_year": "1961",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Shakha Proshakha]",
+     "release_year": "1990",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Dodes'ka-den]",
+     "release_year": "1970",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Jackie Brown]",
+     "release_year": "1997",
+     "lead_actor": "Pam Grier"
+    },
+    {
+     "name": "[Pikoo]",
+     "release_year": "1980",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Dirk Diggler Story]",
+     "release_year": "1988",
+     "lead_actor": "John Holmes"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-david-fincher",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Seven (1995 film)]",
+     "release_year": "1995",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Zodiac (film)]",
+     "release_year": "2007",
+     "lead_actor": "Jake Gyllenhaal"
+    },
+    {
+     "name": "[The Prestige]",
+     "release_year": "2006",
+     "lead_actor": "Hugh Jackman"
+    },
+    {
+     "name": "[Black Hawk Down (film)]",
+     "release_year": "2001",
+     "lead_actor": "Josh Hartnett"
+    },
+    {
+     "name": "[Mank]",
+     "release_year": "2020",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Panic Room]",
+     "release_year": "2002",
+     "lead_actor": "Jodie Foster"
+    },
+    {
+     "name": "[Disclosure Day]",
+     "release_year": "2026",
+     "lead_actor": "Emily Blunt"
+    },
+    {
+     "name": "[Bond 26]",
+     "release_year": "2023",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The 50 Year Argument]",
+     "release_year": "2014",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Fight Club]",
+     "release_year": "1999",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[The Fighting Generation]",
+     "release_year": "1944",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Firelight (1964 film)]",
+     "release_year": "1964",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Licorice Pizza]",
+     "release_year": "2021",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Dirk Diggler Story]",
+     "release_year": "1988",
+     "lead_actor": "Alana Haim"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-david-fincher",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[The Killer (2023 film)]",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    },
+    {
+     "name": "[Zodiac (film)]",
+     "release_year": "2007",
+     "lead_actor": "Jake Gyllenhaal"
+    },
+    {
+     "name": "[Fight Club]",
+     "release_year": "1999",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Gone Girl (film)]",
+     "release_year": "2014",
+     "lead_actor": "Ben Affleck"
+    },
+    {
+     "name": "[The Game (1997 film)]",
+     "release_year": "1997",
+     "lead_actor": "Michael Douglas"
+    },
+    {
+     "name": "[Bamboozled]",
+     "release_year": "2000",
+     "lead_actor": "Damon Wayans"
+    },
+    {
+     "name": "[Mank]",
+     "release_year": "2020",
+     "lead_actor": "Gary Oldman"
+    },
+    {
+     "name": "[The Curious Case of Benjamin Button (film)]",
+     "release_year": "2008",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[The Girl with the Dragon Tattoo (2011 film)]",
+     "release_year": "2011",
+     "lead_actor": "Daniel Craig"
+    },
+    {
+     "name": "[Panic Room]",
+     "release_year": "2002",
+     "lead_actor": "Jodie Foster"
+    },
+    {
+     "name": "[New York Stories]",
+     "release_year": "1989",
+     "lead_actor": "Nick Nolte"
+    },
+    {
+     "name": "[The Further Mis-Adventures of Cliff Booth]",
+     "release_year": "2026",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Indiana Jones and the Last Crusade]",
+     "release_year": "1989",
+     "lead_actor": "Harrison Ford"
+    },
+    {
+     "name": "[War of the Worlds (2005 film)]",
+     "release_year": "2005",
+     "lead_actor": "Tom Cruise"
+    },
+    {
+     "name": "[The Grand Budapest Hotel]",
+     "release_year": "2014",
+     "lead_actor": "Ralph Fiennes"
+    },
+    {
+     "name": "[Killer's Kiss]",
+     "release_year": "1955",
+     "lead_actor": "Jamie Smith"
+    },
+    {
+     "name": "[The Killer (2023 film)]",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    },
+    {
+     "name": "[The Girl with the Dragon Tattoo (2011 film)]",
+     "release_year": "2011",
+     "lead_actor": "Daniel Craig"
+    },
+    {
+     "name": "[The Game (1997 film)]",
+     "release_year": "1997",
+     "lead_actor": "Michael Douglas"
+    },
+    {
+     "name": "[Bamboozled]",
+     "release_year": "2000",
+     "lead_actor": "Damon Wayans"
+    },
+    {
+     "name": "[Mank]",
+     "release_year": "2020",
+     "lead_actor": "Gary Oldman"
+    },
+    {
+     "name": "[The Curious Case of Benjamin Button (film)]",
+     "release_year": "2008",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[The Girl with the Dragon Tattoo (2011 film)]",
+     "release_year": "2011",
+     "lead_actor": "Daniel Craig"
+    },
+    {
+     "name": "[Panic Room]",
+     "release_year": "2002",
+     "lead_actor": "Jodie Foster"
+    },
+    {
+     "name": "[New York Stories]",
+     "release_year": "1989",
+     "lead_actor": "Nick Nolte"
+    },
+    {
+     "name": "[The Further Mis-Adventures of Cliff Booth]",
+     "release_year": "2026",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Indiana Jones and the Last Crusade]",
+     "release_year": "1989",
+     "lead_actor": "Harrison Ford"
+    },
+    {
+     "name": "[War of the Worlds (2005 film)]",
+     "release_year": "2005",
+     "lead_actor": "Tom Cruise"
+    },
+    {
+     "name": "[The Grand Budapest Hotel]",
+     "release_year": "2014",
+     "lead_actor": "Ralph Fiennes"
+    },
+    {
+     "name": "[Killer's Kiss]",
+     "release_year": "1955",
+     "lead_actor": "Jamie Smith"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-david-fincher",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Seven",
+     "release_year": "1995",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "The Further Mis-Adventures of Cliff Booth",
+     "release_year": "2026",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "Tenet",
+     "release_year": "2020",
+     "lead_actor": "John David Washington"
+    },
+    {
+     "name": "The Killer",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-quentin-tarantino",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Pulp Fiction]",
+     "release_year": "1994",
+     "lead_actor": "John Travolta"
+    },
+    {
+     "name": "[Inglourious Basterds]",
+     "release_year": "2009",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Reservoir Dogs]",
+     "release_year": "1992",
+     "lead_actor": "Harvey Keitel"
+    },
+    {
+     "name": "[Killer's Kiss]",
+     "release_year": "1955",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Prisoners (2013 film)]",
+     "release_year": "2013",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Four Rooms]",
+     "release_year": "1995",
+     "lead_actor": "Tim Roth"
+    },
+    {
+     "name": "[Jackie Brown]",
+     "release_year": "1997",
+     "lead_actor": "Pam Grier"
+    },
+    {
+     "name": "[Once Upon a Time in Hollywood]",
+     "release_year": "2019",
+     "lead_actor": "Leonardo DiCaprio"
+    },
+    {
+     "name": "[Kill Bill: The Whole Bloody Affair]",
+     "release_year": "2004",
+     "lead_actor": "Uma Thurman"
+    },
+    {
+     "name": "[Sicario (2015 film)]",
+     "release_year": "2015",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Hateful Eight]",
+     "release_year": "2015",
+     "lead_actor": "Samuel L. Jackson"
+    },
+    {
+     "name": "[Django Unchained]",
+     "release_year": "2012",
+     "lead_actor": "Jamie Foxx"
+    },
+    {
+     "name": "[J. Edgar]",
+     "release_year": "2011",
+     "lead_actor": ""
+    },
+    {
+     "name": "[Sudden Impact]",
+     "release_year": "1983",
+     "lead_actor": "Clint Eastwood"
+    },
+    {
+     "name": "[The Killer (2023 film)]",
+     "release_year": "2023",
+     "lead_actor": "Michael Fassbender"
+    },
+    {
+     "name": "[Tetro]",
+     "release_year": "2009",
+     "lead_actor": ""
+    },
+    {
+     "name": "[The Outsiders (film)]",
+     "release_year": "1983",
+     "lead_actor": "Matt Dillon"
+    },
+    {
+     "name": "[The 50 Year Argument]",
+     "release_year": "2014",
+     "lead_actor": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-quentin-tarantino",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Four Rooms]",
+     "release_year": "1995",
+     "lead_actor": "Tim Roth"
+    },
+    {
+     "name": "[Once Upon a Time in Hollywood]",
+     "release_year": "2019",
+     "lead_actor": "Leonardo DiCaprio"
+    },
+    {
+     "name": "[Kill Bill: The Whole Bloody Affair]",
+     "release_year": "2004",
+     "lead_actor": "Uma Thurman"
+    },
+    {
+     "name": "[The Hateful Eight]",
+     "release_year": "2015",
+     "lead_actor": "Samuel L. Jackson"
+    },
+    {
+     "name": "[Jackie Brown]",
+     "release_year": "1997",
+     "lead_actor": "Pam Grier"
+    },
+    {
+     "name": "[Django Unchained]",
+     "release_year": "2012",
+     "lead_actor": "Jamie Foxx"
+    },
+    {
+     "name": "[Pulp Fiction]",
+     "release_year": "1994",
+     "lead_actor": "John Travolta"
+    },
+    {
+     "name": "[Inglourious Basterds]",
+     "release_year": "2009",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "[Reservoir Dogs]",
+     "release_year": "1992",
+     "lead_actor": "Harvey Keitel"
+    },
+    {
+     "name": "[Killer's Kiss]",
+     "release_year": "1955",
+     "lead_actor": "Jamie Smith"
+    },
+    {
+     "name": "[The Original Kings of Comedy]",
+     "release_year": "2000",
+     "lead_actor": "Steve Harvey"
+    },
+    {
+     "name": "[Sicario (2015 film)]",
+     "release_year": "2015",
+     "lead_actor": "Emily Blunt"
+    },
+    {
+     "name": "[The 39 Steps (1935 film)]",
+     "release_year": "1935",
+     "lead_actor": "Robert Donat"
+    },
+    {
+     "name": "[The Grand Budapest Hotel]",
+     "release_year": "2014",
+     "lead_actor": "Ralph Fiennes"
+    },
+    {
+     "name": "[Rear Window]",
+     "release_year": "1954",
+     "lead_actor": "James Stewart"
+    },
+    {
+     "name": "[The Darjeeling Limited]",
+     "release_year": "2007",
+     "lead_actor": "Owen Wilson"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "film-quentin-tarantino",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Pulp Fiction",
+     "release_year": "1994",
+     "lead_actor": "John Travolta"
+    },
+    {
+     "name": "Reservoir Dogs",
+     "release_year": "1992",
+     "lead_actor": "Harvey Keitel"
+    },
+    {
+     "name": "Jackie Brown",
+     "release_year": "1997",
+     "lead_actor": "Pam Grier"
+    },
+    {
+     "name": "Inglourious Basterds",
+     "release_year": "2009",
+     "lead_actor": "Brad Pitt"
+    },
+    {
+     "name": "Killing Them Softly",
+     "release_year": "1996",
+     "lead_actor": "Samuel L. Jackson"
+    },
+    {
+     "name": "The Good, the Bad and the Queen",
+     "release_year": "1972",
+     "lead_actor": "Clint Eastwood"
+    },
+    {
+     "name": "The Hateful Eight",
+     "release_year": "2014",
+     "lead_actor": "Kirsten Dunst"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-chemistry-france",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Charles J. Pedersen]",
+     "birth_year": "1904",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Frédéric Joliot-Curie]",
+     "birth_year": "1900",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Hans von Euler-Chelpin]",
+     "birth_year": "1873",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Irène Joliot-Curie]",
+     "birth_year": "1897",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Anatole France]",
+     "birth_year": "1844",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Paul Sabatier]",
+     "birth_year": "1854",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Victor Grignard]",
+     "birth_year": "1871",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Kenichi Fukui]",
+     "birth_year": "1918",
+     "prize_year": "1981"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-chemistry-france",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Kary Mullis]",
+     "birth_year": "1944",
+     "prize_year": "1993"
+    },
+    {
+     "name": "[Frederick Soddy]",
+     "birth_year": "1921",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Adolf Windaus]",
+     "birth_year": "1876",
+     "prize_year": "1928"
+    },
+    {
+     "name": "[Alfred Werner]",
+     "birth_year": "1866",
+     "prize_year": "1913"
+    },
+    {
+     "name": "[Frédéric Joliot-Curie]",
+     "birth_year": "1900",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Luis Federico Leloir]",
+     "birth_year": "1906",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Nikolay Semyonov]",
+     "birth_year": "1896",
+     "prize_year": "1956"
+    },
+    {
+     "name": "[Robert Edwards (physiologist)]",
+     "birth_year": "1925",
+     "prize_year": "2010"
+    },
+    {
+     "name": "[Frederick Sanger]",
+     "birth_year": "1918",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Eric Kandel]",
+     "birth_year": "1929",
+     "prize_year": "2000"
+    },
+    {
+     "name": "[Frederick Banting]",
+     "birth_year": "1891",
+     "prize_year": "1923"
+    },
+    {
+     "name": "[Kip Thorne]",
+     "birth_year": "1940",
+     "prize_year": "2017"
+    },
+    {
+     "name": "[Barry Barish]",
+     "birth_year": "1936",
+     "prize_year": "2017"
+    },
+    {
+     "name": "[Robert Koch]",
+     "birth_year": "1843",
+     "prize_year": "1905"
+    },
+    {
+     "name": "[Élie Ducommun]",
+     "birth_year": "1833",
+     "prize_year": "1902"
+    },
+    {
+     "name": "[Adolf Windaus]",
+     "birth_year": "1876",
+     "prize_year": "1928"
+    },
+    {
+     "name": "[Alfred Werner]",
+     "birth_year": "1866",
+     "prize_year": "1913"
+    },
+    {
+     "name": "[Frédéric Joliot-Curie]",
+     "birth_year": "1900",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Luis Federico Leloir]",
+     "birth_year": "1906",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Nikolay Semyonov]",
+     "birth_year": "1896",
+     "prize_year": "1956"
+    },
+    {
+     "name": "[Robert Edwards (physiologist)]",
+     "birth_year": "1925",
+     "prize_year": "2010"
+    },
+    {
+     "name": "[Frederick Sanger]",
+     "birth_year": "1918",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Eric Kandel]",
+     "birth_year": "1929",
+     "prize_year": "2000"
+    },
+    {
+     "name": "[Frederick Banting]",
+     "birth_year": "1891",
+     "prize_year": "1923"
+    },
+    {
+     "name": "[Kip Thorne]",
+     "birth_year": "1940",
+     "prize_year": "2017"
+    },
+    {
+     "name": "[Barry Barish]",
+     "birth_year": "1936",
+     "prize_year": "2017"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-chemistry-france",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Theodore William Richards]",
+     "birth_year": "1868",
+     "prize_year": "1908"
+    },
+    {
+     "name": "[Paul Sabatier (chemist)]",
+     "birth_year": "1854",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Otto Wallach]",
+     "birth_year": "1847",
+     "prize_year": "1910"
+    },
+    {
+     "name": "[Jerome Karle]",
+     "birth_year": "1918",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Hans von Euler-Chelpin]",
+     "birth_year": "1873",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Frédéric Joliot-Curie]",
+     "birth_year": "1900",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Louis Néel]",
+     "birth_year": "1904",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Charles J. Pedersen]",
+     "birth_year": "1904",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Elias James Corey]",
+     "birth_year": "1928",
+     "prize_year": "1990"
+    },
+    {
+     "name": "[Claude Simon]",
+     "birth_year": "1913",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Irène Joliot-Curie]",
+     "birth_year": "1897",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Ronald George Wreyford Norrish]",
+     "birth_year": "1897",
+     "prize_year": "1967"
+    },
+    {
+     "name": "[Otto Stern]",
+     "birth_year": "1888",
+     "prize_year": "1943"
+    },
+    {
+     "name": "[Auguste Beernaert]",
+     "birth_year": "1829",
+     "prize_year": "1909"
+    },
+    {
+     "name": "[Otto Fritz Meyerhof]",
+     "birth_year": "1884",
+     "prize_year": "1922"
+    },
+    {
+     "name": "[William Daniel Phillips]",
+     "birth_year": "1948",
+     "prize_year": "1997"
+    },
+    {
+     "name": "[Robert Hofstadter]",
+     "birth_year": "1915",
+     "prize_year": "1961"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-literature-france",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Anatole France]",
+     "birth_year": "1844",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Henri Bergson]",
+     "birth_year": "1859",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[François Mauriac]",
+     "birth_year": "1885",
+     "prize_year": "1952"
+    },
+    {
+     "name": "[Roger Martin du Gard]",
+     "birth_year": "1881",
+     "prize_year": "1937"
+    },
+    {
+     "name": "[André Gide]",
+     "birth_year": "1869",
+     "prize_year": "1947"
+    },
+    {
+     "name": "[Annie Ernaux]",
+     "birth_year": "1940",
+     "prize_year": "2022"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-literature-france",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Anatole France]",
+     "birth_year": "1844",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Henri Bergson]",
+     "birth_year": "1859",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[William Faulkner]",
+     "birth_year": "1897",
+     "prize_year": "1949"
+    },
+    {
+     "name": "[Sigrid Undset]",
+     "birth_year": "1882",
+     "prize_year": "1928"
+    },
+    {
+     "name": "[Élie Ducommun]",
+     "birth_year": "1833",
+     "prize_year": "1902"
+    },
+    {
+     "name": "[Günter Grass]",
+     "birth_year": "1927",
+     "prize_year": "1999"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-literature-france",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Sully Prudhomme]",
+     "birth_year": "1839",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Anatole France]",
+     "birth_year": "1844",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Roger Martin du Gard]",
+     "birth_year": "1881",
+     "prize_year": "1937"
+    },
+    {
+     "name": "[Annie Ernaux]",
+     "birth_year": "1940",
+     "prize_year": "2022"
+    },
+    {
+     "name": "[Romain Rolland]",
+     "birth_year": "1866",
+     "prize_year": "1915"
+    },
+    {
+     "name": "[André Gide]",
+     "birth_year": "1869",
+     "prize_year": "1947"
+    },
+    {
+     "name": "[Patrick Modiano]",
+     "birth_year": "1945",
+     "prize_year": "2014"
+    },
+    {
+     "name": "[François Mauriac]",
+     "birth_year": "1885",
+     "prize_year": "1952"
+    },
+    {
+     "name": "[Hermann Hesse]",
+     "birth_year": "1877",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[Saint-John Perse]",
+     "birth_year": "1887",
+     "prize_year": "1960"
+    },
+    {
+     "name": "[Selma Lagerlöf]",
+     "birth_year": "1858",
+     "prize_year": "1909"
+    },
+    {
+     "name": "[Jerome Karle]",
+     "birth_year": "1918",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Eyvind Johnson]",
+     "birth_year": "1900",
+     "prize_year": "1974"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-france",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Roger Guillemin]",
+     "birth_year": "1924",
+     "prize_year": "1977"
+    },
+    {
+     "name": "[Charles Richet]",
+     "birth_year": "1850",
+     "prize_year": "1913"
+    },
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Gerty Cori]",
+     "birth_year": "1896",
+     "prize_year": "1947"
+    },
+    {
+     "name": "[Henry Dunant]",
+     "birth_year": "1828",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Jean Dausset]",
+     "birth_year": "1916",
+     "prize_year": "1980"
+    },
+    {
+     "name": "[Walter Rudolf Hess]",
+     "birth_year": "1881",
+     "prize_year": "1949"
+    },
+    {
+     "name": "[François Jacob]",
+     "birth_year": "1920",
+     "prize_year": "1965"
+    },
+    {
+     "name": "[Charles Laveran]",
+     "birth_year": "1845",
+     "prize_year": "1907"
+    },
+    {
+     "name": "[Edward Tatum]",
+     "birth_year": "1909",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Salvador Luria]",
+     "birth_year": "1912",
+     "prize_year": "1969"
+    },
+    {
+     "name": "[Corneille Heymans]",
+     "birth_year": "1892",
+     "prize_year": "1938"
+    },
+    {
+     "name": "[Emmanuelle Charpentier]",
+     "birth_year": "1968",
+     "prize_year": "2020"
+    },
+    {
+     "name": "[Albert Szent-Györgyi]",
+     "birth_year": "1893",
+     "prize_year": "1937"
+    },
+    {
+     "name": "[Henri Bergson]",
+     "birth_year": "1859",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[Corneille Heymans]",
+     "birth_year": "1892",
+     "prize_year": "1938"
+    },
+    {
+     "name": "[Wolfgang Paul]",
+     "birth_year": "1913",
+     "prize_year": "1989"
+    },
+    {
+     "name": "[Christian de Duve]",
+     "birth_year": "1917",
+     "prize_year": "1974"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-france",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Henri Bergson]",
+     "birth_year": "1859",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[Jean Dausset]",
+     "birth_year": "1916",
+     "prize_year": "1980"
+    },
+    {
+     "name": "[Charles Richet]",
+     "birth_year": "1850",
+     "prize_year": "1913"
+    },
+    {
+     "name": "[Robert Edwards (physiologist)]",
+     "birth_year": "1925",
+     "prize_year": "2010"
+    },
+    {
+     "name": "[Susumu Tonegawa]",
+     "birth_year": "1939",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Gerty Cori]",
+     "birth_year": "1896",
+     "prize_year": "1947"
+    },
+    {
+     "name": "[Alfonso García Robles]",
+     "birth_year": "1911",
+     "prize_year": "1982"
+    },
+    {
+     "name": "[Frédéric Passy]",
+     "birth_year": "1822",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Charles J. Pedersen]",
+     "birth_year": "1904",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Henry Dunant]",
+     "birth_year": "1828",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Sigrid Undset]",
+     "birth_year": "1882",
+     "prize_year": "1928"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-france",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Charles Louis Alphonse Laveran]",
+     "birth_year": "1845",
+     "prize_year": "1907"
+    },
+    {
+     "name": "[Charles Richet]",
+     "birth_year": "1850",
+     "prize_year": "1913"
+    },
+    {
+     "name": "[Claude Simon]",
+     "birth_year": "1913",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Emil von Behring]",
+     "birth_year": "1854",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Charles Nicolle]",
+     "birth_year": "1866",
+     "prize_year": "1936"
+    },
+    {
+     "name": "[Auguste Beernaert]",
+     "birth_year": "1829",
+     "prize_year": "1909"
+    },
+    {
+     "name": "[François Jacob]",
+     "birth_year": "1920",
+     "prize_year": "1965"
+    },
+    {
+     "name": "[Albert Camus]",
+     "birth_year": "1913",
+     "prize_year": "1957"
+    },
+    {
+     "name": "[Roger Guillemin]",
+     "birth_year": "1924",
+     "prize_year": "1977"
+    },
+    {
+     "name": "[Christian de Duve]",
+     "birth_year": "1917",
+     "prize_year": "1974"
+    },
+    {
+     "name": "[Pierre Curie]",
+     "birth_year": "1859",
+     "prize_year": "1903"
+    },
+    {
+     "name": "[Salvador Luria]",
+     "birth_year": "1912",
+     "prize_year": "1969"
+    },
+    {
+     "name": "[Emmanuelle Charpentier]",
+     "birth_year": "1968",
+     "prize_year": "2020"
+    },
+    {
+     "name": "[Corneille Heymans]",
+     "birth_year": "1892",
+     "prize_year": "1938"
+    },
+    {
+     "name": "[Françoise Barré-Sinoussi]",
+     "birth_year": "1947",
+     "prize_year": "2008"
+    },
+    {
+     "name": "[Henry Dunant]",
+     "birth_year": "1828",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Otto Heinrich Warburg]",
+     "birth_year": "1883",
+     "prize_year": "1931"
+    },
+    {
+     "name": "[Jean Dausset]",
+     "birth_year": "1916",
+     "prize_year": "1980"
+    },
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Julius Wagner-Jauregg]",
+     "birth_year": "1857",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[Otto Fritz Meyerhof]",
+     "birth_year": "1884",
+     "prize_year": "1922"
+    },
+    {
+     "name": "[Otto Heinrich Warburg]",
+     "birth_year": "1883",
+     "prize_year": "1931"
+    },
+    {
+     "name": "[Werner Forssmann]",
+     "birth_year": "1904",
+     "prize_year": "1956"
+    },
+    {
+     "name": "[Peter Doherty (immunologist)]",
+     "birth_year": "1940",
+     "prize_year": "1996"
+    },
+    {
+     "name": "[Edward Tatum]",
+     "birth_year": "1909",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Feodor Lynen]",
+     "birth_year": "1911",
+     "prize_year": "1964"
+    },
+    {
+     "name": "[Wolfgang Paul]",
+     "birth_year": "1913",
+     "prize_year": "1989"
+    },
+    {
+     "name": "[Svante Pääbo]",
+     "birth_year": "1955",
+     "prize_year": "2022"
+    },
+    {
+     "name": "[Bert Sakmann]",
+     "birth_year": "1942",
+     "prize_year": "1991"
+    },
+    {
+     "name": "[Daniel Bovet]",
+     "birth_year": "1907",
+     "prize_year": "1957"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Wolfgang Paul]",
+     "birth_year": "1913",
+     "prize_year": "1989"
+    },
+    {
+     "name": "[Robert Koch]",
+     "birth_year": "1843",
+     "prize_year": "1905"
+    },
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Julius Wagner-Jauregg]",
+     "birth_year": "1857",
+     "prize_year": "1927"
+    },
+    {
+     "name": "[Georg Nagel]",
+     "birth_year": "1953",
+     "prize_year": "2026"
+    },
+    {
+     "name": "[Susumu Tonegawa]",
+     "birth_year": "1939",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Bert Sakmann]",
+     "birth_year": "1942",
+     "prize_year": "1991"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Otto Fritz Meyerhof]",
+     "birth_year": "1884",
+     "prize_year": "1922"
+    },
+    {
+     "name": "[Otto Heinrich Warburg]",
+     "birth_year": "1883",
+     "prize_year": "1931"
+    },
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Werner Forssmann]",
+     "birth_year": "1904",
+     "prize_year": "1956"
+    },
+    {
+     "name": "[Hermann Joseph Muller]",
+     "birth_year": "1890",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[Ernst Chain]",
+     "birth_year": "1906",
+     "prize_year": "1945"
+    },
+    {
+     "name": "[Frederick Gowland Hopkins]",
+     "birth_year": "1861",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Erwin Neher]",
+     "birth_year": "1944",
+     "prize_year": "1991"
+    },
+    {
+     "name": "[Otto Stern]",
+     "birth_year": "1888",
+     "prize_year": "1943"
+    },
+    {
+     "name": "[Edmond H. Fischer]",
+     "birth_year": "1920",
+     "prize_year": "1992"
+    },
+    {
+     "name": "[Robert Koch]",
+     "birth_year": "1843",
+     "prize_year": "1905"
+    },
+    {
+     "name": "[Paul Berg]",
+     "birth_year": "1926",
+     "prize_year": "1980"
+    },
+    {
+     "name": "[Georges J. F. Köhler]",
+     "birth_year": "1946",
+     "prize_year": "1984"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-peace-the-united-states",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Max Theiler]",
+     "birth_year": "1899",
+     "prize_year": "1951"
+    },
+    {
+     "name": "[Nicholas Murray Butler]",
+     "birth_year": "1862",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Frank B. Kellogg]",
+     "birth_year": "1856",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[John Mott]",
+     "birth_year": "1865",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[Kofi Annan]",
+     "birth_year": "1938",
+     "prize_year": "2001"
+    },
+    {
+     "name": "[Dominique Pire]",
+     "birth_year": "1910",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[William Ramsay]",
+     "birth_year": "1852",
+     "prize_year": "1904"
+    },
+    {
+     "name": "[Har Gobind Khorana]",
+     "birth_year": "1922",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Marshall Warren Nirenberg]",
+     "birth_year": "1927",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Emily Greene Balch]",
+     "birth_year": "1867",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[John Mott]",
+     "birth_year": "1865",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[Kofi Annan]",
+     "birth_year": "1938",
+     "prize_year": "2001"
+    },
+    {
+     "name": "[Dominique Pire]",
+     "birth_year": "1910",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[William Ramsay]",
+     "birth_year": "1852",
+     "prize_year": "1904"
+    },
+    {
+     "name": "[Har Gobind Khorana]",
+     "birth_year": "1922",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Marshall Warren Nirenberg]",
+     "birth_year": "1927",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Emily Greene Balch]",
+     "birth_year": "1867",
+     "prize_year": "1946"
+    },
+    {
+     "name": "[Kofi Annan]",
+     "birth_year": "1938",
+     "prize_year": "2001"
+    },
+    {
+     "name": "[Dominique Pire]",
+     "birth_year": "1910",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[William Ramsay]",
+     "birth_year": "1852",
+     "prize_year": "1904"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-peace-the-united-states",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Cordell Hull]",
+     "birth_year": "1871",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Naguib Mahfouz]",
+     "birth_year": "1911",
+     "prize_year": "1988"
+    },
+    {
+     "name": "[Ralph Bunche]",
+     "birth_year": "1904",
+     "prize_year": "1950"
+    },
+    {
+     "name": "[Nicholas Murray Butler]",
+     "birth_year": "1862",
+     "prize_year": "1912"
+    },
+    {
+     "name": "[Frédéric Passy]",
+     "birth_year": "1822",
+     "prize_year": "1901"
+    },
+    {
+     "name": "[Doris Lessing]",
+     "birth_year": "1919",
+     "prize_year": "2007"
+    },
+    {
+     "name": "[Kip Thorne]",
+     "birth_year": "1940",
+     "prize_year": "2017"
+    },
+    {
+     "name": "[David Baker (biochemist)]",
+     "birth_year": "1962",
+     "prize_year": "2024"
+    },
+    {
+     "name": "[David Julius]",
+     "birth_year": "1955",
+     "prize_year": "2020"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-peace-the-united-states",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Henri La Fontaine",
+     "birth_year": "1854",
+     "prize_year": "1913"
+    },
+    {
+     "name": "Dominique Pire",
+     "birth_year": "1910",
+     "prize_year": "1958"
+    },
+    {
+     "name": "Emily Greene Balch",
+     "birth_year": "1867",
+     "prize_year": "1946"
+    },
+    {
+     "name": "Nicholas Murray Butler",
+     "birth_year": "1862",
+     "prize_year": "1912"
+    },
+    {
+     "name": "Linus Pauling",
+     "birth_year": "1901",
+     "prize_year": "1962"
+    },
+    {
+     "name": "Ralph Bunche",
+     "birth_year": "1904",
+     "prize_year": "1950"
+    },
+    {
+     "name": "Frank B. Kellogg",
+     "birth_year": "1856",
+     "prize_year": "1929"
+    },
+    {
+     "name": "Tobias Asser",
+     "birth_year": "1838",
+     "prize_year": "1911"
+    },
+    {
+     "name": "Halldór Laxness",
+     "birth_year": "1902",
+     "prize_year": "1955"
+    },
+    {
+     "name": "Har Gobind Khorana",
+     "birth_year": "1922",
+     "prize_year": "1968"
+    },
+    {
+     "name": "Otto Heinrich Warburg",
+     "birth_year": "1883",
+     "prize_year": "1931"
+    },
+    {
+     "name": "Thomas Huckle Weller",
+     "birth_year": "1915",
+     "prize_year": "1954"
+    },
+    {
+     "name": "Claude Simon",
+     "birth_year": "1913",
+     "prize_year": "1985"
+    },
+    {
+     "name": "Christiane Nüsslein-Volhard",
+     "birth_year": "1942",
+     "prize_year": "1995"
+    },
+    {
+     "name": "Hans Spemann",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "Ronald George Wreyford Norrish",
+     "birth_year": "1897",
+     "prize_year": "1967"
+    },
+    {
+     "name": "Marshall Warren Nirenberg",
+     "birth_year": "1927",
+     "prize_year": "1968"
+    },
+    {
+     "name": "Stanley Cohen (biochemist)",
+     "birth_year": "1922",
+     "prize_year": "1986"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-france",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Robert Hofstadter]",
+     "birth_year": "1915",
+     "prize_year": "1961"
+    },
+    {
+     "name": "[Louis de Broglie]",
+     "birth_year": "1892",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Aage Bohr]",
+     "birth_year": "1922",
+     "prize_year": "1975"
+    },
+    {
+     "name": "[Martin Lewis Perl]",
+     "birth_year": "1927",
+     "prize_year": "1995"
+    },
+    {
+     "name": "[Frederick Soddy]",
+     "birth_year": "1877",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Lawrence Bragg]",
+     "birth_year": "1890",
+     "prize_year": "1915"
+    },
+    {
+     "name": "[James Rainwater]",
+     "birth_year": "1917",
+     "prize_year": "1975"
+    },
+    {
+     "name": "[Hans Spemann]",
+     "birth_year": "1869",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Edward Tatum]",
+     "birth_year": "1909",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Louis Néel]",
+     "birth_year": "1904",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Henri Bergson]",
+     "birth_year": "1859",
+     "prize_year": "1927"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-france",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Louis de Broglie]",
+     "birth_year": "1892",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Frederick Soddy]",
+     "birth_year": "1877",
+     "prize_year": "1921"
+    },
+    {
+     "name": "[Aage Bohr]",
+     "birth_year": "1922",
+     "prize_year": "1975"
+    },
+    {
+     "name": "[Robert Woodrow Wilson]",
+     "birth_year": "1936",
+     "prize_year": "1978"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-france",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Pierre-Gilles de Gennes]",
+     "birth_year": "1932",
+     "prize_year": "1991"
+    },
+    {
+     "name": "[Pierre Curie]",
+     "birth_year": "1859",
+     "prize_year": "1903"
+    },
+    {
+     "name": "[Louis Néel]",
+     "birth_year": "1904",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Louis de Broglie]",
+     "birth_year": "1892",
+     "prize_year": "1929"
+    },
+    {
+     "name": "[Jean Perrin]",
+     "birth_year": "1870",
+     "prize_year": "1926"
+    },
+    {
+     "name": "[Michel Devoret]",
+     "birth_year": "1953",
+     "prize_year": "2025"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Martin Karplus]",
+     "birth_year": "1930",
+     "prize_year": "2013"
+    },
+    {
+     "name": "[Pieter Zeeman]",
+     "birth_year": "1865",
+     "prize_year": "1902"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-japan",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Robert Hofstadter]",
+     "birth_year": "1915",
+     "prize_year": "1961"
+    },
+    {
+     "name": "[Masatoshi Koshiba]",
+     "birth_year": "1926",
+     "prize_year": "2002"
+    },
+    {
+     "name": "[Takaaki Kajita]",
+     "birth_year": "1959",
+     "prize_year": "2015"
+    },
+    {
+     "name": "[Susumu Tonegawa]",
+     "birth_year": "1939",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Ilya Frank]",
+     "birth_year": "1908",
+     "prize_year": "1958"
+    },
+    {
+     "name": "[Aage Bohr]",
+     "birth_year": "1922",
+     "prize_year": "1975"
+    },
+    {
+     "name": "[Leo Esaki]",
+     "birth_year": "1925",
+     "prize_year": "1973"
+    },
+    {
+     "name": "[Burton Richter]",
+     "birth_year": "1931",
+     "prize_year": "1976"
+    },
+    {
+     "name": "[Otto Stern]",
+     "birth_year": "1888",
+     "prize_year": "1943"
+    },
+    {
+     "name": "[Robert Millikan]",
+     "birth_year": "1868",
+     "prize_year": "1923"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    },
+    {
+     "name": "[Ernst Ruska]",
+     "birth_year": "1906",
+     "prize_year": "1986"
+    },
+    {
+     "name": "[Har Gobind Khorana]",
+     "birth_year": "1922",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Eisaku Sato]",
+     "birth_year": "1901",
+     "prize_year": "1974"
+    },
+    {
+     "name": "[John Hasbrouck Van Vleck]",
+     "birth_year": "1899",
+     "prize_year": "1977"
+    },
+    {
+     "name": "[Polykarp Kusch]",
+     "birth_year": "1911",
+     "prize_year": "1955"
+    },
+    {
+     "name": "[Yoichiro Nambu]",
+     "birth_year": "1921",
+     "prize_year": "2008"
+    },
+    {
+     "name": "[Hannes Alfvén]",
+     "birth_year": "1908",
+     "prize_year": "1970"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-japan",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Har Gobind Khorana]",
+     "birth_year": "1922",
+     "prize_year": "1968"
+    },
+    {
+     "name": "[Takaaki Kajita]",
+     "birth_year": "1959",
+     "prize_year": "2015"
+    },
+    {
+     "name": "[Masatoshi Koshiba]",
+     "birth_year": "1926",
+     "prize_year": "2002"
+    },
+    {
+     "name": "[Svante Pääbo]",
+     "birth_year": "1955",
+     "prize_year": "2022"
+    },
+    {
+     "name": "[Mikhail Sholokhov]",
+     "birth_year": "1905",
+     "prize_year": "1965"
+    },
+    {
+     "name": "[Klaus von Klitzing]",
+     "birth_year": "1943",
+     "prize_year": "1985"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-japan",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Hideki Yukawa]",
+     "birth_year": "1907",
+     "prize_year": "1949"
+    },
+    {
+     "name": "[Masatoshi Koshiba]",
+     "birth_year": "1926",
+     "prize_year": "2002"
+    },
+    {
+     "name": "[Leo Esaki]",
+     "birth_year": "1925",
+     "prize_year": "1973"
+    },
+    {
+     "name": "[Shin'ichirō Tomonaga]",
+     "birth_year": "1906",
+     "prize_year": "1965"
+    },
+    {
+     "name": "[Takaaki Kajita]",
+     "birth_year": "1959",
+     "prize_year": "2015"
+    },
+    {
+     "name": "[Susumu Tonegawa]",
+     "birth_year": "1939",
+     "prize_year": "1987"
+    },
+    {
+     "name": "[Takahiro Nishimura]",
+     "birth_year": "1948",
+     "prize_year": "1997"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-the-netherlands",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Gerard 't Hooft]",
+     "birth_year": "1946",
+     "prize_year": "1999"
+    },
+    {
+     "name": "[Frédéric Joliot-Curie]",
+     "birth_year": "1900",
+     "prize_year": "1935"
+    },
+    {
+     "name": "[Kip Thorne]",
+     "birth_year": "1940",
+     "prize_year": "2017"
+    },
+    {
+     "name": "[Hannes Alfvén]",
+     "birth_year": "1908",
+     "prize_year": "1970"
+    },
+    {
+     "name": "[Johannes Diderik van der Waals]",
+     "birth_year": "1837",
+     "prize_year": "1910"
+    },
+    {
+     "name": "[Philipp Lenard]",
+     "birth_year": "1862",
+     "prize_year": "1905"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-the-netherlands",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Gerard 't Hooft]",
+     "birth_year": "1946",
+     "prize_year": "1999"
+    },
+    {
+     "name": "[Kip Thorne]",
+     "birth_year": "1940",
+     "prize_year": "2017"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "nobel-physics-the-netherlands",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Pieter Zeeman]",
+     "birth_year": "1865",
+     "prize_year": "1902"
+    },
+    {
+     "name": "[Martinus J. G. Veltman]",
+     "birth_year": "1931",
+     "prize_year": "1999"
+    },
+    {
+     "name": "[Gerard 't Hooft]",
+     "birth_year": "1946",
+     "prize_year": "1999"
+    },
+    {
+     "name": "[Gerd Binnig]",
+     "birth_year": "1947",
+     "prize_year": "1986"
+    },
+    {
+     "name": "[Nicolaas Bloembergen]",
+     "birth_year": "1920",
+     "prize_year": "1981"
+    },
+    {
+     "name": "[Johannes Diderik van der Waals]",
+     "birth_year": "1837",
+     "prize_year": "1910"
+    },
+    {
+     "name": "[Polykarp Kusch]",
+     "birth_year": "1911",
+     "prize_year": "1955"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-cormac-mccarthy",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[The Passenger]",
+     "release_year": "2022"
+    },
+    {
+     "name": "[The Crossing]",
+     "release_year": "1994"
+    },
+    {
+     "name": "[Suttree]",
+     "release_year": "1979"
+    },
+    {
+     "name": "[Stella Maris]",
+     "release_year": "2022"
+    },
+    {
+     "name": "[The Orchard Keeper]",
+     "release_year": "1966"
+    },
+    {
+     "name": "[Cities of the Plain]",
+     "release_year": "1998"
+    },
+    {
+     "name": "[No Country for Old Men]",
+     "release_year": "2005"
+    },
+    {
+     "name": "[All the Pretty Horses]",
+     "release_year": "1992"
+    },
+    {
+     "name": "[The Road]",
+     "release_year": "2006"
+    },
+    {
+     "name": "[Blood Meridian]",
+     "release_year": "1985"
+    },
+    {
+     "name": "[Child of God]",
+     "release_year": "1973"
+    },
+    {
+     "name": "[Outer Dark]",
+     "release_year": "1968"
+    },
+    {
+     "name": "[The Heart of the Matter]",
+     "release_year": ""
+    },
+    {
+     "name": "[Endless Night (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Sparkling Cyanide]",
+     "release_year": ""
+    },
+    {
+     "name": "[Postern of Fate]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Big Four (novel)]",
+     "release_year": "1927"
+    },
+    {
+     "name": "[Everyman (novel)]",
+     "release_year": "2006"
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": "1859"
+    },
+    {
+     "name": "[The Institute (King novel)]",
+     "release_year": "2019"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-cormac-mccarthy",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[The Passenger]",
+     "release_year": "2022"
+    },
+    {
+     "name": "[The Crossing]",
+     "release_year": "1994"
+    },
+    {
+     "name": "[The Orchard Keeper]",
+     "release_year": "1966"
+    },
+    {
+     "name": "[Suttree]",
+     "release_year": "1979"
+    },
+    {
+     "name": "[No Country for Old Men]",
+     "release_year": "2005"
+    },
+    {
+     "name": "[Outer Dark]",
+     "release_year": "1968"
+    },
+    {
+     "name": "[Stella Maris]",
+     "release_year": "2022"
+    },
+    {
+     "name": "[All the Pretty Horses]",
+     "release_year": "1992"
+    },
+    {
+     "name": "[Cities of the Plain]",
+     "release_year": "1998"
+    },
+    {
+     "name": "[Child of God]",
+     "release_year": "1973"
+    },
+    {
+     "name": "[The Road]",
+     "release_year": "2006"
+    },
+    {
+     "name": "[Blood Meridian]",
+     "release_year": "1985"
+    },
+    {
+     "name": "[Travels with My Aunt]",
+     "release_year": ""
+    },
+    {
+     "name": "[Sketches by Boz]",
+     "release_year": ""
+    },
+    {
+     "name": "[Our Friends from Frolix 8]",
+     "release_year": ""
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Regulators (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Mayor of Casterbridge]",
+     "release_year": ""
+    },
+    {
+     "name": "[Texar's Revenge, or, North Against South]",
+     "release_year": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-cormac-mccarthy",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Stella Maris",
+     "release_year": "2022"
+    },
+    {
+     "name": "The Passenger",
+     "release_year": "2022"
+    },
+    {
+     "name": "The Crossing",
+     "release_year": "1994"
+    },
+    {
+     "name": "Suttree",
+     "release_year": "1979"
+    },
+    {
+     "name": "Cities of the Plain",
+     "release_year": "1998"
+    },
+    {
+     "name": "The Road",
+     "release_year": "2006"
+    },
+    {
+     "name": "Blood Meridian",
+     "release_year": "1985"
+    },
+    {
+     "name": "All the Pretty Horses",
+     "release_year": "1992"
+    },
+    {
+     "name": "Child of God",
+     "release_year": "1973"
+    },
+    {
+     "name": "The Orchard Keeper",
+     "release_year": "1966"
+    },
+    {
+     "name": "No Country for Old Men",
+     "release_year": "2005"
+    },
+    {
+     "name": "Outer Dark",
+     "release_year": "1968"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-haruki-murakami",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Kafka on the Shore]",
+     "release_year": "2002"
+    },
+    {
+     "name": "[The Wind-Up Bird Chronicle]",
+     "release_year": "1994"
+    },
+    {
+     "name": "[1Q84]",
+     "release_year": "2009"
+    },
+    {
+     "name": "[Dance Dance Dance (novel)]",
+     "release_year": "1988"
+    },
+    {
+     "name": "[The Strange Library]",
+     "release_year": ""
+    },
+    {
+     "name": "[After Dark (novel)]",
+     "release_year": "2004"
+    },
+    {
+     "name": "[Killing Commendatore]",
+     "release_year": "2017"
+    },
+    {
+     "name": "[South of the Border, West of the Sun]",
+     "release_year": "1992"
+    },
+    {
+     "name": "[Pinball, 1973]",
+     "release_year": "1980"
+    },
+    {
+     "name": "[Colorless Tsukuru Tazaki and His Years of Pilgrimage]",
+     "release_year": "2013"
+    },
+    {
+     "name": "[Norwegian Wood (novel)]",
+     "release_year": "1987"
+    },
+    {
+     "name": "[Hear the Wind Sing]",
+     "release_year": "1979"
+    },
+    {
+     "name": "[A Wild Sheep Chase]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[Hard-Boiled Wonderland and the End of the World]",
+     "release_year": "1985"
+    },
+    {
+     "name": "[Sputnik Sweetheart]",
+     "release_year": "1999"
+    },
+    {
+     "name": "[The Unconsoled]",
+     "release_year": ""
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Heart of the Matter]",
+     "release_year": ""
+    },
+    {
+     "name": "[Mary and the Giant]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Bachman Books]",
+     "release_year": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-haruki-murakami",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Kafka on the Shore]",
+     "release_year": "2002"
+    },
+    {
+     "name": "[Thinner (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Wind-Up Bird Chronicle]",
+     "release_year": "1994"
+    },
+    {
+     "name": "[After Dark (novel)]",
+     "release_year": "2004"
+    },
+    {
+     "name": "[South of the Border, West of the Sun]",
+     "release_year": "1992"
+    },
+    {
+     "name": "[Pinball, 1973]",
+     "release_year": "1980"
+    },
+    {
+     "name": "[The Strange Library]",
+     "release_year": ""
+    },
+    {
+     "name": "[Dance Dance Dance (novel)]",
+     "release_year": "1988"
+    },
+    {
+     "name": "[1Q84]",
+     "release_year": ""
+    },
+    {
+     "name": "[Killing Commendatore]",
+     "release_year": "2017"
+    },
+    {
+     "name": "[Sputnik Sweetheart]",
+     "release_year": "1999"
+    },
+    {
+     "name": "[Norwegian Wood (novel)]",
+     "release_year": "1987"
+    },
+    {
+     "name": "[Hard-Boiled Wonderland and the End of the World]",
+     "release_year": "1985"
+    },
+    {
+     "name": "[A Wild Sheep Chase]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[Hear the Wind Sing]",
+     "release_year": "1979"
+    },
+    {
+     "name": "[Colorless Tsukuru Tazaki and His Years of Pilgrimage]",
+     "release_year": "2013"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-haruki-murakami",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "1Q84",
+     "release_year": "2009"
+    },
+    {
+     "name": "Dance Dance Dance (novel)",
+     "release_year": "1988"
+    },
+    {
+     "name": "The Strange Library",
+     "release_year": "1983"
+    },
+    {
+     "name": "Kafka on the Shore",
+     "release_year": "2002"
+    },
+    {
+     "name": "Colorless Tsukuru Tazaki and His Years of Pilgrimage",
+     "release_year": "2013"
+    },
+    {
+     "name": "The Wind-Up Bird Chronicle",
+     "release_year": "1994"
+    },
+    {
+     "name": "Killing Commendatore",
+     "release_year": "2017"
+    },
+    {
+     "name": "Hear the Wind Sing",
+     "release_year": "1979"
+    },
+    {
+     "name": "After Dark (novel)",
+     "release_year": "2004"
+    },
+    {
+     "name": "Norwegian Wood (novel)",
+     "release_year": "1987"
+    },
+    {
+     "name": "A Wild Sheep Chase",
+     "release_year": "1982"
+    },
+    {
+     "name": "Hard-Boiled Wonderland and the End of the World",
+     "release_year": "1985"
+    },
+    {
+     "name": "South of the Border, West of the Sun",
+     "release_year": "1992"
+    },
+    {
+     "name": "Pinball, 1973",
+     "release_year": "1980"
+    },
+    {
+     "name": "A Laodicean",
+     "release_year": ""
+    },
+    {
+     "name": "What We Can Know",
+     "release_year": "2025"
+    },
+    {
+     "name": "The Unconsoled",
+     "release_year": ""
+    },
+    {
+     "name": "A Pale View of Hills",
+     "release_year": "1982"
+    },
+    {
+     "name": "Under Kilimanjaro",
+     "release_year": "1999"
+    },
+    {
+     "name": "When We Were Orphans",
+     "release_year": "2000"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kazuo-ishiguro",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[The Unconsoled]",
+     "release_year": "1995"
+    },
+    {
+     "name": "[Klara and the Sun]",
+     "release_year": "2021"
+    },
+    {
+     "name": "[Never Let Me Go (novel)]",
+     "release_year": "2005"
+    },
+    {
+     "name": "[When We Were Orphans]",
+     "release_year": "2000"
+    },
+    {
+     "name": "[The Buried Giant]",
+     "release_year": "2015"
+    },
+    {
+     "name": "[A Pale View of Hills]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[The Remains of the Day]",
+     "release_year": "1989"
+    },
+    {
+     "name": "[An Artist of the Floating World]",
+     "release_year": "1986"
+    },
+    {
+     "name": "[The Bachman Books]",
+     "release_year": ""
+    },
+    {
+     "name": "[Endless Night (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[1Q84]",
+     "release_year": ""
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Institute (King novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Mary and the Giant]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Torrents of Spring]",
+     "release_year": ""
+    },
+    {
+     "name": "[Finders Keepers (King novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Pinball, 1973]",
+     "release_year": ""
+    },
+    {
+     "name": "[Outer Dark]",
+     "release_year": ""
+    },
+    {
+     "name": "[Everyman (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Thinner (novel)]",
+     "release_year": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kazuo-ishiguro",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[The Unconsoled]",
+     "release_year": "1995"
+    },
+    {
+     "name": "[When We Were Orphans]",
+     "release_year": "2000"
+    },
+    {
+     "name": "[Never Let Me Go (novel)]",
+     "release_year": "2005"
+    },
+    {
+     "name": "[Klara and the Sun]",
+     "release_year": "2021"
+    },
+    {
+     "name": "[A Pale View of Hills]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[The Buried Giant]",
+     "release_year": "2015"
+    },
+    {
+     "name": "[An Artist of the Floating World]",
+     "release_year": "1986"
+    },
+    {
+     "name": "[The Remains of the Day]",
+     "release_year": "1989"
+    },
+    {
+     "name": "[The Kip Brothers]",
+     "release_year": ""
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Mayor of Casterbridge]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Bachman Books]",
+     "release_year": ""
+    },
+    {
+     "name": "[Depiction of contemporary England in Dickens's Dombey and Son]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Flight to France]",
+     "release_year": ""
+    },
+    {
+     "name": "[Sleeping Murder]",
+     "release_year": ""
+    },
+    {
+     "name": "[Finders Keepers (King novel)]",
+     "release_year": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kazuo-ishiguro",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Klara and the Sun]",
+     "release_year": "2021"
+    },
+    {
+     "name": "[The Unconsoled]",
+     "release_year": "1995"
+    },
+    {
+     "name": "[Never Let Me Go (novel)]",
+     "release_year": "2005"
+    },
+    {
+     "name": "[The Remains of the Day]",
+     "release_year": "1989"
+    },
+    {
+     "name": "[The Buried Giant]",
+     "release_year": "2015"
+    },
+    {
+     "name": "[A Pale View of Hills]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[1Q84]",
+     "release_year": ""
+    },
+    {
+     "name": "[When We Were Orphans]",
+     "release_year": "2000"
+    },
+    {
+     "name": "[An Artist of the Floating World]",
+     "release_year": "1986"
+    },
+    {
+     "name": "[After Dark (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Everyman (novel)]",
+     "release_year": "2006"
+    },
+    {
+     "name": "[The Wind-Up Bird Chronicle]",
+     "release_year": "1994"
+    },
+    {
+     "name": "[Hear the Wind Sing]",
+     "release_year": "1979"
+    },
+    {
+     "name": "[The Torrents of Spring]",
+     "release_year": ""
+    },
+    {
+     "name": "[Under Kilimanjaro]",
+     "release_year": ""
+    },
+    {
+     "name": "[Mary and the Giant]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Bachman Books]",
+     "release_year": ""
+    },
+    {
+     "name": "[Pinball, 1973]",
+     "release_year": "1980"
+    },
+    {
+     "name": "[A Laodicean]",
+     "release_year": "1880"
+    },
+    {
+     "name": "[Dance Dance Dance (novel)]",
+     "release_year": "1988"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Jailbird",
+     "release_year": "1979"
+    },
+    {
+     "name": "Timequake",
+     "release_year": "1997"
+    },
+    {
+     "name": "Hocus Pocus",
+     "release_year": "1990"
+    },
+    {
+     "name": "Galápagos",
+     "release_year": "1985"
+    },
+    {
+     "name": "Cat's Cradle",
+     "release_year": "1963"
+    },
+    {
+     "name": "The Sirens of Titan",
+     "release_year": "1959"
+    },
+    {
+     "name": "Deadeye Dick",
+     "release_year": "1982"
+    },
+    {
+     "name": "Player Piano",
+     "release_year": "1952"
+    },
+    {
+     "name": "Bluebeard",
+     "release_year": "1987"
+    },
+    {
+     "name": "Mother Night",
+     "release_year": "1962"
+    },
+    {
+     "name": "Breakfast of Champions",
+     "release_year": "1973"
+    },
+    {
+     "name": "God Bless You, Mr. Rosewater",
+     "release_year": "1965"
+    },
+    {
+     "name": "Slaughterhouse-Five",
+     "release_year": "1969"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "Jailbird",
+     "release_year": "1979"
+    },
+    {
+     "name": "Hocus Pocus",
+     "release_year": "1990"
+    },
+    {
+     "name": "Slapstick",
+     "release_year": "1976"
+    },
+    {
+     "name": "Timequake",
+     "release_year": "1997"
+    },
+    {
+     "name": "Bluebeard (Vonnegut novel)",
+     "release_year": "1987"
+    },
+    {
+     "name": "Cat's Cradle",
+     "release_year": "1963"
+    },
+    {
+     "name": "Deadeye Dick",
+     "release_year": "1982"
+    },
+    {
+     "name": "The Sirens of Titan",
+     "release_year": "1959"
+    },
+    {
+     "name": "Mother Night",
+     "release_year": "1962"
+    },
+    {
+     "name": "Slaughterhouse-Five",
+     "release_year": "1969"
+    },
+    {
+     "name": "God Bless You, Mr. Rosewater",
+     "release_year": "1965"
+    },
+    {
+     "name": "Breakfast of Champions",
+     "release_year": "1973"
+    },
+    {
+     "name": "Player Piano",
+     "release_year": "1952"
+    },
+    {
+     "name": "Our Friends from Frolix 8",
+     "release_year": "1970"
+    },
+    {
+     "name": "The Kip Brothers",
+     "release_year": "1902"
+    },
+    {
+     "name": "Sketches by Boz",
+     "release_year": "1836"
+    },
+    {
+     "name": "Kafka on the Shore",
+     "release_year": "2002"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Timequake]",
+     "release_year": "1997"
+    },
+    {
+     "name": "[Hocus Pocus (novel)]",
+     "release_year": "1990"
+    },
+    {
+     "name": "[Deadeye Dick]",
+     "release_year": "1982"
+    },
+    {
+     "name": "[The Sirens of Titan]",
+     "release_year": "1959"
+    },
+    {
+     "name": "[Player Piano (novel)]",
+     "release_year": "1952"
+    },
+    {
+     "name": "[Galápagos (novel)]",
+     "release_year": "1985"
+    },
+    {
+     "name": "[Cat's Cradle]",
+     "release_year": "1963"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-toni-morrison",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Paradise",
+     "release_year": "1997"
+    },
+    {
+     "name": "Home",
+     "release_year": "2012"
+    },
+    {
+     "name": "Tar Baby",
+     "release_year": "1981"
+    },
+    {
+     "name": "Love",
+     "release_year": "2003"
+    },
+    {
+     "name": "Jazz",
+     "release_year": "1992"
+    },
+    {
+     "name": "Sula",
+     "release_year": "1973"
+    },
+    {
+     "name": "Song of Solomon",
+     "release_year": "1977"
+    },
+    {
+     "name": "Beloved",
+     "release_year": "1987"
+    },
+    {
+     "name": "The Bluest Eye",
+     "release_year": "1970"
+    },
+    {
+     "name": "God Help the Child",
+     "release_year": "2014"
+    },
+    {
+     "name": "A Mercy",
+     "release_year": "2008"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-toni-morrison",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "God Help the Child",
+     "release_year": "2014"
+    },
+    {
+     "name": "Tar Baby",
+     "release_year": "1981"
+    },
+    {
+     "name": "Paradise",
+     "release_year": "1997"
+    },
+    {
+     "name": "Home",
+     "release_year": "2012"
+    },
+    {
+     "name": "Love",
+     "release_year": "2003"
+    },
+    {
+     "name": "Sula",
+     "release_year": "1973"
+    },
+    {
+     "name": "Beloved",
+     "release_year": "1987"
+    },
+    {
+     "name": "Jazz",
+     "release_year": "1992"
+    },
+    {
+     "name": "Song of Solomon",
+     "release_year": "1977"
+    },
+    {
+     "name": "A Mercy",
+     "release_year": "2008"
+    },
+    {
+     "name": "The Bluest Eye",
+     "release_year": "1970"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-toni-morrison",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Paradise",
+     "release_year": "1997"
+    },
+    {
+     "name": "Home",
+     "release_year": "2012"
+    },
+    {
+     "name": "A Mercy",
+     "release_year": "2008"
+    },
+    {
+     "name": "Love",
+     "release_year": "2003"
+    },
+    {
+     "name": "Jazz",
+     "release_year": "1992"
+    },
+    {
+     "name": "Tar Baby",
+     "release_year": "1981"
+    },
+    {
+     "name": "Sula",
+     "release_year": "1973"
+    },
+    {
+     "name": "Song of Solomon",
+     "release_year": "1977"
+    },
+    {
+     "name": "The Bluest Eye",
+     "release_year": "1970"
+    },
+    {
+     "name": "Beloved",
+     "release_year": "1987"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-virginia-woolf",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[The Voyage Out]",
+     "release_year": "1915"
+    },
+    {
+     "name": "[The Years (Woolf novel)]",
+     "release_year": "1937"
+    },
+    {
+     "name": "[Between the Acts]",
+     "release_year": "1941"
+    },
+    {
+     "name": "[Night and Day (Woolf novel)]",
+     "release_year": "1919"
+    },
+    {
+     "name": "[Mrs Dalloway]",
+     "release_year": "1925"
+    },
+    {
+     "name": "[Orlando: A Biography]",
+     "release_year": "1928"
+    },
+    {
+     "name": "[The Waves]",
+     "release_year": "1931"
+    },
+    {
+     "name": "[Jacob's Room]",
+     "release_year": "1922"
+    },
+    {
+     "name": "[To the Lighthouse]",
+     "release_year": "1927"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-virginia-woolf",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[The Voyage Out]",
+     "release_year": "1915"
+    },
+    {
+     "name": "[The Years (Woolf novel)]",
+     "release_year": "1937"
+    },
+    {
+     "name": "[Between the Acts]",
+     "release_year": "1941"
+    },
+    {
+     "name": "[Orlando: A Biography]",
+     "release_year": "1928"
+    },
+    {
+     "name": "[Night and Day (Woolf novel)]",
+     "release_year": "1919"
+    },
+    {
+     "name": "[The Waves]",
+     "release_year": "1931"
+    },
+    {
+     "name": "[Mrs Dalloway]",
+     "release_year": "1925"
+    },
+    {
+     "name": "[To the Lighthouse]",
+     "release_year": "1927"
+    },
+    {
+     "name": "[Jacob's Room]",
+     "release_year": "1922"
+    },
+    {
+     "name": "[A Tale of Two Cities]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Flight to France]",
+     "release_year": ""
+    },
+    {
+     "name": "[Texar's Revenge, or, North Against South]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Bachman Books]",
+     "release_year": ""
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "novel-virginia-woolf",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[The Years]",
+     "release_year": "1937"
+    },
+    {
+     "name": "[The Voyage Out]",
+     "release_year": "1915"
+    },
+    {
+     "name": "[Night and Day]",
+     "release_year": "1919"
+    },
+    {
+     "name": "[Between the Acts]",
+     "release_year": "1941"
+    },
+    {
+     "name": "[Mrs Dalloway]",
+     "release_year": "1925"
+    },
+    {
+     "name": "[Jacob's Room]",
+     "release_year": "1922"
+    },
+    {
+     "name": "[The Waves]",
+     "release_year": "1931"
+    },
+    {
+     "name": "[Orlando: A Biography]",
+     "release_year": "1928"
+    },
+    {
+     "name": "[To the Lighthouse]",
+     "release_year": "1927"
+    },
+    {
+     "name": "[The Garden of Eden (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Jailbird (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[A Mercy]",
+     "release_year": ""
+    },
+    {
+     "name": "[11/22/63]",
+     "release_year": ""
+    },
+    {
+     "name": "[And Then There Were None]",
+     "release_year": ""
+    },
+    {
+     "name": "[Atonement (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[The Dark Tower VI: Song of Susannah]",
+     "release_year": ""
+    },
+    {
+     "name": "[Jazz (novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Mr. Mercedes]",
+     "release_year": ""
+    },
+    {
+     "name": "[Finders Keepers (King novel)]",
+     "release_year": ""
+    },
+    {
+     "name": "[Flush: A Biography]",
+     "release_year": "1933"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-finland",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Pehr Evind Svinhufvud]",
+     "birth_year": "1861",
+     "start_year": "1931"
+    },
+    {
+     "name": "[Mauno Koivisto]",
+     "birth_year": "1923",
+     "start_year": "1982"
+    },
+    {
+     "name": "[Juho Kusti Paasikivi]",
+     "birth_year": "1870",
+     "start_year": "1946"
+    },
+    {
+     "name": "[Lauri Kristian Relander]",
+     "birth_year": "1883",
+     "start_year": "1925"
+    },
+    {
+     "name": "[Kyösti Kallio]",
+     "birth_year": "1873",
+     "start_year": "1937"
+    },
+    {
+     "name": "[Tarja Halonen]",
+     "birth_year": "1943",
+     "start_year": "2000"
+    },
+    {
+     "name": "[Alexander Stubb]",
+     "birth_year": "1968",
+     "start_year": "2024"
+    },
+    {
+     "name": "[Sauli Niinistö]",
+     "birth_year": "1948",
+     "start_year": "2012"
+    },
+    {
+     "name": "[Urho Kekkonen]",
+     "birth_year": "1900",
+     "start_year": "1956"
+    },
+    {
+     "name": "[Kaarlo Juho Ståhlberg]",
+     "birth_year": "1865",
+     "start_year": "1919"
+    },
+    {
+     "name": "[Carl Gustaf Emil Mannerheim]",
+     "birth_year": "1867",
+     "start_year": "1944"
+    },
+    {
+     "name": "[Risto Ryti]",
+     "birth_year": "1889",
+     "start_year": "1940"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-finland",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Lauri Kristian Relander]",
+     "birth_year": "1883",
+     "start_year": "1925"
+    },
+    {
+     "name": "[Mauno Koivisto]",
+     "birth_year": "1923",
+     "start_year": "1982"
+    },
+    {
+     "name": "[Sauli Niinistö]",
+     "birth_year": "1948",
+     "start_year": "2012"
+    },
+    {
+     "name": "[Kyösti Kallio]",
+     "birth_year": "1873",
+     "start_year": "1937"
+    },
+    {
+     "name": "[Tarja Halonen]",
+     "birth_year": "1943",
+     "start_year": "2000"
+    },
+    {
+     "name": "[Alexander Stubb]",
+     "birth_year": "1968",
+     "start_year": "2024"
+    },
+    {
+     "name": "[Urho Kekkonen]",
+     "birth_year": "1900",
+     "start_year": "1956"
+    },
+    {
+     "name": "[Pehr Evind Svinhufvud]",
+     "birth_year": "1861",
+     "start_year": "1931"
+    },
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[John Howard]",
+     "birth_year": "1939",
+     "start_year": "1996"
+    },
+    {
+     "name": "[Hiranuma Kiichirō]",
+     "birth_year": "1867",
+     "start_year": "1939"
+    },
+    {
+     "name": "[Charles Watson-Wentworth, 2nd Marquess of Rockingham]",
+     "birth_year": "1730",
+     "start_year": "1782"
+    },
+    {
+     "name": "[Edward Smith-Stanley, 14th Earl of Derby]",
+     "birth_year": "1799",
+     "start_year": "1869"
+    },
+    {
+     "name": "[Naoto Kan]",
+     "birth_year": "1946",
+     "start_year": "2010"
+    },
+    {
+     "name": "[Wilfrid Laurier]",
+     "birth_year": "1841",
+     "start_year": "1896"
+    },
+    {
+     "name": "[Manmohan Singh]",
+     "birth_year": "1932",
+     "start_year": "2004"
+    },
+    {
+     "name": "[Ursula von der Leyen]",
+     "birth_year": "1952",
+     "start_year": "2019"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-finland",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Mauno Koivisto]",
+     "birth_year": "1923",
+     "start_year": "1982"
+    },
+    {
+     "name": "[Pehr Evind Svinhufvud]",
+     "birth_year": "1861",
+     "start_year": "1931"
+    },
+    {
+     "name": "[Kyösti Kallio]",
+     "birth_year": "1873",
+     "start_year": "1937"
+    },
+    {
+     "name": "[Kaarlo Juho Ståhlberg]",
+     "birth_year": "1865",
+     "start_year": "1919"
+    },
+    {
+     "name": "[Urho Kekkonen]",
+     "birth_year": "1900",
+     "start_year": "1956"
+    },
+    {
+     "name": "[Tarja Halonen]",
+     "birth_year": "1943",
+     "start_year": "2000"
+    },
+    {
+     "name": "[Alexander Stubb]",
+     "birth_year": "1968",
+     "start_year": "2024"
+    },
+    {
+     "name": "[Juho Kusti Paasikivi]",
+     "birth_year": "1870",
+     "start_year": "1946"
+    },
+    {
+     "name": "[Sauli Niinistö]",
+     "birth_year": "1948",
+     "start_year": "2012"
+    },
+    {
+     "name": "[Lauri Kristian Relander]",
+     "birth_year": "1883",
+     "start_year": "1925"
+    },
+    {
+     "name": "[Risto Ryti]",
+     "birth_year": "1889",
+     "start_year": "1940"
+    },
+    {
+     "name": "[Carl Gustaf Emil Mannerheim]",
+     "birth_year": "1867",
+     "start_year": "1944"
+    },
+    {
+     "name": "[Martti Ahtisaari]",
+     "birth_year": "1937",
+     "start_year": "1994"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-india",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Droupadi Murmu",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "birth_year": "1935",
+     "start_year": "2012"
+    },
+    {
+     "name": "Pratibha Patil",
+     "birth_year": "1934",
+     "start_year": "2007"
+    },
+    {
+     "name": "Ram Nath Kovind",
+     "birth_year": "1945",
+     "start_year": "2017"
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "birth_year": "1889",
+     "start_year": "1947"
+    },
+    {
+     "name": "Rajendra Prasad",
+     "birth_year": "1884",
+     "start_year": "1950"
+    },
+    {
+     "name": "K. R. Narayanan",
+     "birth_year": "1920",
+     "start_year": "1997"
+    },
+    {
+     "name": "Ramaswamy Venkataraman",
+     "birth_year": "1910",
+     "start_year": "1969"
+    },
+    {
+     "name": "Mohammad Hidayatullah",
+     "birth_year": "1905",
+     "start_year": "1969"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "birth_year": "1918",
+     "start_year": "1992"
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "birth_year": "1924",
+     "start_year": "1998"
+    },
+    {
+     "name": "Sarvepalli Radhakrishnan",
+     "birth_year": "1888",
+     "start_year": "1962"
+    },
+    {
+     "name": "Zakir Husain",
+     "birth_year": "1897",
+     "start_year": "1967"
+    },
+    {
+     "name": "A. P. J. Abdul Kalam",
+     "birth_year": "1931",
+     "start_year": "2002"
+    },
+    {
+     "name": "Charan Singh",
+     "birth_year": "1902",
+     "start_year": "1979"
+    },
+    {
+     "name": "Firoz Khan Noon",
+     "birth_year": "1893",
+     "start_year": "1957"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-india",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Pratibha Patil]",
+     "birth_year": "1934",
+     "start_year": "2007"
+    },
+    {
+     "name": "[Ram Nath Kovind]",
+     "birth_year": "1945",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Pranab Mukherjee]",
+     "birth_year": "1935",
+     "start_year": "2012"
+    },
+    {
+     "name": "[Jawaharlal Nehru]",
+     "birth_year": "1889",
+     "start_year": "1947"
+    },
+    {
+     "name": "[P. V. Narasimha Rao]",
+     "birth_year": "1921",
+     "start_year": "1991"
+    },
+    {
+     "name": "[Rajiv Gandhi]",
+     "birth_year": "1944",
+     "start_year": "1984"
+    },
+    {
+     "name": "[Ramaswamy Venkataraman]",
+     "birth_year": "1910",
+     "start_year": "1967"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-india",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Pratibha Patil",
+     "birth_year": "1934",
+     "start_year": "2007"
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "birth_year": "1935",
+     "start_year": "2012"
+    },
+    {
+     "name": "Droupadi Murmu",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "Mohammad Hidayatullah",
+     "birth_year": "1905",
+     "start_year": "1969"
+    },
+    {
+     "name": "Shankar Dayal Sharma",
+     "birth_year": "1918",
+     "start_year": "1992"
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "birth_year": "1924",
+     "start_year": "1998"
+    },
+    {
+     "name": "Rajendra Prasad",
+     "birth_year": "1884",
+     "start_year": "1950"
+    },
+    {
+     "name": "K. R. Narayanan",
+     "birth_year": "1920",
+     "start_year": "1997"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "birth_year": "1904",
+     "start_year": "1964"
+    },
+    {
+     "name": "Ram Nath Kovind",
+     "birth_year": "1945",
+     "start_year": "2017"
+    },
+    {
+     "name": "Sarvepalli Radhakrishnan",
+     "birth_year": "1888",
+     "start_year": "1962"
+    },
+    {
+     "name": "B. D. Jatti",
+     "birth_year": "1912",
+     "start_year": "1974"
+    },
+    {
+     "name": "Ramaswamy Venkataraman",
+     "birth_year": "1910",
+     "start_year": "1962"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "birth_year": "1944",
+     "start_year": "1984"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "birth_year": "1921",
+     "start_year": "1991"
+    },
+    {
+     "name": "A. P. J. Abdul Kalam",
+     "birth_year": "1931",
+     "start_year": "2002"
+    },
+    {
+     "name": "Morarji Desai",
+     "birth_year": "1927",
+     "start_year": "1977"
+    },
+    {
+     "name": "Chandra Shekhar",
+     "birth_year": "1927",
+     "start_year": "1990"
+    },
+    {
+     "name": "Inder Kumar Gujral",
+     "birth_year": "1919",
+     "start_year": "1997"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-ireland",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Mary McAleese]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Douglas Hyde]",
+     "birth_year": "1860",
+     "start_year": "1938"
+    },
+    {
+     "name": "[Seán T. O'Kelly]",
+     "birth_year": "1882",
+     "start_year": "1945"
+    },
+    {
+     "name": "[Éamon de Valera]",
+     "birth_year": "1882",
+     "start_year": "1959"
+    },
+    {
+     "name": "[Mary Robinson]",
+     "birth_year": "1944",
+     "start_year": "1990"
+    },
+    {
+     "name": "[Michael D. Higgins]",
+     "birth_year": "1941",
+     "start_year": "2011"
+    },
+    {
+     "name": "[Catherine Connolly]",
+     "birth_year": "1955",
+     "start_year": "2025"
+    },
+    {
+     "name": "[Erskine Hamilton Childers]",
+     "birth_year": "1905",
+     "start_year": "1973"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "1911",
+     "start_year": "1974"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-ireland",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Mary McAleese]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "1911",
+     "start_year": "1974"
+    },
+    {
+     "name": "[Douglas Hyde]",
+     "birth_year": "1860",
+     "start_year": "1938"
+    },
+    {
+     "name": "[Ram Nath Kovind]",
+     "birth_year": "1945",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Mary McAleese]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "1911",
+     "start_year": "1974"
+    },
+    {
+     "name": "[Douglas Hyde]",
+     "birth_year": "1860",
+     "start_year": "1938"
+    },
+    {
+     "name": "[Ram Nath Kovind]",
+     "birth_year": "1945",
+     "start_year": "2017"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-ireland",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Mary McAleese]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Seán T. O'Kelly]",
+     "birth_year": "1882",
+     "start_year": "1945"
+    },
+    {
+     "name": "[Patrick Hillery]",
+     "birth_year": "1923",
+     "start_year": "1976"
+    },
+    {
+     "name": "[Catherine Connolly]",
+     "birth_year": "1955",
+     "start_year": "2025"
+    },
+    {
+     "name": "[Michael D. Higgins]",
+     "birth_year": "1941",
+     "start_year": "2011"
+    },
+    {
+     "name": "[Éamon de Valera]",
+     "birth_year": "1882",
+     "start_year": "1959"
+    },
+    {
+     "name": "[Mary Robinson]",
+     "birth_year": "1944",
+     "start_year": "1990"
+    },
+    {
+     "name": "[Douglas Hyde]",
+     "birth_year": "1860",
+     "start_year": "1938"
+    },
+    {
+     "name": "[Erskine Hamilton Childers]",
+     "birth_year": "1905",
+     "start_year": "1973"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "1911",
+     "start_year": "1974"
+    },
+    {
+     "name": "[Bertie Ahern]",
+     "birth_year": "1951",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Leo Varadkar]",
+     "birth_year": "1979",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Charles Haughey]",
+     "birth_year": "1925",
+     "start_year": "1979"
+    },
+    {
+     "name": "[John Bruton]",
+     "birth_year": "1947",
+     "start_year": "1994"
+    },
+    {
+     "name": "[Brian Cowen]",
+     "birth_year": "1960",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Jack Lynch]",
+     "birth_year": "1917",
+     "start_year": "1966"
+    },
+    {
+     "name": "[Liam Cosgrave]",
+     "birth_year": "1920",
+     "start_year": "1973"
+    },
+    {
+     "name": "[William Petty, 2nd Earl of Shelburne]",
+     "birth_year": "1737",
+     "start_year": "1782"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "Lee Myung-bak",
+     "birth_year": "1941",
+     "start_year": "2008"
+    },
+    {
+     "name": "Yun Po-sun",
+     "birth_year": "1897",
+     "start_year": "1960"
+    },
+    {
+     "name": "Lee Jae Myung",
+     "birth_year": "1963",
+     "start_year": "2025"
+    },
+    {
+     "name": "Park Geun-hye",
+     "birth_year": "1952",
+     "start_year": "2013"
+    },
+    {
+     "name": "Chun Doo-hwan",
+     "birth_year": "1931",
+     "start_year": "1980"
+    },
+    {
+     "name": "Roh Tae-woo",
+     "birth_year": "1932",
+     "start_year": "1988"
+    },
+    {
+     "name": "Hwang Kyo-ahn",
+     "birth_year": "1957",
+     "start_year": "2016"
+    },
+    {
+     "name": "Yoon Suk Yeol",
+     "birth_year": "1960",
+     "start_year": "2022"
+    },
+    {
+     "name": "Kim Young-sam",
+     "birth_year": "1927",
+     "start_year": "1993"
+    },
+    {
+     "name": "Syngman Rhee",
+     "birth_year": "1875",
+     "start_year": "1948"
+    },
+    {
+     "name": "Roh Moo-hyun",
+     "birth_year": "1946",
+     "start_year": "2003"
+    },
+    {
+     "name": "Park Chung Hee",
+     "birth_year": "1917",
+     "start_year": "1962"
+    },
+    {
+     "name": "Moon Jae-in",
+     "birth_year": "1953",
+     "start_year": "2017"
+    },
+    {
+     "name": "Choi Kyu-hah",
+     "birth_year": "1919",
+     "start_year": "1979"
+    },
+    {
+     "name": "Kim Dae-jung",
+     "birth_year": "1924",
+     "start_year": "1998"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Hwang Kyo-ahn]",
+     "birth_year": "1957",
+     "start_year": "2016"
+    },
+    {
+     "name": "[Park Geun-hye]",
+     "birth_year": "1952",
+     "start_year": "2013"
+    },
+    {
+     "name": "[Lee Jae Myung]",
+     "birth_year": "1963",
+     "start_year": "2025"
+    },
+    {
+     "name": "[Yun Po-sun]",
+     "birth_year": "1897",
+     "start_year": "1960"
+    },
+    {
+     "name": "[Syngman Rhee]",
+     "birth_year": "1875",
+     "start_year": "1948"
+    },
+    {
+     "name": "[Park Chung Hee]",
+     "birth_year": "1917",
+     "start_year": "1962"
+    },
+    {
+     "name": "[Yoon Suk Yeol]",
+     "birth_year": "1960",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Roh Tae-woo]",
+     "birth_year": "1932",
+     "start_year": "1988"
+    },
+    {
+     "name": "[Moon Jae-in]",
+     "birth_year": "1953",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Kim Young-sam]",
+     "birth_year": "1927",
+     "start_year": "1993"
+    },
+    {
+     "name": "[Chun Doo-hwan]",
+     "birth_year": "1931",
+     "start_year": "1980"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Kim Young-sam]",
+     "birth_year": "1927",
+     "start_year": "1993"
+    },
+    {
+     "name": "[Roh Tae-woo]",
+     "birth_year": "1932",
+     "start_year": "1988"
+    },
+    {
+     "name": "[Roh Moo-hyun]",
+     "birth_year": "1946",
+     "start_year": "2003"
+    },
+    {
+     "name": "[Yoon Suk Yeol]",
+     "birth_year": "1960",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Lee Myung-bak]",
+     "birth_year": "1941",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Chun Doo-hwan]",
+     "birth_year": "1931",
+     "start_year": "1980"
+    },
+    {
+     "name": "[Kim Dae-jung]",
+     "birth_year": "1924",
+     "start_year": "1998"
+    },
+    {
+     "name": "[Moon Jae-in]",
+     "birth_year": "1953",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Syngman Rhee]",
+     "birth_year": "1875",
+     "start_year": "1948"
+    },
+    {
+     "name": "[Park Chung Hee]",
+     "birth_year": "1917",
+     "start_year": "1962"
+    },
+    {
+     "name": "[Choi Kyu-hah]",
+     "birth_year": "1919",
+     "start_year": "1979"
+    },
+    {
+     "name": "[Hwang Kyo-ahn]",
+     "birth_year": "1957",
+     "start_year": "2016"
+    },
+    {
+     "name": "[Nobuyuki Abe]",
+     "birth_year": "1875",
+     "start_year": "1899"
+    },
+    {
+     "name": "[John F. Kennedy]",
+     "birth_year": "1917",
+     "start_year": "1961"
+    },
+    {
+     "name": "[Harry S. Truman]",
+     "birth_year": "1884",
+     "start_year": "1945"
+    },
+    {
+     "name": "[Senjūrō Hayashi]",
+     "birth_year": "1876",
+     "start_year": "1937"
+    },
+    {
+     "name": "[Jimmy Carter]",
+     "birth_year": "1924",
+     "start_year": "1977"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-india",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Manmohan Singh]",
+     "birth_year": "1932",
+     "start_year": "2004"
+    },
+    {
+     "name": "[Indira Gandhi]",
+     "birth_year": "1917",
+     "start_year": "1966"
+    },
+    {
+     "name": "[P. V. Narasimha Rao]",
+     "birth_year": "1921",
+     "start_year": "1991"
+    },
+    {
+     "name": "[Rajiv Gandhi]",
+     "birth_year": "1944",
+     "start_year": "1984"
+    },
+    {
+     "name": "[Narendra Modi]",
+     "birth_year": "1950",
+     "start_year": "2014"
+    },
+    {
+     "name": "[Jawaharlal Nehru]",
+     "birth_year": "1889",
+     "start_year": "1947"
+    },
+    {
+     "name": "[Pranab Mukherjee]",
+     "birth_year": "1935",
+     "start_year": "2012"
+    },
+    {
+     "name": "[Gulzarilal Nanda]",
+     "birth_year": "1898",
+     "start_year": "1964"
+    },
+    {
+     "name": "[Atal Bihari Vajpayee]",
+     "birth_year": "1924",
+     "start_year": "1998"
+    },
+    {
+     "name": "[Morarji Desai]",
+     "birth_year": "1896",
+     "start_year": "1977"
+    },
+    {
+     "name": "[Henry Campbell-Bannerman]",
+     "birth_year": "1836",
+     "start_year": "1905"
+    },
+    {
+     "name": "[Ram Nath Kovind]",
+     "birth_year": "1945",
+     "start_year": "2017"
+    },
+    {
+     "name": "[H. D. Deve Gowda]",
+     "birth_year": "1933",
+     "start_year": "1996"
+    },
+    {
+     "name": "[Charan Singh]",
+     "birth_year": "1902",
+     "start_year": "1979"
+    },
+    {
+     "name": "[Inder Kumar Gujral]",
+     "birth_year": "1919",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Firoz Khan Noon]",
+     "birth_year": "1893",
+     "start_year": "1957"
+    },
+    {
+     "name": "[Lal Bahadur Shastri]",
+     "birth_year": "1904",
+     "start_year": "1964"
+    },
+    {
+     "name": "[Pratibha Patil]",
+     "birth_year": "1934",
+     "start_year": "2007"
+    },
+    {
+     "name": "[Yair Lapid]",
+     "birth_year": "1963",
+     "start_year": "2022"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-india",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[P. V. Narasimha Rao]",
+     "birth_year": "1921",
+     "start_year": "1991"
+    },
+    {
+     "name": "[Indira Gandhi]",
+     "birth_year": "1917",
+     "start_year": "1966"
+    },
+    {
+     "name": "[Manmohan Singh]",
+     "birth_year": "1932",
+     "start_year": "2004"
+    },
+    {
+     "name": "[Rajiv Gandhi]",
+     "birth_year": "1944",
+     "start_year": "1984"
+    },
+    {
+     "name": "[Narendra Modi]",
+     "birth_year": "1950",
+     "start_year": "2014"
+    },
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Ram Nath Kovind]",
+     "birth_year": "1945",
+     "start_year": "2017"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-india",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Indira Gandhi",
+     "birth_year": "1917",
+     "start_year": "1966"
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "birth_year": "1889",
+     "start_year": "1947"
+    },
+    {
+     "name": "Manmohan Singh",
+     "birth_year": "1932",
+     "start_year": "2004"
+    },
+    {
+     "name": "Droupadi Murmu",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "Gulzarilal Nanda",
+     "birth_year": "1898",
+     "start_year": "1964"
+    },
+    {
+     "name": "Atal Bihari Vajpayee",
+     "birth_year": "1924",
+     "start_year": "1998"
+    },
+    {
+     "name": "Narendra Modi",
+     "birth_year": "1950",
+     "start_year": "2014"
+    },
+    {
+     "name": "Pratibha Patil",
+     "birth_year": "1934",
+     "start_year": "2007"
+    },
+    {
+     "name": "Morarji Desai",
+     "birth_year": "1896",
+     "start_year": "1977"
+    },
+    {
+     "name": "Lal Bahadur Shastri",
+     "birth_year": "1904",
+     "start_year": "1964"
+    },
+    {
+     "name": "Pranab Mukherjee",
+     "birth_year": "1935",
+     "start_year": "2012"
+    },
+    {
+     "name": "P. V. Narasimha Rao",
+     "birth_year": "1921",
+     "start_year": "1991"
+    },
+    {
+     "name": "Rajiv Gandhi",
+     "birth_year": "1944",
+     "start_year": "1984"
+    },
+    {
+     "name": "Mohammad Hidayatullah",
+     "birth_year": "1905",
+     "start_year": "1969"
+    },
+    {
+     "name": "Chandra Shekhar",
+     "birth_year": "1927",
+     "start_year": "1990"
+    },
+    {
+     "name": "Rajendra Prasad",
+     "birth_year": "1884",
+     "start_year": "1950"
+    },
+    {
+     "name": "H. D. Deve Gowda",
+     "birth_year": "1933",
+     "start_year": "1996"
+    },
+    {
+     "name": "Fakhruddin Ali Ahmed",
+     "birth_year": "1905",
+     "start_year": "1974"
+    },
+    {
+     "name": "Inder Kumar Gujral",
+     "birth_year": "1919",
+     "start_year": "1997"
+    },
+    {
+     "name": "Harold Wilson",
+     "birth_year": "1916",
+     "start_year": "1964"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Ehud Olmert]",
+     "birth_year": "1945",
+     "start_year": "2006"
+    },
+    {
+     "name": "[Gadi Eisenkot]",
+     "birth_year": "1960",
+     "start_year": "2026"
+    },
+    {
+     "name": "[Shimon Peres]",
+     "birth_year": "1923",
+     "start_year": "1984"
+    },
+    {
+     "name": "[Benjamin Netanyahu]",
+     "birth_year": "1949",
+     "start_year": "1996"
+    },
+    {
+     "name": "[Yair Lapid]",
+     "birth_year": "1963",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Naftali Bennett]",
+     "birth_year": "1972",
+     "start_year": "2021"
+    },
+    {
+     "name": "[Yigal Allon]",
+     "birth_year": "1918",
+     "start_year": "1969"
+    },
+    {
+     "name": "[Yitzhak Rabin]",
+     "birth_year": "1922",
+     "start_year": "1974"
+    },
+    {
+     "name": "[Levi Eshkol]",
+     "birth_year": "1895",
+     "start_year": "1963"
+    },
+    {
+     "name": "[Ehud Barak]",
+     "birth_year": "1942",
+     "start_year": "1999"
+    },
+    {
+     "name": "[Menachem Begin]",
+     "birth_year": "1913",
+     "start_year": "1977"
+    },
+    {
+     "name": "[Manmohan Singh]",
+     "birth_year": "1932",
+     "start_year": "2004"
+    },
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    },
+    {
+     "name": "[Julia Gillard]",
+     "birth_year": "1961",
+     "start_year": "2010"
+    },
+    {
+     "name": "[Moshe Sharett]",
+     "birth_year": "1894",
+     "start_year": "1954"
+    },
+    {
+     "name": "[Yitzhak Shamir]",
+     "birth_year": "1915",
+     "start_year": "1983"
+    },
+    {
+     "name": "[Wilfrid Laurier]",
+     "birth_year": "1841",
+     "start_year": "1896"
+    },
+    {
+     "name": "[Ariel Sharon]",
+     "birth_year": "1928",
+     "start_year": "2001"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Ehud Olmert]",
+     "birth_year": "1945",
+     "start_year": "2006"
+    },
+    {
+     "name": "[Gadi Eisenkot]",
+     "birth_year": "1960",
+     "start_year": "2026"
+    },
+    {
+     "name": "[Naftali Bennett]",
+     "birth_year": "1972",
+     "start_year": "2021"
+    },
+    {
+     "name": "[Benjamin Netanyahu]",
+     "birth_year": "1949",
+     "start_year": "1996"
+    },
+    {
+     "name": "[Shimon Peres]",
+     "birth_year": "1923",
+     "start_year": "1984"
+    },
+    {
+     "name": "[Yair Lapid]",
+     "birth_year": "1963",
+     "start_year": "2022"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "Shimon Peres",
+     "birth_year": "1923",
+     "start_year": "1984"
+    },
+    {
+     "name": "Gad Eisenkot",
+     "birth_year": "1960",
+     "start_year": "2026"
+    },
+    {
+     "name": "David Ben-Gurion",
+     "birth_year": "1886",
+     "start_year": "1948"
+    },
+    {
+     "name": "Benjamin Netanyahu",
+     "birth_year": "1949",
+     "start_year": "1996"
+    },
+    {
+     "name": "Ehud Olmert",
+     "birth_year": "1945",
+     "start_year": "2006"
+    },
+    {
+     "name": "Yigal Allon",
+     "birth_year": "1918",
+     "start_year": "1969"
+    },
+    {
+     "name": "Yitzhak Rabin",
+     "birth_year": "1922",
+     "start_year": "1974"
+    },
+    {
+     "name": "Ehud Barak",
+     "birth_year": "1942",
+     "start_year": "1999"
+    },
+    {
+     "name": "Ariel Sharon",
+     "birth_year": "1928",
+     "start_year": "2001"
+    },
+    {
+     "name": "Menachem Begin",
+     "birth_year": "1913",
+     "start_year": "1977"
+    },
+    {
+     "name": "Levi Eshkol",
+     "birth_year": "1895",
+     "start_year": "1963"
+    },
+    {
+     "name": "Golda Meir",
+     "birth_year": "1898",
+     "start_year": "1969"
+    },
+    {
+     "name": "Yitzhak Shamir",
+     "birth_year": "1915",
+     "start_year": "1983"
+    },
+    {
+     "name": "Yair Lapid",
+     "birth_year": "1963",
+     "start_year": "2022"
+    },
+    {
+     "name": "Naftali Bennett",
+     "birth_year": "1972",
+     "start_year": "2021"
+    },
+    {
+     "name": "Benjamin Disraeli",
+     "birth_year": "1804",
+     "start_year": "1850"
+    },
+    {
+     "name": "Joseph Cook",
+     "birth_year": "1860",
+     "start_year": "1913"
+    },
+    {
+     "name": "Inukai Tsuyoshi",
+     "birth_year": "1855",
+     "start_year": "1931"
+    },
+    {
+     "name": "John McEwen",
+     "birth_year": "1900",
+     "start_year": "1967"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "setup": "hybrid",
+   "rows": [
+    {
+     "name": "[Charles Haughey]",
+     "birth_year": "1925",
+     "start_year": "1979"
+    },
+    {
+     "name": "[Brian Cowen]",
+     "birth_year": "1960",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Bertie Ahern]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Leo Varadkar]",
+     "birth_year": "1979",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Micheál Martin]",
+     "birth_year": "1960",
+     "start_year": "2020"
+    },
+    {
+     "name": "[Michael D. Higgins]",
+     "birth_year": "1941",
+     "start_year": "2011"
+    },
+    {
+     "name": "[Albert Reynolds]",
+     "birth_year": "1932",
+     "start_year": "1992"
+    },
+    {
+     "name": "[Garret FitzGerald]",
+     "birth_year": "1926",
+     "start_year": "1981"
+    },
+    {
+     "name": "[Erskine Hamilton Childers]",
+     "birth_year": "1905",
+     "start_year": "1973"
+    },
+    {
+     "name": "[Henry Campbell-Bannerman]",
+     "birth_year": "1836",
+     "start_year": "1905"
+    },
+    {
+     "name": "[Droupadi Murmu]",
+     "birth_year": "1958",
+     "start_year": "2022"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "setup": "keyword",
+   "rows": [
+    {
+     "name": "[Charles Haughey]",
+     "birth_year": "1925",
+     "start_year": "1979"
+    },
+    {
+     "name": "[Albert Reynolds]",
+     "birth_year": "1932",
+     "start_year": "1992"
+    },
+    {
+     "name": "[Brian Cowen]",
+     "birth_year": "1960",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Leo Varadkar]",
+     "birth_year": "1979",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "1911",
+     "start_year": "1974"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "setup": "vector",
+   "rows": [
+    {
+     "name": "[Bertie Ahern]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Seán Lemass]",
+     "birth_year": "",
+     "start_year": "1959"
+    },
+    {
+     "name": "[Micheál Martin]",
+     "birth_year": "1960",
+     "start_year": "2025"
+    },
+    {
+     "name": "[Seán T. O'Kelly]",
+     "birth_year": "",
+     "start_year": "1945"
+    },
+    {
+     "name": "[Cearbhall Ó Dálaigh]",
+     "birth_year": "",
+     "start_year": "1974"
+    },
+    {
+     "name": "[Charles Haughey]",
+     "birth_year": "1925",
+     "start_year": "1979"
+    },
+    {
+     "name": "[John Bruton]",
+     "birth_year": "1947",
+     "start_year": "1994"
+    },
+    {
+     "name": "[Leo Varadkar]",
+     "birth_year": "1979",
+     "start_year": "2017"
+    },
+    {
+     "name": "[Brian Cowen]",
+     "birth_year": "1960",
+     "start_year": "2008"
+    },
+    {
+     "name": "[Liam Cosgrave]",
+     "birth_year": "1920",
+     "start_year": "1973"
+    },
+    {
+     "name": "[Michael D. Higgins]",
+     "birth_year": "1941",
+     "start_year": "2011"
+    },
+    {
+     "name": "[Mary McAleese]",
+     "birth_year": "1951",
+     "start_year": "1997"
+    },
+    {
+     "name": "[Patrick Hillery]",
+     "birth_year": "1923",
+     "start_year": "1976"
+    },
+    {
+     "name": "[Erskine Hamilton Childers]",
+     "birth_year": "1905",
+     "start_year": "1973"
+    },
+    {
+     "name": "[John A. Costello]",
+     "birth_year": "1891",
+     "start_year": "1948"
+    },
+    {
+     "name": "[Garret FitzGerald]",
+     "birth_year": "1926",
+     "start_year": "1981"
+    },
+    {
+     "name": "[Éamon de Valera]",
+     "birth_year": "1882",
+     "start_year": "1959"
+    },
+    {
+     "name": "[Douglas Hyde]",
+     "birth_year": "1860",
+     "start_year": "1938"
+    },
+    {
+     "name": "[Enda Kenny]",
+     "birth_year": "1951",
+     "start_year": "2011"
+    },
+    {
+     "name": "[Mary Robinson]",
+     "birth_year": "1944",
+     "start_year": "1990"
+    }
+   ],
+   "valid_json": true,
+   "finish": "stop",
+   "raw": null
+  }
+ ]
+}
