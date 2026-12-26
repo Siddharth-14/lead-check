@@ -25,7 +25,7 @@ function drawBoard() {
   const by = m => Object.fromEntries(S.boards[m].map(x => [x.setup, x.mean])), D = by("discovery"), I = by("item"), top = S.boards.row[0].mean;
   $("#rows").innerHTML = `<div class="lead head"><span>Search setup</span><span class="bar">Row F1</span><span class="r">Entity F1</span><span class="r">Cell F1</span></div>` +
     S.boards.row.map(x => `<div class="lead"><span><b>${NAME[x.setup]}</b><small>${WHAT[x.setup]}</small></span>
-      <span class="bar"><i style="width:${x.mean / top * 78}%;background:${color(x.setup)}"></i><span>${pct(x.mean)}</span></span>
+      <span class="bar"><i style="width:calc((100% - 4.5rem) * ${x.mean / top});background:${color(x.setup)}"></i><span>${pct(x.mean)}</span></span>
       <span class="r">${pct(D[x.setup])}</span><span class="r">${pct(I[x.setup])}</span></div>`).join("");
   $("#gaps").innerHTML = S.gaps.row.map((g, i) => `<button class="gap" role="radio" data-i="${i}"><b>${NAME[g.leader]} over ${NAME[g.other].toLowerCase()}, ${signed(g.gap)} points</b>${verdict(g.separate)}
       <span class="d">95% interval ${signed(g.lo)} to ${signed(g.hi)}. The order flips in ${pct(g.flip, 1)}% of redraws.</span></button>`).join("");
@@ -122,7 +122,7 @@ function drawGrader() {
   const now = grader === "row" ? st : le, avg = m => pct(mean(S.tasks.map(t => t.scores[m][grader])));
   const shift = Math.abs(le.gap - st.gap), noise = (now.hi - now.lo) / 2, share = shift / (shift + noise);
   $("#grade-say").innerHTML = `Under the ${grader === "row" ? "strict" : "lenient"} grader, ${NAME[a].toLowerCase()} scores ${avg(a)} and ${NAME[b].toLowerCase()} scores ${avg(b)}.<br>${verdict(now.separate)}`;
-  $("#grade-split").innerHTML = `<h3>What moves this gap more?</h3>` + [["Changing the grader", shift], ["Redrawing the tasks", noise]].map(([l, v]) => `<div class="lead" style="grid-template-columns:10.5rem minmax(0,1fr)"><span>${l}</span><span class="bar" style="grid-column:auto;grid-row:auto"><i style="width:${v / Math.max(shift, noise) * 62}%;background:var(--soft)"></i><span>${pct(v)}</span></span></div>`).join("") +
+  $("#grade-split").innerHTML = `<h3>What moves this gap more?</h3>` + [["Changing the grader", shift], ["Redrawing the tasks", noise]].map(([l, v]) => `<div class="lead" style="grid-template-columns:10.5rem minmax(0,1fr)"><span>${l}</span><span class="bar" style="grid-column:auto;grid-row:auto"><i style="width:calc((100% - 4.5rem) * ${v / Math.max(shift, noise)});background:var(--soft)"></i><span>${pct(v)}</span></span></div>`).join("") +
     `<p class="fine">In points. The first bar is the lenient gap minus the strict gap. The second is half the width of the 95% interval. Of the two together, grading is ${pct(share, 0)}%.</p>`;
 }
 

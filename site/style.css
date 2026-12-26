@@ -38,7 +38,7 @@ td { white-space: nowrap; } td.lab { white-space: normal; }
 .lead.head { color: var(--soft); font-size: .9375rem; }
 .lead .r { text-align: right; white-space: nowrap; min-width: 4rem; }
 .lead b { font-weight: 650; } .lead small { display: block; color: var(--soft); font-size: .875rem; line-height: 1.2; }
-.bar { display: flex; align-items: center; gap: .6rem; } .bar i { height: 1.4rem; border-radius: 0 4px 4px 0; min-width: 2px; } .bar span { font-weight: 650; font-size: 1.1875rem; }
+.bar { display: flex; align-items: center; gap: .6rem; } .bar i { flex: none; height: 1.4rem; border-radius: 0 4px 4px 0; min-width: 2px; } .bar span { font-weight: 650; font-size: 1.1875rem; }
 .gap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .1rem 1rem; width: 100%; padding: .7rem .9rem; margin-bottom: .35rem; border: 1px solid var(--line); border-radius: 6px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .gap:hover { background: var(--band); } .gap[aria-checked=true] { background: var(--band); border-color: var(--ink); box-shadow: inset 4px 0 0 var(--ink); }
 .gap b { font-weight: 650; } .gap .d { grid-column: 1 / -1; color: var(--soft); font-size: .9375rem; }
