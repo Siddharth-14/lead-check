@@ -26,7 +26,7 @@ def sparql(query):
 def wikipedia(**params):
     params.update(action="query", format="json", formatversion=2)
     out = get("https://en.wikipedia.org/w/api.php", params=params)
-    time.sleep(0.15)
+    time.sleep(0.5)
     return out
 
 def resolve_titles(names):

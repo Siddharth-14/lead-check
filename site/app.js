@@ -46,7 +46,7 @@ function pick(i) {
 }
 function drawTally() {
   const g = gapNow(), flips = Math.round(g.flip * 100);
-  $("#tally").innerHTML = `<h3>Out of 100 redraws of the same 40 tasks</h3><div class="ticks" role="img" aria-label="${NAME[g.leader]} leads in ${100 - flips} of 100 redraws, ${NAME[g.other]} in ${flips}">` +
+  $("#tally").innerHTML = `<h3>Out of every 100 redraws of the 40 tasks</h3><div class="ticks" role="img" aria-label="${NAME[g.leader]} leads in ${100 - flips} of 100 redraws, ${NAME[g.other]} in ${flips}">` +
     Array.from({ length: 100 }, (_, i) => `<i style="background:${color(i < 100 - flips ? g.leader : g.other)}"></i>`).join("") +
     `</div><p class="key"><span><i style="background:${color(g.leader)}"></i>${NAME[g.leader]} leads in ${100 - flips}</span><span><i style="background:${color(g.other)}"></i>${NAME[g.other]} leads in ${flips}</span></p>`;
 }
@@ -82,7 +82,7 @@ function drawCount() {
   const x = v => L + (v - 10) / 790 * (R - L), y = v => B - Math.min(v, top) / top * (B - T);
   $("#n-out").textContent = n;
   document.querySelectorAll("#presets button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.n === n));
-  $("#count-say").innerHTML = `With <b>${n} tasks</b>, a gap smaller than about <b>${pct(near)} points</b> looks like a tie. The ${NAME[g.leader].toLowerCase()} lead over ${NAME[g.other].toLowerCase()} is ${pct(g.gap)}, so it ${g.gap > near ? "would clear that bar" : "would not clear it"}.` + (n === 40 ? "" : " Simulated.");
+  $("#count-say").innerHTML = `With <b>${n} tasks</b>, a gap smaller than about <b>${pct(near)} points</b> looks like a tie. The ${NAME[g.leader].toLowerCase()} lead over ${NAME[g.other].toLowerCase()} is ${pct(g.gap)}, so it ${g.gap > near ? "would clear that bar" : "would not clear it"}.` + (n === 40 ? " This is the size I measured." : " This size is simulated.");
   const step = top > .2 ? .1 : .05; let grid = "";
   for (let v = 0; v <= top + 1e-9; v += step) grid += `<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v, 0)}</text>`;
   for (const v of [40, 200, 400, 600, 800]) grid += `<text x="${x(v)}" y="${B + 22}" text-anchor="${v === 800 ? "end" : "middle"}">${v}</text>`;

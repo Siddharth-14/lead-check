@@ -34,6 +34,7 @@ def values(qids, a):
                 v = str(int(m.group(1)))
             elif a["kind"] == "number": v = str(int(float(v)))
             out[r["item"].rsplit("/", 1)[1]].add(v)
+        if a["key"] == "start_year": out = {q: {min(v, key=int)} for q, v in out.items()}      # the question asks for the first term
     return out
 
 T0 = time.time()
