@@ -2,3 +2,4 @@ __pycache__/
 parts/
 *.gguf
 .venv/
+site/data/
