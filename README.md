@@ -4,15 +4,29 @@ Would a benchmark lead survive a different set of tasks?
 
 A leaderboard gives you one number per system. Run the same benchmark on a fresh batch of tasks and those numbers move, sometimes far enough to swap first and second place. Lead Check estimates how often that swap happens and how many tasks you'd need before a gap means something.
 
-I built it after reading that Exa 3.0 leads some benchmarks by under 2 points. It doesn't test Exa. It's a 40-task toy that shows how to ask the question.
+The question came from the Exa 3.0 launch, where three of the five published leads were under 2 points. Lead Check doesn't test Exa. It's a 40-task toy that shows how to ask the question.
 
 ## What the page does
 
 1. A leaderboard for three search setups, with a 95% interval and a flip rate on every gap.
 2. A task-count slider that shows the smallest gap a benchmark of that size can separate.
-3. The five published Exa 3.0 margins, with the assumptions you'd need to call each one a tie or a lead. You can edit all of them.
+3. The five published Exa 3.0 margins, with the assumptions that decide whether each one holds up. You can edit all of them.
 4. A strict and a lenient grader over the same answers, so you can compare a grading change with sampling noise.
 5. A box for your own per-task scores. The page does the sums in your browser and sends nothing.
+
+## What came out
+
+| Setup | Row F1 | Entity F1 | Cell F1 |
+|---|---|---|---|
+| Hybrid | 59.4 | 64.4 | 63.6 |
+| Vector | 58.9 | 64.0 | 62.9 |
+| Keyword | 52.0 | 57.5 | 56.3 |
+
+Hybrid leads vector by 0.5 points, and the order flips in 43% of redraws. Hybrid leads keyword by 7.4, and that lead holds.
+
+The surprise is vector over keyword. It's a 6.9-point lead, about as big as the one that holds, and it's still too close to call: the 95% interval runs from −0.1 to +14.1. Vector and keyword disagree more from task to task, so the same size of gap is worth less.
+
+Swapping the strict grader for the lenient one moved the hybrid lead over vector by 0.2 points. Redrawing the tasks moves it by about 6 either way.
 
 ## How the data was made
 
@@ -37,7 +51,9 @@ Qwen3-4B (Apache 2.0, 4-bit GGUF) reads the 20 passages and writes the table as 
 - Cell F1: single cells, counting the name as one.
 - Lenient: each row earns the share of its cells that are right, with half credit for text one letter out or a year out by one.
 
-Where Wikidata lists several values, such as a festival year and a release year, any of them counts as right.
+A row that exactly repeats an earlier one is dropped before scoring. Where Wikidata lists several values, such as a festival year and a release year, any of them counts as right.
+
+The grader stayed as first written. Reading the wrong answers afterwards turned up two quirks: "Warner Bros." is marked wrong against "Warner Bros. Records", and one table ran extra text into its titles. `build/05_score.py` scores everything again with both forgiven and saves it under `forgiving`. The biggest rise is 2.9 points, and none of the three calls changes.
 
 Every gap gets 2,000 paired resamples of the 40 tasks. The page uses the same random generator and seed as `build/05_score.py`, so its numbers match `data/scores.json`.
 
@@ -45,12 +61,12 @@ The task sizes above 40 come from resampling the 40 measured differences. The pu
 
 ## Gold audit
 
-An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. I left it as it was. The check covered cells, and it didn't look for names missing from a list. Each verdict is in `data/audit.json`.
+An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. It stayed as it was. The check covered cells and didn't look for names missing from a list. Each verdict is in `data/audit.json`.
 
 ## Limits
 
 - 40 tasks is small, and they all come from Wikidata. Don't read the ranking as a verdict on keyword or vector search.
-- The model is small and makes mistakes, so the gaps here may be wider than you'd see with a production system.
+- The model is small and makes mistakes. In 111 of its 1,801 rows it named something that wasn't in the passages it was given. The gaps here may be wider than you'd see with a production system.
 - No real search product was run. The Exa margins are Exa's own numbers, as reported by [MarkTechPost](https://www.marktechpost.com/2026/10/20/exa-3-0-search-api-lite/).
 - The bootstrap covers the luck of the task draw. It says nothing about prompts, model settings or a biased task list.
 

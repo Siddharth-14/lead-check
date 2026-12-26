@@ -1,0 +1,1664 @@
+{
+ "forgiving": {
+  "row": {
+   "keyword": 0.54141,
+   "vector": 0.60424,
+   "hybrid": 0.62336
+  },
+  "largest_rise": 0.02893,
+  "calls_changed": 0
+ },
+ "rows_model": 1801,
+ "rows_from_memory": 111,
+ "n_tasks": 40,
+ "resamples": 2000,
+ "seed": 7,
+ "setups": [
+  "keyword",
+  "vector",
+  "hybrid"
+ ],
+ "boards": {
+  "row": [
+   {
+    "setup": "hybrid",
+    "mean": 0.59443,
+    "median": 0.64912
+   },
+   {
+    "setup": "vector",
+    "mean": 0.58909,
+    "median": 0.64583
+   },
+   {
+    "setup": "keyword",
+    "mean": 0.51998,
+    "median": 0.61338
+   }
+  ],
+  "discovery": [
+   {
+    "setup": "hybrid",
+    "mean": 0.64435,
+    "median": 0.73506
+   },
+   {
+    "setup": "vector",
+    "mean": 0.64005,
+    "median": 0.68768
+   },
+   {
+    "setup": "keyword",
+    "mean": 0.57468,
+    "median": 0.63387
+   }
+  ],
+  "item": [
+   {
+    "setup": "hybrid",
+    "mean": 0.6356,
+    "median": 0.71544
+   },
+   {
+    "setup": "vector",
+    "mean": 0.62912,
+    "median": 0.66245
+   },
+   {
+    "setup": "keyword",
+    "mean": 0.563,
+    "median": 0.61338
+   }
+  ],
+  "lenient": [
+   {
+    "setup": "hybrid",
+    "mean": 0.62693,
+    "median": 0.68116
+   },
+   {
+    "setup": "vector",
+    "mean": 0.62355,
+    "median": 0.65657
+   },
+   {
+    "setup": "keyword",
+    "mean": 0.55595,
+    "median": 0.61338
+   }
+  ]
+ },
+ "gaps": {
+  "row": [
+   {
+    "leader": "vector",
+    "other": "keyword",
+    "gap": 0.0691,
+    "lo": -0.0011,
+    "hi": 0.14074,
+    "flip": 0.027,
+    "sd": 0.23057,
+    "differ": 1.0,
+    "separate": false
+   },
+   {
+    "leader": "hybrid",
+    "other": "keyword",
+    "gap": 0.07445,
+    "lo": 0.01954,
+    "hi": 0.13063,
+    "flip": 0.003,
+    "sd": 0.18227,
+    "differ": 0.9,
+    "separate": true
+   },
+   {
+    "leader": "hybrid",
+    "other": "vector",
+    "gap": 0.00534,
+    "lo": -0.05508,
+    "hi": 0.06585,
+    "flip": 0.4265,
+    "sd": 0.2017,
+    "differ": 0.95,
+    "separate": false
+   }
+  ],
+  "discovery": [
+   {
+    "leader": "vector",
+    "other": "keyword",
+    "gap": 0.06537,
+    "lo": -0.00453,
+    "hi": 0.14044,
+    "flip": 0.045,
+    "sd": 0.23945,
+    "differ": 1.0,
+    "separate": false
+   },
+   {
+    "leader": "hybrid",
+    "other": "keyword",
+    "gap": 0.06967,
+    "lo": 0.01235,
+    "hi": 0.12709,
+    "flip": 0.0055,
+    "sd": 0.18813,
+    "differ": 0.95,
+    "separate": true
+   },
+   {
+    "leader": "hybrid",
+    "other": "vector",
+    "gap": 0.0043,
+    "lo": -0.05677,
+    "hi": 0.06772,
+    "flip": 0.437,
+    "sd": 0.20438,
+    "differ": 0.9,
+    "separate": false
+   }
+  ],
+  "item": [
+   {
+    "leader": "vector",
+    "other": "keyword",
+    "gap": 0.06612,
+    "lo": -0.00288,
+    "hi": 0.13902,
+    "flip": 0.032,
+    "sd": 0.23181,
+    "differ": 1.0,
+    "separate": false
+   },
+   {
+    "leader": "hybrid",
+    "other": "keyword",
+    "gap": 0.0726,
+    "lo": 0.017,
+    "hi": 0.12816,
+    "flip": 0.002,
+    "sd": 0.18118,
+    "differ": 0.925,
+    "separate": true
+   },
+   {
+    "leader": "hybrid",
+    "other": "vector",
+    "gap": 0.00648,
+    "lo": -0.05294,
+    "hi": 0.06644,
+    "flip": 0.4105,
+    "sd": 0.19626,
+    "differ": 0.975,
+    "separate": false
+   }
+  ],
+  "lenient": [
+   {
+    "leader": "vector",
+    "other": "keyword",
+    "gap": 0.0676,
+    "lo": -0.00205,
+    "hi": 0.14106,
+    "flip": 0.0315,
+    "sd": 0.23578,
+    "differ": 1.0,
+    "separate": false
+   },
+   {
+    "leader": "hybrid",
+    "other": "keyword",
+    "gap": 0.07098,
+    "lo": 0.01451,
+    "hi": 0.12811,
+    "flip": 0.0045,
+    "sd": 0.18635,
+    "differ": 0.95,
+    "separate": true
+   },
+   {
+    "leader": "hybrid",
+    "other": "vector",
+    "gap": 0.00338,
+    "lo": -0.05677,
+    "hi": 0.0654,
+    "flip": 0.453,
+    "sd": 0.20176,
+    "differ": 0.95,
+    "separate": false
+   }
+  ]
+ },
+ "recall_at_20": {
+  "keyword": 0.57425,
+  "vector": 0.72005,
+  "hybrid": 0.73084
+ },
+ "model": "Qwen/Qwen3-4B-GGUF",
+ "model_file": "Qwen3-4B-Q4_K_M.gguf",
+ "invalid": 0,
+ "rows_gold": 529,
+ "tasks": [
+  {
+   "id": "nobel-physics-the-netherlands",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Physics who was born in what is now the Netherlands.",
+   "rows": 9,
+   "scores": {
+    "keyword": {
+     "row": 0.18182,
+     "discovery": 0.18182,
+     "item": 0.18182,
+     "lenient": 0.18182,
+     "n_pred": 2,
+     "n_right": 1,
+     "n_found": 1
+    },
+    "vector": {
+     "row": 0.625,
+     "discovery": 0.625,
+     "item": 0.625,
+     "lenient": 0.625,
+     "n_pred": 7,
+     "n_right": 5,
+     "n_found": 5
+    },
+    "hybrid": {
+     "row": 0.26667,
+     "discovery": 0.26667,
+     "item": 0.26667,
+     "lenient": 0.26667,
+     "n_pred": 6,
+     "n_right": 2,
+     "n_found": 2
+    }
+   }
+  },
+  {
+   "id": "film-quentin-tarantino",
+   "family": "film",
+   "question": "Find every film directed by Quentin Tarantino.",
+   "rows": 13,
+   "scores": {
+    "keyword": {
+     "row": 0.62069,
+     "discovery": 0.62069,
+     "item": 0.62069,
+     "lenient": 0.62069,
+     "n_pred": 16,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.4,
+     "discovery": 0.5,
+     "item": 0.43333,
+     "lenient": 0.45,
+     "n_pred": 7,
+     "n_right": 4,
+     "n_found": 5
+    },
+    "hybrid": {
+     "row": 0.58065,
+     "discovery": 0.58065,
+     "item": 0.62069,
+     "lenient": 0.58065,
+     "n_pred": 18,
+     "n_right": 9,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "album-radiohead",
+   "family": "album",
+   "question": "Find every studio album by Radiohead.",
+   "rows": 9,
+   "scores": {
+    "keyword": {
+     "row": 0.66667,
+     "discovery": 0.75,
+     "item": 0.72222,
+     "lenient": 0.72222,
+     "n_pred": 15,
+     "n_right": 8,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.59259,
+     "discovery": 0.66667,
+     "item": 0.65823,
+     "lenient": 0.64198,
+     "n_pred": 18,
+     "n_right": 8,
+     "n_found": 9
+    },
+    "hybrid": {
+     "row": 0.55172,
+     "discovery": 0.62069,
+     "item": 0.5977,
+     "lenient": 0.5977,
+     "n_pred": 20,
+     "n_right": 8,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "office-prime-minister-of-india",
+   "family": "office",
+   "question": "Find every person who has served as Prime Minister of India.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.45455,
+     "discovery": 0.45455,
+     "item": 0.45455,
+     "lenient": 0.45455,
+     "n_pred": 7,
+     "n_right": 5,
+     "n_found": 5
+    },
+    "vector": {
+     "row": 0.68571,
+     "discovery": 0.74286,
+     "item": 0.72381,
+     "lenient": 0.72381,
+     "n_pred": 20,
+     "n_right": 12,
+     "n_found": 13
+    },
+    "hybrid": {
+     "row": 0.68571,
+     "discovery": 0.74286,
+     "item": 0.72381,
+     "lenient": 0.72381,
+     "n_pred": 20,
+     "n_right": 12,
+     "n_found": 13
+    }
+   }
+  },
+  {
+   "id": "novel-virginia-woolf",
+   "family": "novel",
+   "question": "Find every novel written by Virginia Woolf.",
+   "rows": 10,
+   "scores": {
+    "keyword": {
+     "row": 0.78261,
+     "discovery": 0.78261,
+     "item": 0.85714,
+     "lenient": 0.78261,
+     "n_pred": 13,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.66667,
+     "discovery": 0.66667,
+     "item": 0.8,
+     "lenient": 0.66667,
+     "n_pred": 20,
+     "n_right": 10,
+     "n_found": 10
+    },
+    "hybrid": {
+     "row": 0.94737,
+     "discovery": 0.94737,
+     "item": 0.94737,
+     "lenient": 0.94737,
+     "n_pred": 9,
+     "n_right": 9,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "element-lanthanide",
+   "family": "element",
+   "question": "Find every chemical element in the lanthanide series, from lanthanum to lutetium.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.75862,
+     "discovery": 0.75862,
+     "item": 0.75862,
+     "lenient": 0.75862,
+     "n_pred": 14,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "vector": {
+     "row": 0.51429,
+     "discovery": 0.51429,
+     "item": 0.51429,
+     "lenient": 0.51429,
+     "n_pred": 20,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "hybrid": {
+     "row": 0.88889,
+     "discovery": 0.88889,
+     "item": 0.88889,
+     "lenient": 0.88889,
+     "n_pred": 12,
+     "n_right": 12,
+     "n_found": 12
+    }
+   }
+  },
+  {
+   "id": "country-south-america",
+   "family": "country",
+   "question": "Find every country in South America.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.73333,
+     "discovery": 0.8,
+     "item": 0.76667,
+     "lenient": 0.76667,
+     "n_pred": 18,
+     "n_right": 11,
+     "n_found": 12
+    },
+    "vector": {
+     "row": 0.77419,
+     "discovery": 0.77419,
+     "item": 0.77419,
+     "lenient": 0.77419,
+     "n_pred": 19,
+     "n_right": 12,
+     "n_found": 12
+    },
+    "hybrid": {
+     "row": 0.75862,
+     "discovery": 0.82759,
+     "item": 0.7931,
+     "lenient": 0.7931,
+     "n_pred": 17,
+     "n_right": 11,
+     "n_found": 12
+    }
+   }
+  },
+  {
+   "id": "nobel-literature-france",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Literature who was born in what is now France.",
+   "rows": 13,
+   "scores": {
+    "keyword": {
+     "row": 0.21053,
+     "discovery": 0.21053,
+     "item": 0.21053,
+     "lenient": 0.21053,
+     "n_pred": 6,
+     "n_right": 2,
+     "n_found": 2
+    },
+    "vector": {
+     "row": 0.69231,
+     "discovery": 0.69231,
+     "item": 0.69231,
+     "lenient": 0.69231,
+     "n_pred": 13,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "hybrid": {
+     "row": 0.63158,
+     "discovery": 0.63158,
+     "item": 0.63158,
+     "lenient": 0.63158,
+     "n_pred": 6,
+     "n_right": 6,
+     "n_found": 6
+    }
+   }
+  },
+  {
+   "id": "film-david-fincher",
+   "family": "film",
+   "question": "Find every film directed by David Fincher.",
+   "rows": 13,
+   "scores": {
+    "keyword": {
+     "row": 0.62069,
+     "discovery": 0.68966,
+     "item": 0.66667,
+     "lenient": 0.66667,
+     "n_pred": 16,
+     "n_right": 9,
+     "n_found": 10
+    },
+    "vector": {
+     "row": 0.35294,
+     "discovery": 0.35294,
+     "item": 0.35294,
+     "lenient": 0.35294,
+     "n_pred": 4,
+     "n_right": 3,
+     "n_found": 3
+    },
+    "hybrid": {
+     "row": 0.2963,
+     "discovery": 0.37037,
+     "item": 0.37333,
+     "lenient": 0.34568,
+     "n_pred": 14,
+     "n_right": 4,
+     "n_found": 5
+    }
+   }
+  },
+  {
+   "id": "album-metallica",
+   "family": "album",
+   "question": "Find every studio album by Metallica.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.81818,
+     "discovery": 0.81818,
+     "item": 0.81818,
+     "lenient": 0.81818,
+     "n_pred": 10,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.70968,
+     "discovery": 0.70968,
+     "item": 0.70968,
+     "lenient": 0.70968,
+     "n_pred": 19,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "hybrid": {
+     "row": 0.95652,
+     "discovery": 0.95652,
+     "item": 0.95652,
+     "lenient": 0.95652,
+     "n_pred": 11,
+     "n_right": 11,
+     "n_found": 11
+    }
+   }
+  },
+  {
+   "id": "office-president-of-india",
+   "family": "office",
+   "question": "Find every person who has served as President of India.",
+   "rows": 17,
+   "scores": {
+    "keyword": {
+     "row": 0.32,
+     "discovery": 0.4,
+     "item": 0.37333,
+     "lenient": 0.37333,
+     "n_pred": 8,
+     "n_right": 4,
+     "n_found": 5
+    },
+    "vector": {
+     "row": 0.55556,
+     "discovery": 0.66667,
+     "item": 0.62963,
+     "lenient": 0.62963,
+     "n_pred": 19,
+     "n_right": 10,
+     "n_found": 12
+    },
+    "hybrid": {
+     "row": 0.66667,
+     "discovery": 0.72727,
+     "item": 0.70707,
+     "lenient": 0.70707,
+     "n_pred": 16,
+     "n_right": 11,
+     "n_found": 12
+    }
+   }
+  },
+  {
+   "id": "novel-toni-morrison",
+   "family": "novel",
+   "question": "Find every novel written by Toni Morrison.",
+   "rows": 11,
+   "scores": {
+    "keyword": {
+     "row": 0.90909,
+     "discovery": 1.0,
+     "item": 0.95455,
+     "lenient": 0.97727,
+     "n_pred": 11,
+     "n_right": 10,
+     "n_found": 11
+    },
+    "vector": {
+     "row": 0.95238,
+     "discovery": 0.95238,
+     "item": 0.95238,
+     "lenient": 0.95238,
+     "n_pred": 10,
+     "n_right": 10,
+     "n_found": 10
+    },
+    "hybrid": {
+     "row": 0.90909,
+     "discovery": 1.0,
+     "item": 0.95455,
+     "lenient": 0.97727,
+     "n_pred": 11,
+     "n_right": 10,
+     "n_found": 11
+    }
+   }
+  },
+  {
+   "id": "element-actinide",
+   "family": "element",
+   "question": "Find every chemical element in the actinide series, from actinium to lawrencium.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.60606,
+     "discovery": 0.60606,
+     "item": 0.60606,
+     "lenient": 0.60606,
+     "n_pred": 18,
+     "n_right": 10,
+     "n_found": 10
+    },
+    "vector": {
+     "row": 0.96552,
+     "discovery": 0.96552,
+     "item": 0.96552,
+     "lenient": 0.96552,
+     "n_pred": 14,
+     "n_right": 14,
+     "n_found": 14
+    },
+    "hybrid": {
+     "row": 0.66667,
+     "discovery": 0.66667,
+     "item": 0.66667,
+     "lenient": 0.66667,
+     "n_pred": 18,
+     "n_right": 11,
+     "n_found": 11
+    }
+   }
+  },
+  {
+   "id": "country-asean",
+   "family": "country",
+   "question": "Find every country that is a member of ASEAN.",
+   "rows": 11,
+   "scores": {
+    "keyword": {
+     "row": 0.95652,
+     "discovery": 0.95652,
+     "item": 0.95652,
+     "lenient": 0.95652,
+     "n_pred": 12,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "vector": {
+     "row": 0.73333,
+     "discovery": 0.73333,
+     "item": 0.73333,
+     "lenient": 0.73333,
+     "n_pred": 19,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "hybrid": {
+     "row": 0.91667,
+     "discovery": 0.91667,
+     "item": 0.91667,
+     "lenient": 0.91667,
+     "n_pred": 13,
+     "n_right": 11,
+     "n_found": 11
+    }
+   }
+  },
+  {
+   "id": "nobel-medicine-germany",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Medicine who was born in what is now Germany.",
+   "rows": 20,
+   "scores": {
+    "keyword": {
+     "row": 0.2963,
+     "discovery": 0.2963,
+     "item": 0.2963,
+     "lenient": 0.2963,
+     "n_pred": 7,
+     "n_right": 4,
+     "n_found": 4
+    },
+    "vector": {
+     "row": 0.48485,
+     "discovery": 0.48485,
+     "item": 0.48485,
+     "lenient": 0.48485,
+     "n_pred": 13,
+     "n_right": 8,
+     "n_found": 8
+    },
+    "hybrid": {
+     "row": 0.36364,
+     "discovery": 0.36364,
+     "item": 0.36364,
+     "lenient": 0.36364,
+     "n_pred": 13,
+     "n_right": 6,
+     "n_found": 6
+    }
+   }
+  },
+  {
+   "id": "film-andrei-tarkovsky",
+   "family": "film",
+   "question": "Find every film directed by Andrei Tarkovsky.",
+   "rows": 9,
+   "scores": {
+    "keyword": {
+     "row": 0.82353,
+     "discovery": 0.94118,
+     "item": 0.90196,
+     "lenient": 0.90196,
+     "n_pred": 8,
+     "n_right": 7,
+     "n_found": 8
+    },
+    "vector": {
+     "row": 0.5,
+     "discovery": 0.7,
+     "item": 0.63333,
+     "lenient": 0.63333,
+     "n_pred": 11,
+     "n_right": 5,
+     "n_found": 7
+    },
+    "hybrid": {
+     "row": 0.6087,
+     "discovery": 0.78261,
+     "item": 0.75,
+     "lenient": 0.69565,
+     "n_pred": 14,
+     "n_right": 7,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "album-coldplay",
+   "family": "album",
+   "question": "Find every studio album by Coldplay.",
+   "rows": 10,
+   "scores": {
+    "keyword": {
+     "row": 0.53333,
+     "discovery": 0.53333,
+     "item": 0.53333,
+     "lenient": 0.53333,
+     "n_pred": 20,
+     "n_right": 8,
+     "n_found": 8
+    },
+    "vector": {
+     "row": 0.68966,
+     "discovery": 0.68966,
+     "item": 0.68966,
+     "lenient": 0.68966,
+     "n_pred": 19,
+     "n_right": 10,
+     "n_found": 10
+    },
+    "hybrid": {
+     "row": 0.28571,
+     "discovery": 0.28571,
+     "item": 0.28571,
+     "lenient": 0.28571,
+     "n_pred": 18,
+     "n_right": 4,
+     "n_found": 4
+    }
+   }
+  },
+  {
+   "id": "office-president-of-ireland",
+   "family": "office",
+   "question": "Find every person who has served as President of Ireland.",
+   "rows": 10,
+   "scores": {
+    "keyword": {
+     "row": 0.4,
+     "discovery": 0.4,
+     "item": 0.4,
+     "lenient": 0.4,
+     "n_pred": 5,
+     "n_right": 3,
+     "n_found": 3
+    },
+    "vector": {
+     "row": 0.71429,
+     "discovery": 0.71429,
+     "item": 0.71429,
+     "lenient": 0.71429,
+     "n_pred": 18,
+     "n_right": 10,
+     "n_found": 10
+    },
+    "hybrid": {
+     "row": 0.94737,
+     "discovery": 0.94737,
+     "item": 0.94737,
+     "lenient": 0.94737,
+     "n_pred": 9,
+     "n_right": 9,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "novel-kurt-vonnegut",
+   "family": "novel",
+   "question": "Find every novel written by Kurt Vonnegut.",
+   "rows": 14,
+   "scores": {
+    "keyword": {
+     "row": 0.77419,
+     "discovery": 0.83871,
+     "item": 0.80645,
+     "lenient": 0.82258,
+     "n_pred": 17,
+     "n_right": 12,
+     "n_found": 13
+    },
+    "vector": {
+     "row": 0.66667,
+     "discovery": 0.66667,
+     "item": 0.66667,
+     "lenient": 0.66667,
+     "n_pred": 7,
+     "n_right": 7,
+     "n_found": 7
+    },
+    "hybrid": {
+     "row": 0.88889,
+     "discovery": 0.96296,
+     "item": 0.92593,
+     "lenient": 0.94444,
+     "n_pred": 13,
+     "n_right": 12,
+     "n_found": 13
+    }
+   }
+  },
+  {
+   "id": "element-period-4",
+   "family": "element",
+   "question": "Find every chemical element in period 4 of the periodic table.",
+   "rows": 18,
+   "scores": {
+    "keyword": {
+     "row": 0.0,
+     "discovery": 0.0,
+     "item": 0.0,
+     "lenient": 0.0,
+     "n_pred": 6,
+     "n_right": 0,
+     "n_found": 0
+    },
+    "vector": {
+     "row": 0.10526,
+     "discovery": 0.10526,
+     "item": 0.10526,
+     "lenient": 0.10526,
+     "n_pred": 20,
+     "n_right": 2,
+     "n_found": 2
+    },
+    "hybrid": {
+     "row": 0.07692,
+     "discovery": 0.07692,
+     "item": 0.07692,
+     "lenient": 0.07692,
+     "n_pred": 8,
+     "n_right": 1,
+     "n_found": 1
+    }
+   }
+  },
+  {
+   "id": "country-landlocked-africa",
+   "family": "country",
+   "question": "Find every country in Africa that has no coastline.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.4,
+     "discovery": 0.44444,
+     "item": 0.42222,
+     "lenient": 0.43333,
+     "n_pred": 30,
+     "n_right": 9,
+     "n_found": 10
+    },
+    "vector": {
+     "row": 0.39024,
+     "discovery": 0.43902,
+     "item": 0.41463,
+     "lenient": 0.42683,
+     "n_pred": 26,
+     "n_right": 8,
+     "n_found": 9
+    },
+    "hybrid": {
+     "row": 0.25,
+     "discovery": 0.25,
+     "item": 0.25,
+     "lenient": 0.25,
+     "n_pred": 9,
+     "n_right": 3,
+     "n_found": 3
+    }
+   }
+  },
+  {
+   "id": "nobel-chemistry-france",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Chemistry who was born in what is now France.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.22222,
+     "discovery": 0.22222,
+     "item": 0.22222,
+     "lenient": 0.22222,
+     "n_pred": 15,
+     "n_right": 3,
+     "n_found": 3
+    },
+    "vector": {
+     "row": 0.2069,
+     "discovery": 0.2069,
+     "item": 0.2069,
+     "lenient": 0.2069,
+     "n_pred": 17,
+     "n_right": 3,
+     "n_found": 3
+    },
+    "hybrid": {
+     "row": 0.4,
+     "discovery": 0.4,
+     "item": 0.4,
+     "lenient": 0.4,
+     "n_pred": 8,
+     "n_right": 4,
+     "n_found": 4
+    }
+   }
+  },
+  {
+   "id": "film-bong-joon-ho",
+   "family": "film",
+   "question": "Find every film directed by Bong Joon-ho.",
+   "rows": 9,
+   "scores": {
+    "keyword": {
+     "row": 0.66667,
+     "discovery": 0.75,
+     "item": 0.72222,
+     "lenient": 0.72222,
+     "n_pred": 15,
+     "n_right": 8,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.30769,
+     "discovery": 0.38462,
+     "item": 0.4,
+     "lenient": 0.35897,
+     "n_pred": 17,
+     "n_right": 4,
+     "n_found": 5
+    },
+    "hybrid": {
+     "row": 0.66667,
+     "discovery": 0.7619,
+     "item": 0.73016,
+     "lenient": 0.73016,
+     "n_pred": 12,
+     "n_right": 7,
+     "n_found": 8
+    }
+   }
+  },
+  {
+   "id": "album-led-zeppelin",
+   "family": "album",
+   "question": "Find every studio album by Led Zeppelin.",
+   "rows": 9,
+   "scores": {
+    "keyword": {
+     "row": 1.0,
+     "discovery": 1.0,
+     "item": 1.0,
+     "lenient": 1.0,
+     "n_pred": 9,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "vector": {
+     "row": 0.72,
+     "discovery": 0.72,
+     "item": 0.73973,
+     "lenient": 0.72,
+     "n_pred": 16,
+     "n_right": 9,
+     "n_found": 9
+    },
+    "hybrid": {
+     "row": 1.0,
+     "discovery": 1.0,
+     "item": 1.0,
+     "lenient": 1.0,
+     "n_pred": 9,
+     "n_right": 9,
+     "n_found": 9
+    }
+   }
+  },
+  {
+   "id": "office-taoiseach-of-ireland",
+   "family": "office",
+   "question": "Find every person who has served as Taoiseach of Ireland.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.4,
+     "discovery": 0.4,
+     "item": 0.4,
+     "lenient": 0.4,
+     "n_pred": 5,
+     "n_right": 4,
+     "n_found": 4
+    },
+    "vector": {
+     "row": 0.51429,
+     "discovery": 0.68571,
+     "item": 0.64706,
+     "lenient": 0.62857,
+     "n_pred": 20,
+     "n_right": 9,
+     "n_found": 12
+    },
+    "hybrid": {
+     "row": 0.53846,
+     "discovery": 0.53846,
+     "item": 0.53846,
+     "lenient": 0.53846,
+     "n_pred": 11,
+     "n_right": 7,
+     "n_found": 7
+    }
+   }
+  },
+  {
+   "id": "novel-haruki-murakami",
+   "family": "novel",
+   "question": "Find every novel written by Haruki Murakami.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.83871,
+     "discovery": 0.96774,
+     "item": 0.94915,
+     "lenient": 0.90323,
+     "n_pred": 16,
+     "n_right": 13,
+     "n_found": 15
+    },
+    "vector": {
+     "row": 0.74286,
+     "discovery": 0.8,
+     "item": 0.79412,
+     "lenient": 0.77143,
+     "n_pred": 20,
+     "n_right": 13,
+     "n_found": 14
+    },
+    "hybrid": {
+     "row": 0.8,
+     "discovery": 0.85714,
+     "item": 0.90625,
+     "lenient": 0.82857,
+     "n_pred": 20,
+     "n_right": 14,
+     "n_found": 15
+    }
+   }
+  },
+  {
+   "id": "element-period-5",
+   "family": "element",
+   "question": "Find every chemical element in period 5 of the periodic table.",
+   "rows": 18,
+   "scores": {
+    "keyword": {
+     "row": 0.0,
+     "discovery": 0.0,
+     "item": 0.0,
+     "lenient": 0.0,
+     "n_pred": 1,
+     "n_right": 0,
+     "n_found": 0
+    },
+    "vector": {
+     "row": 0.05263,
+     "discovery": 0.05263,
+     "item": 0.05263,
+     "lenient": 0.05263,
+     "n_pred": 20,
+     "n_right": 1,
+     "n_found": 1
+    },
+    "hybrid": {
+     "row": 0.11765,
+     "discovery": 0.11765,
+     "item": 0.11765,
+     "lenient": 0.11765,
+     "n_pred": 16,
+     "n_right": 2,
+     "n_found": 2
+    }
+   }
+  },
+  {
+   "id": "country-sadc",
+   "family": "country",
+   "question": "Find every country that is a member of the Southern African Development Community.",
+   "rows": 16,
+   "scores": {
+    "keyword": {
+     "row": 0.66667,
+     "discovery": 0.72222,
+     "item": 0.69444,
+     "lenient": 0.69444,
+     "n_pred": 20,
+     "n_right": 12,
+     "n_found": 13
+    },
+    "vector": {
+     "row": 0.69231,
+     "discovery": 0.76923,
+     "item": 0.73077,
+     "lenient": 0.73077,
+     "n_pred": 10,
+     "n_right": 9,
+     "n_found": 10
+    },
+    "hybrid": {
+     "row": 0.54545,
+     "discovery": 0.54545,
+     "item": 0.54545,
+     "lenient": 0.54545,
+     "n_pred": 6,
+     "n_right": 6,
+     "n_found": 6
+    }
+   }
+  },
+  {
+   "id": "nobel-physics-japan",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Physics who was born in what is now Japan.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.22222,
+     "discovery": 0.22222,
+     "item": 0.22222,
+     "lenient": 0.22222,
+     "n_pred": 6,
+     "n_right": 2,
+     "n_found": 2
+    },
+    "vector": {
+     "row": 0.52632,
+     "discovery": 0.52632,
+     "item": 0.52632,
+     "lenient": 0.52632,
+     "n_pred": 7,
+     "n_right": 5,
+     "n_found": 5
+    },
+    "hybrid": {
+     "row": 0.26667,
+     "discovery": 0.26667,
+     "item": 0.26667,
+     "lenient": 0.26667,
+     "n_pred": 18,
+     "n_right": 4,
+     "n_found": 4
+    }
+   }
+  },
+  {
+   "id": "album-queen",
+   "family": "album",
+   "question": "Find every studio album by Queen.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.74074,
+     "discovery": 0.88889,
+     "item": 0.83951,
+     "lenient": 0.83951,
+     "n_pred": 12,
+     "n_right": 10,
+     "n_found": 12
+    },
+    "vector": {
+     "row": 0.8,
+     "discovery": 0.85714,
+     "item": 0.8381,
+     "lenient": 0.8381,
+     "n_pred": 20,
+     "n_right": 14,
+     "n_found": 15
+    },
+    "hybrid": {
+     "row": 0.74286,
+     "discovery": 0.85714,
+     "item": 0.81905,
+     "lenient": 0.81905,
+     "n_pred": 20,
+     "n_right": 13,
+     "n_found": 15
+    }
+   }
+  },
+  {
+   "id": "office-president-of-finland",
+   "family": "office",
+   "question": "Find every person who has served as President of Finland.",
+   "rows": 13,
+   "scores": {
+    "keyword": {
+     "row": 0.53333,
+     "discovery": 0.53333,
+     "item": 0.53333,
+     "lenient": 0.53333,
+     "n_pred": 17,
+     "n_right": 8,
+     "n_found": 8
+    },
+    "vector": {
+     "row": 1.0,
+     "discovery": 1.0,
+     "item": 1.0,
+     "lenient": 1.0,
+     "n_pred": 13,
+     "n_right": 13,
+     "n_found": 13
+    },
+    "hybrid": {
+     "row": 0.96,
+     "discovery": 0.96,
+     "item": 0.96,
+     "lenient": 0.96,
+     "n_pred": 12,
+     "n_right": 12,
+     "n_found": 12
+    }
+   }
+  },
+  {
+   "id": "novel-kazuo-ishiguro",
+   "family": "novel",
+   "question": "Find every novel written by Kazuo Ishiguro.",
+   "rows": 8,
+   "scores": {
+    "keyword": {
+     "row": 0.66667,
+     "discovery": 0.66667,
+     "item": 0.8,
+     "lenient": 0.66667,
+     "n_pred": 16,
+     "n_right": 8,
+     "n_found": 8
+    },
+    "vector": {
+     "row": 0.57143,
+     "discovery": 0.57143,
+     "item": 0.64,
+     "lenient": 0.57143,
+     "n_pred": 20,
+     "n_right": 8,
+     "n_found": 8
+    },
+    "hybrid": {
+     "row": 0.57143,
+     "discovery": 0.57143,
+     "item": 0.72727,
+     "lenient": 0.57143,
+     "n_pred": 20,
+     "n_right": 8,
+     "n_found": 8
+    }
+   }
+  },
+  {
+   "id": "nobel-medicine-france",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Medicine who was born in what is now France.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.16667,
+     "discovery": 0.16667,
+     "item": 0.16667,
+     "lenient": 0.16667,
+     "n_pred": 12,
+     "n_right": 2,
+     "n_found": 2
+    },
+    "vector": {
+     "row": 0.3871,
+     "discovery": 0.45161,
+     "item": 0.43011,
+     "lenient": 0.43011,
+     "n_pred": 19,
+     "n_right": 6,
+     "n_found": 7
+    },
+    "hybrid": {
+     "row": 0.27586,
+     "discovery": 0.27586,
+     "item": 0.27586,
+     "lenient": 0.27586,
+     "n_pred": 17,
+     "n_right": 4,
+     "n_found": 4
+    }
+   }
+  },
+  {
+   "id": "album-u2",
+   "family": "album",
+   "question": "Find every studio album by U2.",
+   "rows": 14,
+   "scores": {
+    "keyword": {
+     "row": 0.64706,
+     "discovery": 0.64706,
+     "item": 0.64706,
+     "lenient": 0.64706,
+     "n_pred": 20,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "vector": {
+     "row": 0.85714,
+     "discovery": 1.0,
+     "item": 0.95238,
+     "lenient": 0.95238,
+     "n_pred": 14,
+     "n_right": 12,
+     "n_found": 14
+    },
+    "hybrid": {
+     "row": 0.92857,
+     "discovery": 1.0,
+     "item": 0.97619,
+     "lenient": 0.97619,
+     "n_pred": 14,
+     "n_right": 13,
+     "n_found": 14
+    }
+   }
+  },
+  {
+   "id": "office-prime-minister-of-israel",
+   "family": "office",
+   "question": "Find every person who has served as Prime Minister of Israel.",
+   "rows": 16,
+   "scores": {
+    "keyword": {
+     "row": 0.45455,
+     "discovery": 0.54545,
+     "item": 0.51515,
+     "lenient": 0.51515,
+     "n_pred": 6,
+     "n_right": 5,
+     "n_found": 6
+    },
+    "vector": {
+     "row": 0.74286,
+     "discovery": 0.8,
+     "item": 0.78095,
+     "lenient": 0.82857,
+     "n_pred": 19,
+     "n_right": 13,
+     "n_found": 14
+    },
+    "hybrid": {
+     "row": 0.76471,
+     "discovery": 0.82353,
+     "item": 0.80392,
+     "lenient": 0.80392,
+     "n_pred": 18,
+     "n_right": 13,
+     "n_found": 14
+    }
+   }
+  },
+  {
+   "id": "novel-cormac-mccarthy",
+   "family": "novel",
+   "question": "Find every novel written by Cormac McCarthy.",
+   "rows": 12,
+   "scores": {
+    "keyword": {
+     "row": 0.70968,
+     "discovery": 0.77419,
+     "item": 0.83636,
+     "lenient": 0.75806,
+     "n_pred": 19,
+     "n_right": 11,
+     "n_found": 12
+    },
+    "vector": {
+     "row": 0.91667,
+     "discovery": 1.0,
+     "item": 0.95833,
+     "lenient": 0.97917,
+     "n_pred": 12,
+     "n_right": 11,
+     "n_found": 12
+    },
+    "hybrid": {
+     "row": 0.6875,
+     "discovery": 0.75,
+     "item": 0.76667,
+     "lenient": 0.73438,
+     "n_pred": 20,
+     "n_right": 11,
+     "n_found": 12
+    }
+   }
+  },
+  {
+   "id": "nobel-physics-france",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Prize in Physics who was born in what is now France.",
+   "rows": 13,
+   "scores": {
+    "keyword": {
+     "row": 0.11111,
+     "discovery": 0.11111,
+     "item": 0.11111,
+     "lenient": 0.11111,
+     "n_pred": 5,
+     "n_right": 1,
+     "n_found": 1
+    },
+    "vector": {
+     "row": 0.54545,
+     "discovery": 0.54545,
+     "item": 0.54545,
+     "lenient": 0.54545,
+     "n_pred": 9,
+     "n_right": 6,
+     "n_found": 6
+    },
+    "hybrid": {
+     "row": 0.16,
+     "discovery": 0.16,
+     "item": 0.16,
+     "lenient": 0.16,
+     "n_pred": 12,
+     "n_right": 2,
+     "n_found": 2
+    }
+   }
+  },
+  {
+   "id": "album-rem",
+   "family": "album",
+   "question": "Find every studio album by R.E.M..",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.0,
+     "discovery": 0.85714,
+     "item": 0.57143,
+     "lenient": 0.57143,
+     "n_pred": 20,
+     "n_right": 0,
+     "n_found": 15
+    },
+    "vector": {
+     "row": 0.24242,
+     "discovery": 0.84848,
+     "item": 0.64646,
+     "lenient": 0.64646,
+     "n_pred": 18,
+     "n_right": 4,
+     "n_found": 14
+    },
+    "hybrid": {
+     "row": 0.0,
+     "discovery": 0.8,
+     "item": 0.53333,
+     "lenient": 0.53333,
+     "n_pred": 20,
+     "n_right": 0,
+     "n_found": 14
+    }
+   }
+  },
+  {
+   "id": "office-president-of-south-korea",
+   "family": "office",
+   "question": "Find every person who has served as President of South Korea.",
+   "rows": 15,
+   "scores": {
+    "keyword": {
+     "row": 0.81481,
+     "discovery": 0.81481,
+     "item": 0.81481,
+     "lenient": 0.81481,
+     "n_pred": 12,
+     "n_right": 11,
+     "n_found": 11
+    },
+    "vector": {
+     "row": 0.75,
+     "discovery": 0.75,
+     "item": 0.75,
+     "lenient": 0.75,
+     "n_pred": 17,
+     "n_right": 12,
+     "n_found": 12
+    },
+    "hybrid": {
+     "row": 1.0,
+     "discovery": 1.0,
+     "item": 1.0,
+     "lenient": 1.0,
+     "n_pred": 15,
+     "n_right": 15,
+     "n_found": 15
+    }
+   }
+  },
+  {
+   "id": "nobel-peace-the-united-states",
+   "family": "nobel",
+   "question": "Find every winner of the Nobel Peace Prize who was born in what is now the United States.",
+   "rows": 19,
+   "scores": {
+    "keyword": {
+     "row": 0.07143,
+     "discovery": 0.21429,
+     "item": 0.16667,
+     "lenient": 0.16667,
+     "n_pred": 9,
+     "n_right": 1,
+     "n_found": 3
+    },
+    "vector": {
+     "row": 0.21622,
+     "discovery": 0.27027,
+     "item": 0.25225,
+     "lenient": 0.25225,
+     "n_pred": 18,
+     "n_right": 4,
+     "n_found": 5
+    },
+    "hybrid": {
+     "row": 0.2069,
+     "discovery": 0.27586,
+     "item": 0.25287,
+     "lenient": 0.25287,
+     "n_pred": 10,
+     "n_right": 3,
+     "n_found": 4
+    }
+   }
+  }
+ ],
+ "case": {
+  "id": "film-bong-joon-ho",
+  "question": "Find every film directed by Bong Joon-ho.",
+  "rows": 9,
+  "a": "hybrid",
+  "b": "keyword",
+  "row": 0.66667,
+  "discovery_a": 0.7619,
+  "discovery_b": 0.75,
+  "found_a": 8,
+  "found_b": 9,
+  "pred_a": 12,
+  "pred_b": 15
+ },
+ "audit": {
+  "checked": 100,
+  "agree": 99,
+  "disagree": 1,
+  "text": "An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. It stayed as it was. The check covered cells and didn't look for names missing from a list."
+ }
+}

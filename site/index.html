@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lead Check: is that benchmark lead a result or a tie?</title>
+<title>Lead Check: is that benchmark lead real?</title>
 <meta name="description" content="A 40-task toy benchmark that shows how often a small lead flips when you redraw the tasks.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='3' width='13' height='4' fill='%23257de0'/%3E%3Crect x='1' y='9' width='11' height='4' fill='%23f47230'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,7 +23,7 @@
     <div class="text">
       <h2 id="h-board">Leaderboard</h2>
       <p>Row F1 is the strict score: a row counts only if every cell in it is right. Entity F1 counts names found, and cell F1 counts single cells.</p>
-      <p class="how"><b>How to read this:</b> each gap was redrawn 2,000 times. If its 95% interval crosses zero, call it a likely tie.</p>
+      <p class="how"><b>How to read this:</b> each gap was redrawn 2,000 times. If the 95% interval includes zero, 40 tasks can't settle who is ahead.</p>
     </div>
     <div class="fig">
       <div id="rows"></div>
@@ -53,19 +53,19 @@
     <div class="text">
       <h2 id="h-margins">Five published margins</h2>
       <p>These are the Exa 3.0 margins over the runner-up, as <a href="https://www.marktechpost.com/2026/10/20/exa-3-0-search-api-lite/">MarkTechPost reported them</a> on 20 October 2026. Exa ran the tests itself.</p>
-      <p>The two columns you can edit are my assumptions. I found no published disagreement rate, and only ATLAS has a <a href="https://exa.ai/blog/atlas-benchmark">task count I could confirm</a>. The tie labels follow from those inputs, so they aren't a finding about Exa.</p>
+      <p>The two columns you can edit are my assumptions. I found no published disagreement rate, and ATLAS is the only one with a <a href="https://exa.ai/blog/atlas-benchmark">task count I could confirm</a>. The calls in the last column follow from those inputs, so they aren't a finding about Exa.</p>
     </div>
     <div class="fig">
       <div class="control inline"><label for="all-p">Set every disagreement rate to</label><span><input type="number" id="all-p" min="1" max="100" step="1" value="20"> %</span></div>
-      <div class="scroll"><table id="margin-table"><thead><tr><th scope="col">Benchmark</th><th scope="col" class="r">Margin</th><th scope="col">Tasks <i>assumed, bar ATLAS</i></th><th scope="col">Disagree <i>assumed</i></th><th scope="col" class="r">Tasks needed</th><th scope="col">With these inputs</th></tr></thead><tbody></tbody></table></div>
-      <p class="fine">Disagree means the share of tasks where one system is right and the other is wrong. The sum treats every task as pass or fail. Benchmarks scored with F1 give partial marks, so they would usually need fewer tasks than this.</p>
+      <div class="scroll"><table id="margin-table"><thead><tr><th scope="col">Benchmark</th><th scope="col" class="r">Margin</th><th scope="col">Tasks <i>assumed*</i></th><th scope="col">Disagree <i>assumed</i></th><th scope="col" class="r">Tasks needed</th><th scope="col">With these inputs</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">*The ATLAS count is the published one. Disagree means the share of tasks where one system is right and the other is wrong. The sum treats every task as pass or fail. Benchmarks scored with F1 give partial marks, so they would usually need fewer tasks than this.</p>
     </div>
   </section>
 
   <section id="grader" aria-labelledby="h-grader">
     <div class="text">
       <h2 id="h-grader">Same answers, softer grader</h2>
-      <p>The lenient grader gives each row the share of its cells that are right, with half credit for a near miss: one letter out, or a year out by one. No answer changes. Only the marking does.</p>
+      <p>The lenient grader gives each row the share of its cells that are right, with half credit for a near miss: one letter out, or a year out by one. The answers stay the same and only the marking changes.</p>
     </div>
     <div class="fig">
       <div class="seg" role="radiogroup" aria-label="Grader"><button role="radio" data-g="row">Strict</button><button role="radio" data-g="lenient">Lenient</button></div>

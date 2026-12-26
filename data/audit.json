@@ -3,7 +3,7 @@
   "checked": 100,
   "agree": 99,
   "disagree": 1,
-  "text": "An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. I left it as it was. The check covered cells, and it didn't look for names missing from a list."
+  "text": "An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. It stayed as it was. The check covered cells and didn't look for names missing from a list."
  },
  "method": "100 cells drawn at random (seed 100) from every gold cell. An AI assistant read the infobox, opening paragraph and matching sentences of each Wikipedia article and compared them with the Wikidata value. Rule set beforehand: fix the gold and score again if more than 3 disagree.",
  "cells": [

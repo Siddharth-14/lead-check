@@ -7,7 +7,7 @@ const pct = (v, d = 1) => (v * 100).toFixed(d).replace(/^-(0\.?0*)$/, "$1");
 const signed = v => (v < 0 && pct(v) !== "0.0" ? "\u2212" : "+") + pct(Math.abs(v));
 const int = n => Math.round(n).toLocaleString("en-US");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-const verdict = sep => `<span class="verdict${sep ? " sep" : ""}">${sep ? "Likely separate" : "Likely tie"}</span>`;
+const verdict = sep => `<span class="verdict${sep ? " sep" : ""}">${sep ? "Lead holds" : "Too close to call"}</span>`;
 const svg = (w, h, body, label) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">${body}</svg>`;
 const wide = () => Math.max(300, Math.min(760, $("#board .fig").clientWidth));
 let S, picked = 0, grader = "row";
@@ -27,7 +27,7 @@ function drawBoard() {
     S.boards.row.map(x => `<div class="lead"><span><b>${NAME[x.setup]}</b><small>${WHAT[x.setup]}</small></span>
       <span class="bar"><i style="width:${x.mean / top * 78}%;background:${color(x.setup)}"></i><span>${pct(x.mean)}</span></span>
       <span class="r">${pct(D[x.setup])}</span><span class="r">${pct(I[x.setup])}</span></div>`).join("");
-  $("#gaps").innerHTML = S.gaps.row.map((g, i) => `<button class="gap" role="radio" data-i="${i}"><b>${NAME[g.leader]} over ${NAME[g.other].toLowerCase()}, ${signed(g.gap)} points</b>${verdict(g.label === "likely separate")}
+  $("#gaps").innerHTML = S.gaps.row.map((g, i) => `<button class="gap" role="radio" data-i="${i}"><b>${NAME[g.leader]} over ${NAME[g.other].toLowerCase()}, ${signed(g.gap)} points</b>${verdict(g.separate)}
       <span class="d">95% interval ${signed(g.lo)} to ${signed(g.hi)}. The order flips in ${pct(g.flip, 1)}% of redraws.</span></button>`).join("");
   $("#gaps").addEventListener("click", e => { const b = e.target.closest(".gap"); if (b) pick(+b.dataset.i); });
   arrows($("#gaps"), i => pick(i));
@@ -70,8 +70,8 @@ function drawHist(box, d, a, b, ca, cb) {
 }
 function drawCase() {
   const c = S.case; if (!c) { $("#case").hidden = true; return; }
-  $("#case").innerHTML = `<h3>A tie the headline score hides</h3><p>${esc(c.question)} The answer has ${c.rows} rows.</p>
-    <p>${NAME[c.a]} and ${NAME[c.b].toLowerCase()} both score ${pct(c.row)} on row F1. But ${NAME[c.a].toLowerCase()} found ${c.found_a} of the names and ${NAME[c.b].toLowerCase()} found ${c.found_b}, so entity F1 reads ${pct(c.discovery_a)} against ${pct(c.discovery_b)}.</p>`;
+  $("#case").innerHTML = `<h3>Same headline score, different answers</h3><p>${esc(c.question)} The answer has ${c.rows} rows.</p>
+    <p>${NAME[c.a]} and ${NAME[c.b].toLowerCase()} both score ${pct(c.row)} on row F1. ${NAME[c.a]} found ${c.found_a} of the names in ${c.pred_a} rows and ${NAME[c.b].toLowerCase()} found ${c.found_b} in ${c.pred_b}, so entity F1 reads ${pct(c.discovery_a)} against ${pct(c.discovery_b)}.</p>`;
 }
 
 const SIZES = [10, 15, 20, 30, 40, 53, 75, 100, 150, 200, 300, 400, 480, 547, 650, 800], curves = {};
@@ -82,7 +82,7 @@ function drawCount() {
   const x = v => L + (v - 10) / 790 * (R - L), y = v => B - Math.min(v, top) / top * (B - T);
   $("#n-out").textContent = n;
   document.querySelectorAll("#presets button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.n === n));
-  $("#count-say").innerHTML = `With <b>${n} tasks</b>, a gap smaller than about <b>${pct(near)} points</b> looks like a tie. The ${NAME[g.leader].toLowerCase()} lead over ${NAME[g.other].toLowerCase()} is ${pct(g.gap)}, so it ${g.gap > near ? "would clear that bar" : "would not clear it"}.` + (n === 40 ? " This is the size I measured." : " This size is simulated.");
+  $("#count-say").innerHTML = `With <b>${n} tasks</b>, a gap smaller than about <b>${pct(near)} points</b> is too close to call. The ${NAME[g.leader].toLowerCase()} lead over ${NAME[g.other].toLowerCase()} is ${pct(g.gap)}, so it ${g.gap > near ? "would clear that bar" : "would not clear it"}.` + (n === 40 ? " This is the size that was measured." : " This size is simulated.");
   const step = top > .2 ? .1 : .05; let grid = "";
   for (let v = 0; v <= top + 1e-9; v += step) grid += `<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 8}" y="${y(v) + 5}" text-anchor="end">${pct(v, 0)}</text>`;
   for (const v of [40, 200, 400, 600, 800]) grid += `<text x="${x(v)}" y="${B + 22}" text-anchor="${v === 800 ? "end" : "middle"}">${v}</text>`;
@@ -99,7 +99,7 @@ const MARGINS = [["WebCode", 5.6, 500], ["ATLAS", 4.8, 547], ["WideSearch", 1.3,
 function drawMargins() {
   $("#margin-table tbody").innerHTML = MARGINS.map(([name, m, n], i) => `<tr><th scope="row">${name}</th><td class="r" data-l="Margin">+${m.toFixed(1)}</td>
     <td data-l="Tasks${name === "ATLAS" ? " (published)" : " (assumed)"}"><input type="number" class="mn" min="1" step="1" value="${n}" aria-label="Tasks in ${name}"></td>
-    <td data-l="Disagree (assumed)"><input type="number" class="mp" min="1" max="100" step="1" value="20" aria-label="Disagreement rate for ${name}, percent"> %</td>
+    <td data-l="Disagree (assumed)"><input type="number" class="mp" min="1" max="100" step="1" value="20" aria-label="Disagreement rate for ${name}, percent">&nbsp;%</td>
     <td class="r need" data-l="Tasks needed"></td><td class="lab" data-l="With these inputs"></td></tr>`).join("");
   const calc = () => document.querySelectorAll("#margin-table tbody tr").forEach((tr, i) => {
     const g = MARGINS[i][1] / 100, n = +tr.querySelector(".mn").value, p = +tr.querySelector(".mp").value / 100, need = tr.querySelector(".need"), lab = tr.querySelector(".lab");
@@ -116,12 +116,12 @@ function drawGrader() {
   const g = gapNow(), a = g.leader, b = g.other, st = compare(diffs(a, b, "row")), le = compare(diffs(a, b, "lenient")), W = wide(), H = 150;
   document.querySelectorAll(".seg button").forEach(x => { x.setAttribute("aria-checked", x.dataset.g === grader); x.tabIndex = x.dataset.g === grader ? 0 : -1; });
   const lim = Math.max(...[st, le].flatMap(r => [Math.abs(r.lo), Math.abs(r.hi)])) * 1.12, L = 74, R = W - 10, x = v => L + (v + lim) / (2 * lim) * (R - L);
-  const row = (r, y, name, on) => `<g opacity="${on ? 1 : .38}"><text class="ink" x="0" y="${y + 5}">${name}</text><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><circle cx="${x(r.gap)}" cy="${y}" r="8" fill="${color(r.gap >= 0 ? a : b)}" stroke="var(--page)" stroke-width="2"/><text class="ink" x="${x(r.gap)}" y="${y - 15}" text-anchor="middle">${signed(r.gap)}</text></g>`;
+  const row = (r, y, name, on) => `<g opacity="${on ? 1 : .38}"><text class="ink" x="0" y="${y + 5}">${name}</text><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><circle cx="${x(r.gap)}" cy="${y}" r="8" fill="${color(r.gap >= 0 ? a : b)}" stroke="var(--page)" stroke-width="2"/><text class="ink" x="${Math.abs(x(r.gap) - x(0)) < 24 ? x(0) + (r.gap < 0 ? -24 : 24) : x(r.gap)}" y="${y - 15}" text-anchor="middle">${signed(r.gap)}</text></g>`;
   $("#grade-chart").innerHTML = svg(W, H, `<line x1="${x(0)}" x2="${x(0)}" y1="6" y2="118" stroke="var(--ink)" stroke-width="1.5"/>${row(st, 42, "Strict", grader === "row")}${row(le, 96, "Lenient", grader === "lenient")}
     <text x="${x(0)}" y="138" text-anchor="middle">No gap</text><text x="${L}" y="138">${NAME[b]} ahead</text><text x="${R}" y="138" text-anchor="end">${NAME[a]} ahead</text>`, `Gap between ${NAME[a]} and ${NAME[b]}: ${signed(st.gap)} strict, ${signed(le.gap)} lenient`);
   const now = grader === "row" ? st : le, avg = m => pct(mean(S.tasks.map(t => t.scores[m][grader])));
   const shift = Math.abs(le.gap - st.gap), noise = (now.hi - now.lo) / 2, share = shift / (shift + noise);
-  $("#grade-say").innerHTML = `Under the ${grader === "row" ? "strict" : "lenient"} grader, ${NAME[a].toLowerCase()} scores ${avg(a)} and ${NAME[b].toLowerCase()} scores ${avg(b)}. ${verdict(now.separate)}`;
+  $("#grade-say").innerHTML = `Under the ${grader === "row" ? "strict" : "lenient"} grader, ${NAME[a].toLowerCase()} scores ${avg(a)} and ${NAME[b].toLowerCase()} scores ${avg(b)}.<br>${verdict(now.separate)}`;
   $("#grade-split").innerHTML = `<h3>What moves this gap more?</h3>` + [["Changing the grader", shift], ["Redrawing the tasks", noise]].map(([l, v]) => `<div class="lead" style="grid-template-columns:10.5rem minmax(0,1fr)"><span>${l}</span><span class="bar" style="grid-column:auto;grid-row:auto"><i style="width:${v / Math.max(shift, noise) * 62}%;background:var(--soft)"></i><span>${pct(v)}</span></span></div>`).join("") +
     `<p class="fine">In points. The first bar is the lenient gap minus the strict gap. The second is half the width of the 95% interval. Of the two together, grading is ${pct(share, 0)}%.</p>`;
 }
@@ -135,14 +135,15 @@ function runOwn() {
   const flip = mean(a) < mean(b), d = a.map((v, i) => (flip ? b[i] - v : v - b[i]) / k), [x, y] = flip ? ["B", "A"] : ["A", "B"];
   if (d.every(v => v === 0)) { msg.textContent = "Both columns are identical, so there's no gap to test."; return; }
   const r = drawHist(box, d, "System " + x, "System " + y, "var(--keyword)", "var(--vector)");
-  msg.innerHTML = `System ${x} leads by <b>${pct(r.gap)} points</b> over ${int(a.length)} tasks, and the order flips in ${pct(r.flip)}% of redraws. ${verdict(r.separate)}${a.length < 20 ? " That's a small set, so treat the interval as rough." : ""}`;
+  msg.innerHTML = `System ${x} leads by <b>${pct(r.gap)} points</b> over ${int(a.length)} tasks, and the order flips in ${pct(r.flip)}% of redraws.<br>${verdict(r.separate)}${a.length < 20 ? ". That's a small set, so treat the interval as rough." : ""}`;
 }
 
 function drawLimits() {
   const A = S.audit;
   $("#limits-body").innerHTML = `<p>This is a 40-task toy built on Wikidata. It isn't a test of Exa, Brave, Perplexity or any other search product, and none of them was run.</p>
     <p>Sizes above 40 are simulated by resampling these 40 tasks, so they inherit whatever is odd about them.</p>
-    <p>A small model (${esc(S.model.split("/")[1].replace("-GGUF", ""))}) filled the tables. It makes more mistakes than a production system, so the setups here may differ by more than real search backends would.</p>` +
+    <p>A small model (${esc(S.model.split("/")[1].replace("-GGUF", ""))}) filled the tables. It makes mistakes that a stronger model wouldn't, so the setups here may differ by more than real search backends would. ${int(S.rows_from_memory)} of its ${int(S.rows_model)} rows named something that wasn't in the passages it was given, so it was going from memory or guessing.</p>
+    <p>The grader stayed as first written. It's strict about labels, so "Warner Bros." is marked wrong against "Warner Bros. Records". One table also ran extra text into its titles. Scored again with both forgiven, the biggest rise was ${pct(S.forgiving.largest_rise)} points, and ${S.forgiving.calls_changed || "none"} of the three calls changed.</p>` +
     (A ? `<p>${esc(A.text)}</p>` : "");
 }
 
