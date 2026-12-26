@@ -11,6 +11,7 @@ EMBEDDER = "sentence-transformers/all-MiniLM-L6-v2"
 LLM_REPO = "Qwen/Qwen3-4B-GGUF"
 LLM_FILE = "Qwen3-4B-Q4_K_M.gguf"
 
+# Q482994 is album, Q208569 is studio album, Q11424 is film, Q5 is human, Q3624078 is sovereign state.
 # {Name} is resolved to a Wikidata id through the English Wikipedia page title.
 YEAR, NUM, TEXT = "year", "number", "text"
 
@@ -31,14 +32,14 @@ def nobel(field, page, country):
 
 def film(director):
     return dict(family="film", id="film-" + director.lower().replace(" ", "-"),
-        question=f"Find every feature film directed by {director}.",
+        question=f"Find every film directed by {director}.",
         gold="?item wdt:P57 {%s}; wdt:P31 wd:Q11424." % director,
         attrs=[RELEASED, attr("lead_actor", "one actor in the main cast", TEXT, "?item wdt:P161 ?v.")])
 
 def album(artist, page=None):
     return dict(family="album", id="album-" + artist.lower().replace(" ", "-").replace(".", ""),
         question=f"Find every studio album by {artist}.",
-        gold="?item wdt:P175 {%s}; wdt:P7937 {Album}; wdt:P31 wd:Q482994. " % (page or artist),
+        gold="?item wdt:P175 {%s}; wdt:P7937 wd:Q208569; wdt:P31 wd:Q482994." % (page or artist),
         attrs=[RELEASED, attr("label", "record label", TEXT, "?item wdt:P264 ?v.")])
 
 def office(name, page):
@@ -74,7 +75,7 @@ CANDIDATES = [
     nobel("Literature", "United States", "the United States"), nobel("Physics", "Italy", "Italy"),
 
     film("Christopher Nolan"), film("Stanley Kubrick"), film("Quentin Tarantino"), film("David Fincher"),
-    film("Wes Anderson"), film("Paul Thomas Anderson"), film("Denis Villeneuve"), film("Hayao Miyazaki"),
+    film("Wes Anderson"), film("Paul Thomas Anderson"), film("Denis Villeneuve"),
     film("Andrei Tarkovsky"), film("Satyajit Ray"), film("Bong Joon-ho"),
 
     album("Radiohead"), album("Pink Floyd"), album("Metallica"), album("Coldplay"), album("Led Zeppelin"),
@@ -103,7 +104,7 @@ CANDIDATES = [
 POOL_EXTRA = {
     "nobel": ["?item wdt:P166 ?p; wdt:P31 wd:Q5. VALUES ?p {{Nobel Prize in Physics} {Nobel Prize in Chemistry} {Nobel Prize in Physiology or Medicine} {Nobel Prize in Literature} {Nobel Peace Prize}}"],
     "film": ["?item wdt:P57 ?d; wdt:P31 wd:Q11424. VALUES ?d {{Steven Spielberg} {Martin Scorsese} {Alfred Hitchcock} {Ridley Scott} {Francis Ford Coppola} {Akira Kurosawa} {Spike Lee} {Clint Eastwood}}"],
-    "album": ["?item wdt:P175 ?a; wdt:P7937 {Album}; wdt:P31 wd:Q482994. VALUES ?a {{Black Sabbath} {David Bowie} {Bob Dylan} {The Rolling Stones} {Genesis (band)} {Deep Purple} {The Cure} {Rush (band)} {AC/DC}}"],
+    "album": ["?item wdt:P175 ?a; wdt:P7937 wd:Q208569; wdt:P31 wd:Q482994. VALUES ?a {{Black Sabbath} {David Bowie} {Bob Dylan} {The Rolling Stones} {Genesis (band)} {Deep Purple} {The Cure} {Rush (band)} {AC/DC}}"],
     "office": ["?item wdt:P39 ?o; wdt:P31 wd:Q5. VALUES ?o {{President of the United States} {Prime Minister of the United Kingdom} {Prime Minister of Australia} {Prime Minister of Canada} {President of France} {Prime Minister of Japan} {Prime Minister of Pakistan}}"],
     "novel": ["?item wdt:P50 ?a. {?item wdt:P7937 {Novel}.} UNION {?item wdt:P31 {Novel}.} VALUES ?a {{Agatha Christie} {Stephen King} {Philip K. Dick} {John Steinbeck} {Ernest Hemingway} {Jules Verne} {Ian McEwan} {Philip Roth} {Graham Greene}}"],
     "element": ["?item wdt:P31 {Chemical element}; wdt:P1086 ?z. FILTER(?z <= 118)"],
