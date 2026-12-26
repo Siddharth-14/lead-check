@@ -8,13 +8,15 @@ def get(url, params=None, data=None, tries=6):
     for n in range(tries):
         try:
             req = urllib.request.Request(url, data=body, headers={"User-Agent": UA, "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=65) as r:
                 return json.load(r)
         except Exception as e:
             code = getattr(e, "code", None)
             if n == tries - 1 or code == 400:
                 raise RuntimeError(f"{url[:90]} failed: {e} {e.read()[:400] if code else ''}")
-            time.sleep(min(60, 4 * 2 ** n))
+            wait = int(e.headers.get("Retry-After") or 0) if code and (e.headers.get("Retry-After") or "").isdigit() else 0
+            print(f"  retry {n + 1} after {code or type(e).__name__}, server asks {wait}s: {url[:50]}", flush=True)
+            time.sleep(min(90, max(wait, 3 * 2 ** n)))
 
 def sparql(query):
     out = get("https://query.wikidata.org/sparql", data={"query": query, "format": "json"})
@@ -36,7 +38,7 @@ def resolve_titles(names):
         ids = {p["title"]: p.get("pageprops", {}).get("wikibase_item") for p in q["pages"]}
         for n in names[i:i + 40]:
             t = n
-            while t in hop: t = hop[t]
+            for _ in range(4): t = hop.get(t, t)
             if not ids.get(t): raise SystemExit(f"No Wikidata id for page: {n}")
             found[n] = ids[t]
     return found

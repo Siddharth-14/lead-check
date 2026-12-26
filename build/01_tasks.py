@@ -1,5 +1,6 @@
 """Build 40 list-finding tasks, gold tables and passage pools from Wikidata and Wikipedia."""
-import json, random, re
+import json, random, re, time
+from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from config import *
 from wiki import sparql, resolve_titles, leads
@@ -35,16 +36,18 @@ def values(qids, a):
             out[r["item"].rsplit("/", 1)[1]].add(v)
     return out
 
-log, kept = [], []
-for c in CANDIDATES:
+T0 = time.time()
+def look(c):
     ents = entities(c["gold"])
     vals = {a["key"]: values(ents, a) for a in c["attrs"]} if 0 < len(ents) <= 80 else {}
     full = {q: t for q, t in ents.items() if vals and all(vals[a["key"]].get(q) for a in c["attrs"])}
     # A task is kept only when every true row has every cell, so nothing true is silently dropped.
     ok = MIN_ROWS <= len(ents) <= MAX_ROWS and len(full) == len(ents)
-    log.append(dict(id=c["id"], rows=len(ents), complete=len(full), usable=ok))
-    print(log[-1], flush=True)
-    if ok: kept.append((c, full, vals))
+    line = dict(id=c["id"], rows=len(ents), complete=len(full), usable=ok, gaps=[t for q, t in ents.items() if q not in full][:5] if vals else [])
+    print(round(time.time() - T0), line, flush=True)
+    return line, (c, full, vals) if ok else None
+with ThreadPoolExecutor(3) as ex: looked = list(ex.map(look, CANDIDATES))
+log, kept = [l for l, _ in looked], [k for _, k in looked if k]
 
 # Take tasks family by family in the listed order until there are 40. No score exists at this point.
 byfam = defaultdict(list)

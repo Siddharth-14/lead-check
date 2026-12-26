@@ -6,15 +6,16 @@ on:
     paths: [build/config.py, build/01_tasks.py, build/wiki.py, .github/workflows/data.yml]
 permissions:
   contents: write
-concurrency: data
+concurrency: {group: data, cancel-in-progress: true}
 jobs:
   tasks:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python build/01_tasks.py 2>&1 | tee data/build_tasks.log
+      - run: python -u build/01_tasks.py 2>&1 | tee data/build_tasks.log
         shell: bash
       - name: Save
         if: always()
