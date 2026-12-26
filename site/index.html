@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Check: is that benchmark lead a result or a tie?</title>
+<meta name="description" content="A 40-task toy benchmark that shows how often a small lead flips when you redraw the tasks.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='3' width='13' height='4' fill='%23257de0'/%3E%3Crect x='1' y='9' width='11' height='4' fill='%23f47230'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <p class="name">Lead Check</p>
+  <h1>Would this benchmark lead survive a different set of tasks?</h1>
+  <p class="intro">Three search setups, one small model, 40 list-finding tasks. Pick a gap to see what happens to it when the tasks are drawn again.</p>
+</header>
+<main class="wrap">
+  <noscript><p class="note">The charts need JavaScript. The scores are in <a href="data/scores.json">data/scores.json</a>.</p></noscript>
+  <p id="error" class="note" role="alert" hidden></p>
+
+  <section id="board" aria-labelledby="h-board">
+    <div class="text">
+      <h2 id="h-board">Leaderboard</h2>
+      <p>Row F1 is the strict score: a row counts only if every cell in it is right. Entity F1 counts names found, and cell F1 counts single cells.</p>
+      <p class="how"><b>How to read this:</b> each gap was redrawn 2,000 times. If its 95% interval crosses zero, call it a likely tie.</p>
+    </div>
+    <div class="fig">
+      <div id="rows"></div>
+      <h3 id="h-gaps">Gaps in Row F1</h3>
+      <div id="gaps" role="radiogroup" aria-labelledby="h-gaps"></div>
+      <div id="tally"></div>
+      <div id="hist"></div>
+      <div id="case"></div>
+    </div>
+  </section>
+
+  <section id="count" aria-labelledby="h-count">
+    <div class="text">
+      <h2 id="h-count">How many tasks would settle it?</h2>
+      <p>More tasks can separate a smaller gap. The curve uses how much the two setups disagreed on these 40 tasks. Only 40 was measured. Every other size is simulated from it.</p>
+    </div>
+    <div class="fig">
+      <div class="control"><label for="n">Tasks in the benchmark</label><output id="n-out" for="n"></output>
+        <input type="range" id="n" min="10" max="800" step="1" value="547">
+        <div class="presets" id="presets" aria-label="Preset task counts"></div></div>
+      <p id="count-say" class="say" aria-live="polite"></p>
+      <div id="curve"></div>
+    </div>
+  </section>
+
+  <section id="margins" aria-labelledby="h-margins">
+    <div class="text">
+      <h2 id="h-margins">Five published margins</h2>
+      <p>These are the Exa 3.0 margins over the runner-up, as <a href="https://www.marktechpost.com/2026/10/20/exa-3-0-search-api-lite/">MarkTechPost reported them</a> on 20 October 2026. Exa ran the tests itself.</p>
+      <p>The two columns you can edit are my assumptions. I found no published disagreement rate, and only ATLAS has a <a href="https://exa.ai/blog/atlas-benchmark">task count I could confirm</a>. The tie labels follow from those inputs, so they aren't a finding about Exa.</p>
+    </div>
+    <div class="fig">
+      <div class="control inline"><label for="all-p">Set every disagreement rate to</label><span><input type="number" id="all-p" min="1" max="100" step="1" value="20"> %</span></div>
+      <div class="scroll"><table id="margin-table"><thead><tr><th scope="col">Benchmark</th><th scope="col" class="r">Margin</th><th scope="col">Tasks <i>assumed, bar ATLAS</i></th><th scope="col">Disagree <i>assumed</i></th><th scope="col" class="r">Tasks needed</th><th scope="col">With these inputs</th></tr></thead><tbody></tbody></table></div>
+      <p class="fine">Disagree means the share of tasks where one system is right and the other is wrong. The sum treats every task as pass or fail. Benchmarks scored with F1 give partial marks, so they would usually need fewer tasks than this.</p>
+    </div>
+  </section>
+
+  <section id="grader" aria-labelledby="h-grader">
+    <div class="text">
+      <h2 id="h-grader">Same answers, softer grader</h2>
+      <p>The lenient grader gives each row the share of its cells that are right, with half credit for a near miss: one letter out, or a year out by one. No answer changes. Only the marking does.</p>
+    </div>
+    <div class="fig">
+      <div class="seg" role="radiogroup" aria-label="Grader"><button role="radio" data-g="row">Strict</button><button role="radio" data-g="lenient">Lenient</button></div>
+      <div id="grade-chart"></div>
+      <p id="grade-say" class="say" aria-live="polite"></p>
+      <div id="grade-split"></div>
+    </div>
+  </section>
+
+  <section id="paste" aria-labelledby="h-paste">
+    <div class="text">
+      <h2 id="h-paste">Check your own lead</h2>
+      <p>Paste one line per task: system A's score, then system B's. It's worked out in your browser and nothing is sent anywhere.</p>
+    </div>
+    <div class="fig">
+      <label for="own">Scores, two per line</label>
+      <textarea id="own" rows="8" spellcheck="false" placeholder="0.62, 0.58&#10;1, 0&#10;0.40, 0.45"></textarea>
+      <div class="buttons"><button id="run" class="main">Check the lead</button><button id="example">Use my 40 tasks</button><button id="clear">Clear</button></div>
+      <p id="own-msg" class="say" aria-live="polite"></p>
+      <div id="own-chart"></div>
+    </div>
+  </section>
+
+  <section id="limits" aria-labelledby="h-limits">
+    <div class="text"><h2 id="h-limits">What this can't tell you</h2></div>
+    <div class="fig prose" id="limits-body"></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>Built by Siddharth Goradia. <a href="https://github.com/Siddharth-14/lead-check">Code, data and every model output are on GitHub</a>.</p>
+  <p>Facts from Wikidata (CC0). Passages from English Wikipedia (CC BY-SA 4.0). Font: Archivo (OFL).</p>
+</footer>
+<div id="tip" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
