@@ -1,4 +1,4 @@
-name: Run the three setups
+name: Run the three search setups
 on:
   workflow_dispatch:
   push:

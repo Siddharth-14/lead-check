@@ -1,0 +1,20 @@
+name: Collect audit evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [build/06_audit_evidence.py, .github/workflows/audit.yml]
+permissions:
+  contents: write
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u build/06_audit_evidence.py
+      - run: |
+          git config user.name "Siddharth Goradia"
+          git config user.email "42042384+Siddharth-14@users.noreply.github.com"
+          git add data && git commit -m "Save the evidence for the 100-cell audit"
+          git pull --rebase && git push
