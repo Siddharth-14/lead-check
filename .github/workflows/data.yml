@@ -1,9 +1,6 @@
 name: Build the data
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [build/config.py, build/01_tasks.py, build/wiki.py, .github/workflows/data.yml]
 permissions:
   contents: write
 concurrency: {group: data, cancel-in-progress: true}

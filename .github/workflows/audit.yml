@@ -1,9 +1,6 @@
 name: Collect audit evidence
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [build/06_audit_evidence.py, .github/workflows/audit.yml]
 permissions:
   contents: write
 jobs:

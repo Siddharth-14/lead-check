@@ -1,9 +1,6 @@
 name: Run the three search setups
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [build/02_retrieve.py, build/03_extract.py, .github/workflows/run.yml]
 permissions:
   contents: write
 concurrency: {group: run, cancel-in-progress: true}
