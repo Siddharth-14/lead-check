@@ -2,6 +2,8 @@
 
 Would a benchmark lead survive a different set of tasks?
 
+Live page: https://siddharth-14.github.io/lead-check/
+
 A leaderboard gives you one number per system. Run the same benchmark on a fresh batch of tasks and those numbers move, sometimes far enough to swap first and second place. Lead Check estimates how often that swap happens and how many tasks you'd need before a gap means something.
 
 The question came from the Exa 3.0 launch, where three of the five published leads were under 2 points. Lead Check doesn't test Exa. It's a 40-task toy that shows how to ask the question.
