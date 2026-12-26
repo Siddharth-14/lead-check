@@ -1,0 +1,1070 @@
+{
+ "summary": {
+  "checked": 100,
+  "agree": 99,
+  "disagree": 1,
+  "text": "An AI assistant compared 100 random gold cells with the Wikipedia article for each entity. 99 agreed. The other was the publication year of Mother Night, where Wikidata says 1961 and Wikipedia says 1962. I left it as it was. The check covered cells, and it didn't look for names missing from a list."
+ },
+ "method": "100 cells drawn at random (seed 100) from every gold cell. An AI assistant read the infobox, opening paragraph and matching sentences of each Wikipedia article and compared them with the Wikidata value. Rule set beforehand: fix the gold and score again if more than 3 disagree.",
+ "cells": [
+  {
+   "task": "nobel-literature-france",
+   "name": "Henri Bergson",
+   "column": "birth year",
+   "wikidata": [
+    "1859"
+   ],
+   "wikipedia_revision": 1392527804,
+   "agrees": true
+  },
+  {
+   "task": "nobel-chemistry-france",
+   "name": "Emmanuelle Charpentier",
+   "column": "birth year",
+   "wikidata": [
+    "1968"
+   ],
+   "wikipedia_revision": 1392676066,
+   "agrees": true
+  },
+  {
+   "task": "country-landlocked-africa",
+   "name": "South Sudan",
+   "column": "capital city",
+   "wikidata": [
+    "Juba"
+   ],
+   "wikipedia_revision": 1391897293,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Levi Eshkol",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1963"
+   ],
+   "wikipedia_revision": 1391081116,
+   "agrees": true
+  },
+  {
+   "task": "film-david-fincher",
+   "name": "The Game (1997 film)",
+   "column": "release year",
+   "wikidata": [
+    "1997"
+   ],
+   "wikipedia_revision": 1392071365,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-france",
+   "name": "Jacques Monod",
+   "column": "birth year",
+   "wikidata": [
+    "1910"
+   ],
+   "wikipedia_revision": 1392224539,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-ireland",
+   "name": "Seán T. O'Kelly",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1945"
+   ],
+   "wikipedia_revision": 1381390542,
+   "agrees": true
+  },
+  {
+   "task": "album-u2",
+   "name": "The Unforgettable Fire",
+   "column": "release year",
+   "wikidata": [
+    "1984"
+   ],
+   "wikipedia_revision": 1381693651,
+   "agrees": true
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "name": "Nostalghia",
+   "column": "one actor in the main cast",
+   "wikidata": [
+    "Delia Boccardo",
+    "Domiziana Giordano",
+    "Elena Magoia",
+    "Erland Josephson",
+    "Laura De Marchi",
+    "Maria Cumani Quasimodo"
+   ],
+   "wikipedia_revision": 1386367795,
+   "agrees": true
+  },
+  {
+   "task": "element-period-4",
+   "name": "Germanium",
+   "column": "atomic number",
+   "wikidata": [
+    "32"
+   ],
+   "wikipedia_revision": 1390585242,
+   "agrees": true
+  },
+  {
+   "task": "album-led-zeppelin",
+   "name": "Presence (album)",
+   "column": "release year",
+   "wikidata": [
+    "1976"
+   ],
+   "wikipedia_revision": 1389653628,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-france",
+   "name": "Louis de Broglie",
+   "column": "birth year",
+   "wikidata": [
+    "1892"
+   ],
+   "wikipedia_revision": 1390844884,
+   "agrees": true
+  },
+  {
+   "task": "element-lanthanide",
+   "name": "Promethium",
+   "column": "chemical symbol",
+   "wikidata": [
+    "Pm"
+   ],
+   "wikipedia_revision": 1392721136,
+   "agrees": true
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "name": "Bertie Ahern",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1997"
+   ],
+   "wikipedia_revision": 1389933023,
+   "agrees": true
+  },
+  {
+   "task": "element-lanthanide",
+   "name": "Lutetium",
+   "column": "atomic number",
+   "wikidata": [
+    "71"
+   ],
+   "wikipedia_revision": 1384679740,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-india",
+   "name": "Inder Kumar Gujral",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1997"
+   ],
+   "wikipedia_revision": 1388010240,
+   "agrees": true
+  },
+  {
+   "task": "album-u2",
+   "name": "Boy (album)",
+   "column": "record label",
+   "wikidata": [
+    "Island",
+    "Island Records",
+    "LC 00407",
+    "LC 0407"
+   ],
+   "wikipedia_revision": 1393180252,
+   "agrees": true
+  },
+  {
+   "task": "country-landlocked-africa",
+   "name": "Uganda",
+   "column": "capital city",
+   "wikidata": [
+    "Kampala"
+   ],
+   "wikipedia_revision": 1391988095,
+   "agrees": true
+  },
+  {
+   "task": "element-actinide",
+   "name": "Curium",
+   "column": "chemical symbol",
+   "wikidata": [
+    "Cm"
+   ],
+   "wikipedia_revision": 1393380426,
+   "agrees": true
+  },
+  {
+   "task": "album-radiohead",
+   "name": "OK Computer",
+   "column": "release year",
+   "wikidata": [
+    "1997"
+   ],
+   "wikipedia_revision": 1393080896,
+   "agrees": true
+  },
+  {
+   "task": "album-queen",
+   "name": "Queen II",
+   "column": "record label",
+   "wikidata": [
+    "EMI",
+    "EMI (United Kingdom)",
+    "EMI Music",
+    "EMI Records",
+    "EMI Records Inc.",
+    "EMI Records Limited"
+   ],
+   "wikipedia_revision": 1393221092,
+   "agrees": true
+  },
+  {
+   "task": "album-queen",
+   "name": "The Miracle (album)",
+   "column": "release year",
+   "wikidata": [
+    "1989"
+   ],
+   "wikipedia_revision": 1389247713,
+   "agrees": true
+  },
+  {
+   "task": "album-metallica",
+   "name": "72 Seasons",
+   "column": "record label",
+   "wikidata": [
+    "Blackened Recordings",
+    "UMG Recordings, Inc.",
+    "Universal Music",
+    "Universal Music Group"
+   ],
+   "wikipedia_revision": 1391581048,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "name": "Robert Koch",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1905"
+   ],
+   "wikipedia_revision": 1392883981,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-india",
+   "name": "Zail Singh",
+   "column": "birth year",
+   "wikidata": [
+    "1916"
+   ],
+   "wikipedia_revision": 1388089987,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "name": "Hans Spemann",
+   "column": "birth year",
+   "wikidata": [
+    "1869"
+   ],
+   "wikipedia_revision": 1385487591,
+   "agrees": true
+  },
+  {
+   "task": "album-rem",
+   "name": "Monster (R.E.M. album)",
+   "column": "record label",
+   "wikidata": [
+    "Warner Bros. Records",
+    "Warner Brothers Records"
+   ],
+   "wikipedia_revision": 1378419895,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Ehud Olmert",
+   "column": "year they first took that office",
+   "wikidata": [
+    "2006"
+   ],
+   "wikipedia_revision": 1391081550,
+   "agrees": true
+  },
+  {
+   "task": "album-metallica",
+   "name": "...And Justice for All (album)",
+   "column": "record label",
+   "wikidata": [
+    "Elektra",
+    "Elektra Records",
+    "LC 00192",
+    "LC 0192",
+    "SME",
+    "SME Japan"
+   ],
+   "wikipedia_revision": 1391143874,
+   "agrees": true
+  },
+  {
+   "task": "film-david-fincher",
+   "name": "Zodiac (film)",
+   "column": "release year",
+   "wikidata": [
+    "2007"
+   ],
+   "wikipedia_revision": 1388831909,
+   "agrees": true
+  },
+  {
+   "task": "nobel-literature-france",
+   "name": "Anatole France",
+   "column": "birth year",
+   "wikidata": [
+    "1844"
+   ],
+   "wikipedia_revision": 1391605634,
+   "agrees": true
+  },
+  {
+   "task": "film-david-fincher",
+   "name": "The Killer (2023 film)",
+   "column": "one actor in the main cast",
+   "wikidata": [
+    "Arliss Howard",
+    "Charles Parnell",
+    "Emiliano Pernia Gardeazabal",
+    "Emiliano Pernía",
+    "Emiliano Pernía Gardeazabal",
+    "Endre Hules"
+   ],
+   "wikipedia_revision": 1393380551,
+   "agrees": true
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "name": "Andrei Rublev (film)",
+   "column": "one actor in the main cast",
+   "wikidata": [
+    "Anatoliy Obukhov",
+    "Anatoly Alekseyevich Solonitsyn",
+    "Anatoly Solonitsyn",
+    "Bolot Beishenaliev",
+    "Bolotovich Beyshenaliyev",
+    "Dmitry Dmitriyevich Orlovsky"
+   ],
+   "wikipedia_revision": 1393174856,
+   "agrees": true
+  },
+  {
+   "task": "album-coldplay",
+   "name": "Moon Music",
+   "column": "record label",
+   "wikidata": [
+    "Parlophone",
+    "Parlophone Communications",
+    "Parlophone Records",
+    "Parlophone UK"
+   ],
+   "wikipedia_revision": 1393279077,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-japan",
+   "name": "Leo Esaki",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1973"
+   ],
+   "wikipedia_revision": 1385714870,
+   "agrees": true
+  },
+  {
+   "task": "element-period-4",
+   "name": "Bromine",
+   "column": "chemical symbol",
+   "wikidata": [
+    "Br"
+   ],
+   "wikipedia_revision": 1390548704,
+   "agrees": true
+  },
+  {
+   "task": "album-rem",
+   "name": "Collapse into Now",
+   "column": "record label",
+   "wikidata": [
+    "Warner Bros. Records",
+    "Warner Brothers Records",
+    "Warner Records"
+   ],
+   "wikipedia_revision": 1393118691,
+   "agrees": true
+  },
+  {
+   "task": "album-metallica",
+   "name": "Master of Puppets",
+   "column": "record label",
+   "wikidata": [
+    "Elektra",
+    "Elektra Records",
+    "LC 00192",
+    "LC 0192"
+   ],
+   "wikipedia_revision": 1391143073,
+   "agrees": true
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "name": "Mother Night",
+   "column": "release year",
+   "wikidata": [
+    "1961"
+   ],
+   "wikipedia_revision": 1384225611,
+   "agrees": false,
+   "note": "Wikidata says 1961. The Wikipedia article says first published in February 1962."
+  },
+  {
+   "task": "nobel-chemistry-france",
+   "name": "Henri B. Kagan",
+   "column": "birth year",
+   "wikidata": [
+    "1930"
+   ],
+   "wikipedia_revision": 1393268637,
+   "agrees": true
+  },
+  {
+   "task": "novel-haruki-murakami",
+   "name": "Norwegian Wood (novel)",
+   "column": "release year",
+   "wikidata": [
+    "1987"
+   ],
+   "wikipedia_revision": 1387932443,
+   "agrees": true
+  },
+  {
+   "task": "element-actinide",
+   "name": "Berkelium",
+   "column": "atomic number",
+   "wikidata": [
+    "97"
+   ],
+   "wikipedia_revision": 1389453888,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-france",
+   "name": "Albert Fert",
+   "column": "birth year",
+   "wikidata": [
+    "1938"
+   ],
+   "wikipedia_revision": 1371962829,
+   "agrees": true
+  },
+  {
+   "task": "album-rem",
+   "name": "Around the Sun",
+   "column": "release year",
+   "wikidata": [
+    "2004"
+   ],
+   "wikipedia_revision": 1387192213,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-ireland",
+   "name": "Catherine Connolly",
+   "column": "birth year",
+   "wikidata": [
+    "1955"
+   ],
+   "wikipedia_revision": 1390467915,
+   "agrees": true
+  },
+  {
+   "task": "nobel-literature-france",
+   "name": "Jean-Paul Sartre",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1964"
+   ],
+   "wikipedia_revision": 1391163565,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "name": "Roh Tae-woo",
+   "column": "birth year",
+   "wikidata": [
+    "1932"
+   ],
+   "wikipedia_revision": 1393254127,
+   "agrees": true
+  },
+  {
+   "task": "album-queen",
+   "name": "The Works (Queen album)",
+   "column": "release year",
+   "wikidata": [
+    "1984"
+   ],
+   "wikipedia_revision": 1389666551,
+   "agrees": true
+  },
+  {
+   "task": "album-queen",
+   "name": "Hot Space",
+   "column": "release year",
+   "wikidata": [
+    "1982"
+   ],
+   "wikipedia_revision": 1392567017,
+   "agrees": true
+  },
+  {
+   "task": "element-lanthanide",
+   "name": "Promethium",
+   "column": "atomic number",
+   "wikidata": [
+    "61"
+   ],
+   "wikipedia_revision": 1392721136,
+   "agrees": true
+  },
+  {
+   "task": "film-david-fincher",
+   "name": "Fight Club",
+   "column": "one actor in the main cast",
+   "wikidata": [
+    "Bob Stephenson",
+    "Brad Pitt",
+    "Brian Tochi",
+    "Carl Ciarfalio",
+    "Carl Nick Ciarfalio",
+    "Charlie Dell"
+   ],
+   "wikipedia_revision": 1392675270,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-the-netherlands",
+   "name": "Martinus J. G. Veltman",
+   "column": "birth year",
+   "wikidata": [
+    "1931"
+   ],
+   "wikipedia_revision": 1372821611,
+   "agrees": true
+  },
+  {
+   "task": "country-sadc",
+   "name": "Malawi",
+   "column": "capital city",
+   "wikidata": [
+    "Lilongwe"
+   ],
+   "wikipedia_revision": 1392849552,
+   "agrees": true
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "name": "Breakfast of Champions",
+   "column": "release year",
+   "wikidata": [
+    "1973"
+   ],
+   "wikipedia_revision": 1384225606,
+   "agrees": true
+  },
+  {
+   "task": "nobel-literature-france",
+   "name": "Jean-Paul Sartre",
+   "column": "birth year",
+   "wikidata": [
+    "1905"
+   ],
+   "wikipedia_revision": 1391163565,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Naftali Bennett",
+   "column": "year they first took that office",
+   "wikidata": [
+    "2021"
+   ],
+   "wikipedia_revision": 1391837263,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "name": "Lee Jae Myung",
+   "column": "birth year",
+   "wikidata": [
+    "1963"
+   ],
+   "wikipedia_revision": 1393338538,
+   "agrees": true
+  },
+  {
+   "task": "element-period-5",
+   "name": "Niobium",
+   "column": "chemical symbol",
+   "wikidata": [
+    "Nb"
+   ],
+   "wikipedia_revision": 1389933818,
+   "agrees": true
+  },
+  {
+   "task": "nobel-literature-france",
+   "name": "Roger Martin du Gard",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1937"
+   ],
+   "wikipedia_revision": 1382958495,
+   "agrees": true
+  },
+  {
+   "task": "album-metallica",
+   "name": "72 Seasons",
+   "column": "release year",
+   "wikidata": [
+    "2023"
+   ],
+   "wikipedia_revision": 1391581048,
+   "agrees": true
+  },
+  {
+   "task": "film-david-fincher",
+   "name": "Fight Club",
+   "column": "release year",
+   "wikidata": [
+    "1999"
+   ],
+   "wikipedia_revision": 1392675270,
+   "agrees": true
+  },
+  {
+   "task": "album-rem",
+   "name": "New Adventures in Hi-Fi",
+   "column": "record label",
+   "wikidata": [
+    "Warner Bros. Records",
+    "Warner Brothers Records"
+   ],
+   "wikipedia_revision": 1387493414,
+   "agrees": true
+  },
+  {
+   "task": "film-quentin-tarantino",
+   "name": "Once Upon a Time in Hollywood",
+   "column": "release year",
+   "wikidata": [
+    "2019"
+   ],
+   "wikipedia_revision": 1393317689,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-finland",
+   "name": "Carl Gustaf Emil Mannerheim",
+   "column": "birth year",
+   "wikidata": [
+    "1867"
+   ],
+   "wikipedia_revision": 1393276262,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-india",
+   "name": "Mohammad Hidayatullah",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1969"
+   ],
+   "wikipedia_revision": 1382863937,
+   "agrees": true
+  },
+  {
+   "task": "country-landlocked-africa",
+   "name": "Chad",
+   "column": "capital city",
+   "wikidata": [
+    "N'Djamena",
+    "N'Djaména",
+    "NDjamena"
+   ],
+   "wikipedia_revision": 1392947646,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-france",
+   "name": "Louis Néel",
+   "column": "birth year",
+   "wikidata": [
+    "1904"
+   ],
+   "wikipedia_revision": 1372534637,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-south-korea",
+   "name": "Kim Young-sam",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1993"
+   ],
+   "wikipedia_revision": 1388944613,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-ireland",
+   "name": "Douglas Hyde",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1938"
+   ],
+   "wikipedia_revision": 1373030423,
+   "agrees": true
+  },
+  {
+   "task": "element-lanthanide",
+   "name": "Terbium",
+   "column": "atomic number",
+   "wikidata": [
+    "65"
+   ],
+   "wikipedia_revision": 1384566477,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-japan",
+   "name": "Hideki Yukawa",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1949"
+   ],
+   "wikipedia_revision": 1389347326,
+   "agrees": true
+  },
+  {
+   "task": "novel-haruki-murakami",
+   "name": "Killing Commendatore",
+   "column": "release year",
+   "wikidata": [
+    "2017"
+   ],
+   "wikipedia_revision": 1384443608,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Moshe Sharett",
+   "column": "birth year",
+   "wikidata": [
+    "1894"
+   ],
+   "wikipedia_revision": 1391081080,
+   "agrees": true
+  },
+  {
+   "task": "album-radiohead",
+   "name": "A Moon Shaped Pool",
+   "column": "record label",
+   "wikidata": [
+    "LC 05667",
+    "LC 5667",
+    "XL Recordings"
+   ],
+   "wikipedia_revision": 1392133574,
+   "agrees": true
+  },
+  {
+   "task": "country-sadc",
+   "name": "Tanzania",
+   "column": "capital city",
+   "wikidata": [
+    "Dodoma",
+    "Dodoma City"
+   ],
+   "wikipedia_revision": 1393086626,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-india",
+   "name": "Zakir Husain",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1967"
+   ],
+   "wikipedia_revision": 1393016288,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-france",
+   "name": "Jacques Monod",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1965"
+   ],
+   "wikipedia_revision": 1392224539,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-japan",
+   "name": "Shuji Nakamura",
+   "column": "birth year",
+   "wikidata": [
+    "1954"
+   ],
+   "wikipedia_revision": 1389754773,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Shimon Peres",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1977"
+   ],
+   "wikipedia_revision": 1392738286,
+   "agrees": true
+  },
+  {
+   "task": "nobel-peace-the-united-states",
+   "name": "Jane Addams",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1931"
+   ],
+   "wikipedia_revision": 1393270781,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-france",
+   "name": "Charles Richet",
+   "column": "year they won that prize",
+   "wikidata": [
+    "1913"
+   ],
+   "wikipedia_revision": 1371650911,
+   "agrees": true
+  },
+  {
+   "task": "country-asean",
+   "name": "Cambodia",
+   "column": "capital city",
+   "wikidata": [
+    "Phnom Penh"
+   ],
+   "wikipedia_revision": 1392756188,
+   "agrees": true
+  },
+  {
+   "task": "novel-kazuo-ishiguro",
+   "name": "A Pale View of Hills",
+   "column": "release year",
+   "wikidata": [
+    "1982"
+   ],
+   "wikipedia_revision": 1384243659,
+   "agrees": true
+  },
+  {
+   "task": "element-period-5",
+   "name": "Technetium",
+   "column": "atomic number",
+   "wikidata": [
+    "43"
+   ],
+   "wikipedia_revision": 1389240461,
+   "agrees": true
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "name": "Andrei Rublev (film)",
+   "column": "release year",
+   "wikidata": [
+    "1966",
+    "1969",
+    "1971"
+   ],
+   "wikipedia_revision": 1393174856,
+   "agrees": true
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "name": "Micheál Martin",
+   "column": "birth year",
+   "wikidata": [
+    "1960"
+   ],
+   "wikipedia_revision": 1392914659,
+   "agrees": true
+  },
+  {
+   "task": "office-president-of-finland",
+   "name": "Lauri Kristian Relander",
+   "column": "year they first took that office",
+   "wikidata": [
+    "1925"
+   ],
+   "wikipedia_revision": 1386638015,
+   "agrees": true
+  },
+  {
+   "task": "film-andrei-tarkovsky",
+   "name": "Stalker (1979 film)",
+   "column": "release year",
+   "wikidata": [
+    "1979"
+   ],
+   "wikipedia_revision": 1393175340,
+   "agrees": true
+  },
+  {
+   "task": "office-taoiseach-of-ireland",
+   "name": "Micheál Martin",
+   "column": "year they first took that office",
+   "wikidata": [
+    "2020"
+   ],
+   "wikipedia_revision": 1392914659,
+   "agrees": true
+  },
+  {
+   "task": "album-coldplay",
+   "name": "Parachutes (Coldplay album)",
+   "column": "release year",
+   "wikidata": [
+    "2000"
+   ],
+   "wikipedia_revision": 1393166058,
+   "agrees": true
+  },
+  {
+   "task": "film-bong-joon-ho",
+   "name": "Mickey 17",
+   "column": "release year",
+   "wikidata": [
+    "2025"
+   ],
+   "wikipedia_revision": 1392951447,
+   "agrees": true
+  },
+  {
+   "task": "novel-kurt-vonnegut",
+   "name": "Jailbird (novel)",
+   "column": "release year",
+   "wikidata": [
+    "1979"
+   ],
+   "wikipedia_revision": 1384230812,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-israel",
+   "name": "Yigal Allon",
+   "column": "birth year",
+   "wikidata": [
+    "1918"
+   ],
+   "wikipedia_revision": 1391081310,
+   "agrees": true
+  },
+  {
+   "task": "office-prime-minister-of-india",
+   "name": "Chandra Shekhar",
+   "column": "birth year",
+   "wikidata": [
+    "1927"
+   ],
+   "wikipedia_revision": 1391659052,
+   "agrees": true
+  },
+  {
+   "task": "nobel-physics-france",
+   "name": "Michel Devoret",
+   "column": "year they won that prize",
+   "wikidata": [
+    "2025"
+   ],
+   "wikipedia_revision": 1385097840,
+   "agrees": true
+  },
+  {
+   "task": "element-lanthanide",
+   "name": "Dysprosium",
+   "column": "chemical symbol",
+   "wikidata": [
+    "Dy"
+   ],
+   "wikipedia_revision": 1391266669,
+   "agrees": true
+  },
+  {
+   "task": "nobel-medicine-germany",
+   "name": "Bernard Katz",
+   "column": "birth year",
+   "wikidata": [
+    "1911"
+   ],
+   "wikipedia_revision": 1372314402,
+   "agrees": true
+  },
+  {
+   "task": "album-queen",
+   "name": "A Night at the Opera (Queen album)",
+   "column": "record label",
+   "wikidata": [
+    "EMI",
+    "EMI Records",
+    "LC 00542",
+    "LC 0542",
+    "Parlophone",
+    "Parlophone Communications"
+   ],
+   "wikipedia_revision": 1393272113,
+   "agrees": true
+  },
+  {
+   "task": "element-period-4",
+   "name": "Iron",
+   "column": "atomic number",
+   "wikidata": [
+    "26"
+   ],
+   "wikipedia_revision": 1392980686,
+   "agrees": true
+  },
+  {
+   "task": "novel-toni-morrison",
+   "name": "Jazz (novel)",
+   "column": "release year",
+   "wikidata": [
+    "1992"
+   ],
+   "wikipedia_revision": 1384239253,
+   "agrees": true
+  }
+ ]
+}
