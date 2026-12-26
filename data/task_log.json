@@ -1,0 +1,496 @@
+{
+ "candidates": [
+  {
+   "id": "nobel-physics-the-netherlands",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-literature-france",
+   "rows": 13,
+   "complete": 13,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-medicine-germany",
+   "rows": 20,
+   "complete": 20,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-chemistry-france",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-physics-japan",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-medicine-france",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-physics-france",
+   "rows": 13,
+   "complete": 13,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-peace-the-united-states",
+   "rows": 19,
+   "complete": 19,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-chemistry-canada",
+   "rows": 4,
+   "complete": 4,
+   "usable": false,
+   "gaps": []
+  },
+  {
+   "id": "nobel-chemistry-japan",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-literature-the-united-states",
+   "rows": 10,
+   "complete": 10,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "nobel-physics-italy",
+   "rows": 6,
+   "complete": 6,
+   "usable": false,
+   "gaps": []
+  },
+  {
+   "id": "film-christopher-nolan",
+   "rows": 14,
+   "complete": 13,
+   "usable": false,
+   "gaps": [
+    "Larceny (1996 film)"
+   ]
+  },
+  {
+   "id": "film-stanley-kubrick",
+   "rows": 14,
+   "complete": 13,
+   "usable": false,
+   "gaps": [
+    "The Seafarers"
+   ]
+  },
+  {
+   "id": "film-quentin-tarantino",
+   "rows": 13,
+   "complete": 13,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "film-david-fincher",
+   "rows": 13,
+   "complete": 13,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "film-wes-anderson",
+   "rows": 11,
+   "complete": 10,
+   "usable": false,
+   "gaps": [
+    "The Wonderful Story of Henry Sugar and Three More"
+   ]
+  },
+  {
+   "id": "film-paul-thomas-anderson",
+   "rows": 13,
+   "complete": 12,
+   "usable": false,
+   "gaps": [
+    "Junun (film)"
+   ]
+  },
+  {
+   "id": "film-denis-villeneuve",
+   "rows": 14,
+   "complete": 13,
+   "usable": false,
+   "gaps": [
+    "Bond 26"
+   ]
+  },
+  {
+   "id": "film-andrei-tarkovsky",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "film-satyajit-ray",
+   "rows": 32,
+   "complete": 32,
+   "usable": false,
+   "gaps": []
+  },
+  {
+   "id": "film-bong-joon-ho",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-radiohead",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-pink-floyd",
+   "rows": 14,
+   "complete": 13,
+   "usable": false,
+   "gaps": [
+    "The Dark Side of the Moon 50th Anniversary"
+   ]
+  },
+  {
+   "id": "album-metallica",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-coldplay",
+   "rows": 10,
+   "complete": 10,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-led-zeppelin",
+   "rows": 9,
+   "complete": 9,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-queen",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-u2",
+   "rows": 14,
+   "complete": 14,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-rem",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-iron-maiden",
+   "rows": 17,
+   "complete": 17,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "album-depeche-mode",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-prime-minister-of-india",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-president-of-india",
+   "rows": 17,
+   "complete": 17,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-president-of-ireland",
+   "rows": 10,
+   "complete": 10,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-taoiseach-of-ireland",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-president-of-finland",
+   "rows": 13,
+   "complete": 13,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-prime-minister-of-israel",
+   "rows": 16,
+   "complete": 16,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "office-president-of-south-korea",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-charles-dickens",
+   "rows": 24,
+   "complete": 23,
+   "usable": false,
+   "gaps": [
+    "A House to Let"
+   ]
+  },
+  {
+   "id": "novel-thomas-hardy",
+   "rows": 15,
+   "complete": 14,
+   "usable": false,
+   "gaps": [
+    "The Poor Man and the Lady"
+   ]
+  },
+  {
+   "id": "novel-virginia-woolf",
+   "rows": 10,
+   "complete": 10,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-toni-morrison",
+   "rows": 11,
+   "complete": 11,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-kurt-vonnegut",
+   "rows": 14,
+   "complete": 14,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-haruki-murakami",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-kazuo-ishiguro",
+   "rows": 8,
+   "complete": 8,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "novel-cormac-mccarthy",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "element-lanthanide",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "element-actinide",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "element-period-4",
+   "rows": 18,
+   "complete": 18,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "element-period-5",
+   "rows": 18,
+   "complete": 18,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "country-south-america",
+   "rows": 12,
+   "complete": 12,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "country-asean",
+   "rows": 11,
+   "complete": 11,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "country-landlocked-africa",
+   "rows": 15,
+   "complete": 15,
+   "usable": true,
+   "gaps": []
+  },
+  {
+   "id": "country-sadc",
+   "rows": 16,
+   "complete": 16,
+   "usable": true,
+   "gaps": []
+  }
+ ],
+ "ids": {
+  "AC/DC": "Q27593",
+  "ASEAN": "Q7768",
+  "Africa": "Q15",
+  "Agatha Christie": "Q35064",
+  "Akira Kurosawa": "Q8006",
+  "Alfred Hitchcock": "Q7374",
+  "Andrei Tarkovsky": "Q853",
+  "Black Sabbath": "Q47670",
+  "Bob Dylan": "Q392",
+  "Bong Joon-ho": "Q495980",
+  "Canada": "Q16",
+  "Charles Dickens": "Q5686",
+  "Chemical element": "Q11344",
+  "Christopher Nolan": "Q25191",
+  "Clint Eastwood": "Q43203",
+  "Coldplay": "Q45188",
+  "Cormac McCarthy": "Q272610",
+  "David Bowie": "Q5383",
+  "David Fincher": "Q184903",
+  "Deep Purple": "Q101505",
+  "Denis Villeneuve": "Q548823",
+  "Depeche Mode": "Q482964",
+  "Ernest Hemingway": "Q23434",
+  "Europe": "Q46",
+  "France": "Q142",
+  "Francis Ford Coppola": "Q56094",
+  "Genesis (band)": "Q151012",
+  "Germany": "Q183",
+  "Graham Greene": "Q128560",
+  "Haruki Murakami": "Q134798",
+  "Ian McEwan": "Q190379",
+  "Iron Maiden": "Q42482",
+  "Italy": "Q38",
+  "Japan": "Q17",
+  "John Steinbeck": "Q39212",
+  "Jules Verne": "Q33977",
+  "Kazuo Ishiguro": "Q272855",
+  "Kurt Vonnegut": "Q49074",
+  "Landlocked country": "Q123480",
+  "Led Zeppelin": "Q2331",
+  "Martin Scorsese": "Q41148",
+  "Metallica": "Q15920",
+  "Netherlands": "Q55",
+  "Nobel Peace Prize": "Q35637",
+  "Nobel Prize in Chemistry": "Q44585",
+  "Nobel Prize in Literature": "Q37922",
+  "Nobel Prize in Medicine": "Q80061",
+  "Nobel Prize in Physics": "Q38104",
+  "Nobel Prize in Physiology or Medicine": "Q80061",
+  "Novel": "Q8261",
+  "Paul Thomas Anderson": "Q25132",
+  "Philip K. Dick": "Q171091",
+  "Philip Roth": "Q187019",
+  "Pink Floyd": "Q2306",
+  "President of Finland": "Q29558",
+  "President of France": "Q191954",
+  "President of India": "Q313383",
+  "President of Ireland": "Q213702",
+  "President of South Korea": "Q6296418",
+  "President of the United States": "Q11696",
+  "Prime Minister of Australia": "Q319145",
+  "Prime Minister of Canada": "Q839078",
+  "Prime Minister of India": "Q192711",
+  "Prime Minister of Israel": "Q208487",
+  "Prime Minister of Japan": "Q274948",
+  "Prime Minister of Pakistan": "Q735575",
+  "Prime Minister of the United Kingdom": "Q14211",
+  "Queen (band)": "Q15862",
+  "Quentin Tarantino": "Q3772",
+  "R.E.M.": "Q134969",
+  "Radiohead": "Q44190",
+  "Ridley Scott": "Q56005",
+  "Rush (band)": "Q203871",
+  "Satyajit Ray": "Q8873",
+  "South America": "Q18",
+  "Southern African Development Community": "Q816706",
+  "Spike Lee": "Q51566",
+  "Stanley Kubrick": "Q2001",
+  "Stephen King": "Q39829",
+  "Steven Spielberg": "Q8877",
+  "Taoiseach": "Q191827",
+  "The Cure": "Q484427",
+  "The Rolling Stones": "Q11036",
+  "Thomas Hardy": "Q132805",
+  "Toni Morrison": "Q72334",
+  "U2": "Q396",
+  "United States": "Q30",
+  "Virginia Woolf": "Q40909",
+  "Wes Anderson": "Q223687"
+ }
+}

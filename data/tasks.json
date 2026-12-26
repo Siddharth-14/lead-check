@@ -1,0 +1,712 @@
+[
+ {
+  "id": "nobel-physics-the-netherlands",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Physics who was born in what is now the Netherlands.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 9,
+  "pool": 300
+ },
+ {
+  "id": "film-quentin-tarantino",
+  "family": "film",
+  "question": "Find every film directed by Quentin Tarantino.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "lead_actor",
+    "label": "one actor in the main cast",
+    "kind": "text"
+   }
+  ],
+  "rows": 13,
+  "pool": 300
+ },
+ {
+  "id": "album-radiohead",
+  "family": "album",
+  "question": "Find every studio album by Radiohead.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 9,
+  "pool": 300
+ },
+ {
+  "id": "office-prime-minister-of-india",
+  "family": "office",
+  "question": "Find every person who has served as Prime Minister of India.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "novel-virginia-woolf",
+  "family": "novel",
+  "question": "Find every novel written by Virginia Woolf.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 10,
+  "pool": 300
+ },
+ {
+  "id": "element-lanthanide",
+  "family": "element",
+  "question": "Find every chemical element in the lanthanide series, from lanthanum to lutetium.",
+  "attrs": [
+   {
+    "key": "symbol",
+    "label": "chemical symbol",
+    "kind": "text"
+   },
+   {
+    "key": "atomic_number",
+    "label": "atomic number",
+    "kind": "number"
+   }
+  ],
+  "rows": 15,
+  "pool": 118
+ },
+ {
+  "id": "country-south-america",
+  "family": "country",
+  "question": "Find every country in South America.",
+  "attrs": [
+   {
+    "key": "capital",
+    "label": "capital city",
+    "kind": "text"
+   }
+  ],
+  "rows": 12,
+  "pool": 197
+ },
+ {
+  "id": "nobel-literature-france",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Literature who was born in what is now France.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 13,
+  "pool": 300
+ },
+ {
+  "id": "film-david-fincher",
+  "family": "film",
+  "question": "Find every film directed by David Fincher.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "lead_actor",
+    "label": "one actor in the main cast",
+    "kind": "text"
+   }
+  ],
+  "rows": 13,
+  "pool": 300
+ },
+ {
+  "id": "album-metallica",
+  "family": "album",
+  "question": "Find every studio album by Metallica.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 12,
+  "pool": 300
+ },
+ {
+  "id": "office-president-of-india",
+  "family": "office",
+  "question": "Find every person who has served as President of India.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 17,
+  "pool": 300
+ },
+ {
+  "id": "novel-toni-morrison",
+  "family": "novel",
+  "question": "Find every novel written by Toni Morrison.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 11,
+  "pool": 300
+ },
+ {
+  "id": "element-actinide",
+  "family": "element",
+  "question": "Find every chemical element in the actinide series, from actinium to lawrencium.",
+  "attrs": [
+   {
+    "key": "symbol",
+    "label": "chemical symbol",
+    "kind": "text"
+   },
+   {
+    "key": "atomic_number",
+    "label": "atomic number",
+    "kind": "number"
+   }
+  ],
+  "rows": 15,
+  "pool": 118
+ },
+ {
+  "id": "country-asean",
+  "family": "country",
+  "question": "Find every country that is a member of ASEAN.",
+  "attrs": [
+   {
+    "key": "capital",
+    "label": "capital city",
+    "kind": "text"
+   }
+  ],
+  "rows": 11,
+  "pool": 197
+ },
+ {
+  "id": "nobel-medicine-germany",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Medicine who was born in what is now Germany.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 20,
+  "pool": 300
+ },
+ {
+  "id": "film-andrei-tarkovsky",
+  "family": "film",
+  "question": "Find every film directed by Andrei Tarkovsky.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "lead_actor",
+    "label": "one actor in the main cast",
+    "kind": "text"
+   }
+  ],
+  "rows": 9,
+  "pool": 300
+ },
+ {
+  "id": "album-coldplay",
+  "family": "album",
+  "question": "Find every studio album by Coldplay.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 10,
+  "pool": 300
+ },
+ {
+  "id": "office-president-of-ireland",
+  "family": "office",
+  "question": "Find every person who has served as President of Ireland.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 10,
+  "pool": 300
+ },
+ {
+  "id": "novel-kurt-vonnegut",
+  "family": "novel",
+  "question": "Find every novel written by Kurt Vonnegut.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 14,
+  "pool": 300
+ },
+ {
+  "id": "element-period-4",
+  "family": "element",
+  "question": "Find every chemical element in period 4 of the periodic table.",
+  "attrs": [
+   {
+    "key": "symbol",
+    "label": "chemical symbol",
+    "kind": "text"
+   },
+   {
+    "key": "atomic_number",
+    "label": "atomic number",
+    "kind": "number"
+   }
+  ],
+  "rows": 18,
+  "pool": 118
+ },
+ {
+  "id": "country-landlocked-africa",
+  "family": "country",
+  "question": "Find every country in Africa that has no coastline.",
+  "attrs": [
+   {
+    "key": "capital",
+    "label": "capital city",
+    "kind": "text"
+   }
+  ],
+  "rows": 15,
+  "pool": 197
+ },
+ {
+  "id": "nobel-chemistry-france",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Chemistry who was born in what is now France.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 12,
+  "pool": 300
+ },
+ {
+  "id": "film-bong-joon-ho",
+  "family": "film",
+  "question": "Find every film directed by Bong Joon-ho.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "lead_actor",
+    "label": "one actor in the main cast",
+    "kind": "text"
+   }
+  ],
+  "rows": 9,
+  "pool": 300
+ },
+ {
+  "id": "album-led-zeppelin",
+  "family": "album",
+  "question": "Find every studio album by Led Zeppelin.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 9,
+  "pool": 300
+ },
+ {
+  "id": "office-taoiseach-of-ireland",
+  "family": "office",
+  "question": "Find every person who has served as Taoiseach of Ireland.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "novel-haruki-murakami",
+  "family": "novel",
+  "question": "Find every novel written by Haruki Murakami.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "element-period-5",
+  "family": "element",
+  "question": "Find every chemical element in period 5 of the periodic table.",
+  "attrs": [
+   {
+    "key": "symbol",
+    "label": "chemical symbol",
+    "kind": "text"
+   },
+   {
+    "key": "atomic_number",
+    "label": "atomic number",
+    "kind": "number"
+   }
+  ],
+  "rows": 18,
+  "pool": 118
+ },
+ {
+  "id": "country-sadc",
+  "family": "country",
+  "question": "Find every country that is a member of the Southern African Development Community.",
+  "attrs": [
+   {
+    "key": "capital",
+    "label": "capital city",
+    "kind": "text"
+   }
+  ],
+  "rows": 16,
+  "pool": 197
+ },
+ {
+  "id": "nobel-physics-japan",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Physics who was born in what is now Japan.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 12,
+  "pool": 300
+ },
+ {
+  "id": "album-queen",
+  "family": "album",
+  "question": "Find every studio album by Queen.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "office-president-of-finland",
+  "family": "office",
+  "question": "Find every person who has served as President of Finland.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 13,
+  "pool": 300
+ },
+ {
+  "id": "novel-kazuo-ishiguro",
+  "family": "novel",
+  "question": "Find every novel written by Kazuo Ishiguro.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 8,
+  "pool": 300
+ },
+ {
+  "id": "nobel-medicine-france",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Medicine who was born in what is now France.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 12,
+  "pool": 300
+ },
+ {
+  "id": "album-u2",
+  "family": "album",
+  "question": "Find every studio album by U2.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 14,
+  "pool": 300
+ },
+ {
+  "id": "office-prime-minister-of-israel",
+  "family": "office",
+  "question": "Find every person who has served as Prime Minister of Israel.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 16,
+  "pool": 300
+ },
+ {
+  "id": "novel-cormac-mccarthy",
+  "family": "novel",
+  "question": "Find every novel written by Cormac McCarthy.",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   }
+  ],
+  "rows": 12,
+  "pool": 300
+ },
+ {
+  "id": "nobel-physics-france",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Prize in Physics who was born in what is now France.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 13,
+  "pool": 300
+ },
+ {
+  "id": "album-rem",
+  "family": "album",
+  "question": "Find every studio album by R.E.M..",
+  "attrs": [
+   {
+    "key": "release_year",
+    "label": "release year",
+    "kind": "year"
+   },
+   {
+    "key": "label",
+    "label": "record label",
+    "kind": "text"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "office-president-of-south-korea",
+  "family": "office",
+  "question": "Find every person who has served as President of South Korea.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "start_year",
+    "label": "year they first took that office",
+    "kind": "year"
+   }
+  ],
+  "rows": 15,
+  "pool": 300
+ },
+ {
+  "id": "nobel-peace-the-united-states",
+  "family": "nobel",
+  "question": "Find every winner of the Nobel Peace Prize who was born in what is now the United States.",
+  "attrs": [
+   {
+    "key": "birth_year",
+    "label": "birth year",
+    "kind": "year"
+   },
+   {
+    "key": "prize_year",
+    "label": "year they won that prize",
+    "kind": "year"
+   }
+  ],
+  "rows": 19,
+  "pool": 300
+ }
+]

@@ -1,0 +1,78 @@
+4 {'id': 'nobel-physics-the-netherlands', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+5 {'id': 'nobel-literature-france', 'rows': 13, 'complete': 13, 'usable': True, 'gaps': []}
+7 {'id': 'nobel-chemistry-france', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+9 {'id': 'nobel-physics-japan', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+11 {'id': 'nobel-medicine-france', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+12 {'id': 'nobel-physics-france', 'rows': 13, 'complete': 13, 'usable': True, 'gaps': []}
+15 {'id': 'nobel-chemistry-canada', 'rows': 4, 'complete': 4, 'usable': False, 'gaps': []}
+19 {'id': 'nobel-chemistry-japan', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+19 {'id': 'nobel-peace-the-united-states', 'rows': 19, 'complete': 19, 'usable': True, 'gaps': []}
+20 {'id': 'nobel-medicine-germany', 'rows': 20, 'complete': 20, 'usable': True, 'gaps': []}
+22 {'id': 'nobel-literature-the-united-states', 'rows': 10, 'complete': 10, 'usable': True, 'gaps': []}
+22 {'id': 'nobel-physics-italy', 'rows': 6, 'complete': 6, 'usable': False, 'gaps': []}
+27 {'id': 'film-stanley-kubrick', 'rows': 14, 'complete': 13, 'usable': False, 'gaps': ['The Seafarers']}
+27 {'id': 'film-christopher-nolan', 'rows': 14, 'complete': 13, 'usable': False, 'gaps': ['Larceny (1996 film)']}
+28 {'id': 'film-quentin-tarantino', 'rows': 13, 'complete': 13, 'usable': True, 'gaps': []}
+30 {'id': 'film-david-fincher', 'rows': 13, 'complete': 13, 'usable': True, 'gaps': []}
+31 {'id': 'film-wes-anderson', 'rows': 11, 'complete': 10, 'usable': False, 'gaps': ['The Wonderful Story of Henry Sugar and Three More']}
+32 {'id': 'film-paul-thomas-anderson', 'rows': 13, 'complete': 12, 'usable': False, 'gaps': ['Junun (film)']}
+34 {'id': 'film-denis-villeneuve', 'rows': 14, 'complete': 13, 'usable': False, 'gaps': ['Bond 26']}
+34 {'id': 'film-andrei-tarkovsky', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+36 {'id': 'film-satyajit-ray', 'rows': 32, 'complete': 32, 'usable': False, 'gaps': []}
+38 {'id': 'album-radiohead', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+39 {'id': 'album-pink-floyd', 'rows': 14, 'complete': 13, 'usable': False, 'gaps': ['The Dark Side of the Moon 50th Anniversary']}
+41 {'id': 'film-bong-joon-ho', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+42 {'id': 'album-coldplay', 'rows': 10, 'complete': 10, 'usable': True, 'gaps': []}
+46 {'id': 'album-metallica', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+48 {'id': 'album-queen', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+50 {'id': 'album-u2', 'rows': 14, 'complete': 14, 'usable': True, 'gaps': []}
+51 {'id': 'album-led-zeppelin', 'rows': 9, 'complete': 9, 'usable': True, 'gaps': []}
+54 {'id': 'album-depeche-mode', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+55 {'id': 'album-rem', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+56 {'id': 'album-iron-maiden', 'rows': 17, 'complete': 17, 'usable': True, 'gaps': []}
+58 {'id': 'office-prime-minister-of-india', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+59 {'id': 'office-president-of-india', 'rows': 17, 'complete': 17, 'usable': True, 'gaps': []}
+61 {'id': 'office-taoiseach-of-ireland', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+62 {'id': 'office-president-of-finland', 'rows': 13, 'complete': 13, 'usable': True, 'gaps': []}
+65 {'id': 'office-president-of-ireland', 'rows': 10, 'complete': 10, 'usable': True, 'gaps': []}
+65 {'id': 'office-prime-minister-of-israel', 'rows': 16, 'complete': 16, 'usable': True, 'gaps': []}
+67 {'id': 'novel-charles-dickens', 'rows': 24, 'complete': 23, 'usable': False, 'gaps': ['A House to Let']}
+69 {'id': 'novel-thomas-hardy', 'rows': 15, 'complete': 14, 'usable': False, 'gaps': ['The Poor Man and the Lady']}
+69 {'id': 'novel-virginia-woolf', 'rows': 10, 'complete': 10, 'usable': True, 'gaps': []}
+70 {'id': 'office-president-of-south-korea', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+72 {'id': 'novel-haruki-murakami', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+72 {'id': 'novel-toni-morrison', 'rows': 11, 'complete': 11, 'usable': True, 'gaps': []}
+73 {'id': 'novel-kurt-vonnegut', 'rows': 14, 'complete': 14, 'usable': True, 'gaps': []}
+74 {'id': 'novel-kazuo-ishiguro', 'rows': 8, 'complete': 8, 'usable': True, 'gaps': []}
+74 {'id': 'novel-cormac-mccarthy', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+76 {'id': 'element-lanthanide', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+78 {'id': 'element-period-4', 'rows': 18, 'complete': 18, 'usable': True, 'gaps': []}
+78 {'id': 'element-actinide', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+81 {'id': 'country-asean', 'rows': 11, 'complete': 11, 'usable': True, 'gaps': []}
+82 {'id': 'element-period-5', 'rows': 18, 'complete': 18, 'usable': True, 'gaps': []}
+82 {'id': 'country-south-america', 'rows': 12, 'complete': 12, 'usable': True, 'gaps': []}
+85 {'id': 'country-sadc', 'rows': 16, 'complete': 16, 'usable': True, 'gaps': []}
+85 {'id': 'country-landlocked-africa', 'rows': 15, 'complete': 15, 'usable': True, 'gaps': []}
+chosen 40 of 44
+pool country 197
+pool office 380
+pool element 118
+pool film 447
+pool novel 458
+pool nobel 898
+pool album 336
+  retry 1 after 429, server asks 29s: https://en.wikipedia.org/w/api.php?titles=Ariel+Sh
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Carol+W.
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Dr.+Bloo
+  retry 1 after 429, server asks 51s: https://en.wikipedia.org/w/api.php?titles=Frits+Ze
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Henry+Wa
+  retry 1 after 429, server asks 49s: https://en.wikipedia.org/w/api.php?titles=John+B.+
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Liechten
+  retry 1 after 429, server asks 53s: https://en.wikipedia.org/w/api.php?titles=Murder+i
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Perfect+
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=Rosalyn+
+  retry 1 after 429, server asks 53s: https://en.wikipedia.org/w/api.php?titles=Sulfur%7
+  retry 1 after 429, server asks 54s: https://en.wikipedia.org/w/api.php?titles=The+Kill
+  retry 1 after 429, server asks 52s: https://en.wikipedia.org/w/api.php?titles=Tonight+
+  retry 1 after 429, server asks 50s: https://en.wikipedia.org/w/api.php?titles=Yun+Po-s
+tasks 40 rows 529 passages 2787

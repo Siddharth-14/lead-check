@@ -1,0 +1,8263 @@
+{
+ "nobel-physics-the-netherlands": [
+  {
+   "name": "Frits Zernike",
+   "qid": "Q188293",
+   "cells": {
+    "birth_year": [
+     "1888"
+    ],
+    "prize_year": [
+     "1953"
+    ]
+   }
+  },
+  {
+   "name": "Gerard 't Hooft",
+   "qid": "Q184592",
+   "cells": {
+    "birth_year": [
+     "1946"
+    ],
+    "prize_year": [
+     "1999"
+    ]
+   }
+  },
+  {
+   "name": "Heike Kamerlingh Onnes",
+   "qid": "Q62891",
+   "cells": {
+    "birth_year": [
+     "1853"
+    ],
+    "prize_year": [
+     "1913"
+    ]
+   }
+  },
+  {
+   "name": "Hendrik Lorentz",
+   "qid": "Q41688",
+   "cells": {
+    "birth_year": [
+     "1853"
+    ],
+    "prize_year": [
+     "1902"
+    ]
+   }
+  },
+  {
+   "name": "Johannes Diderik van der Waals",
+   "qid": "Q131721",
+   "cells": {
+    "birth_year": [
+     "1837"
+    ],
+    "prize_year": [
+     "1910"
+    ]
+   }
+  },
+  {
+   "name": "Martinus J. G. Veltman",
+   "qid": "Q202149",
+   "cells": {
+    "birth_year": [
+     "1931"
+    ],
+    "prize_year": [
+     "1999"
+    ]
+   }
+  },
+  {
+   "name": "Nicolaas Bloembergen",
+   "qid": "Q189987",
+   "cells": {
+    "birth_year": [
+     "1920"
+    ],
+    "prize_year": [
+     "1981"
+    ]
+   }
+  },
+  {
+   "name": "Pieter Zeeman",
+   "qid": "Q79000",
+   "cells": {
+    "birth_year": [
+     "1865"
+    ],
+    "prize_year": [
+     "1902"
+    ]
+   }
+  },
+  {
+   "name": "Simon van der Meer",
+   "qid": "Q104779",
+   "cells": {
+    "birth_year": [
+     "1925"
+    ],
+    "prize_year": [
+     "1984"
+    ]
+   }
+  }
+ ],
+ "film-quentin-tarantino": [
+  {
+   "name": "Death Proof",
+   "qid": "Q1137310",
+   "cells": {
+    "release_year": [
+     "2007"
+    ],
+    "lead_actor": [
+     "Eli Roth",
+     "James Jean Parks",
+     "James Parks",
+     "Jonathan Loughran",
+     "Jordan Elizabeth Ladd",
+     "Jordan Ladd",
+     "Kurt Russell",
+     "Marcy Harriell",
+     "Marley Shelton",
+     "Mary Elizabeth Winstead",
+     "Mary Winstead",
+     "Michael Bacall",
+     "Michael Parks",
+     "Monica Staggs",
+     "Omar Doom",
+     "Omar Makhdomi",
+     "Quentin Tarantino",
+     "Rosario Dawson",
+     "Rose McGowan",
+     "Rósa Arianna McGowan",
+     "Sydney Tamiia Poitier",
+     "Tracie Nicole Thoms",
+     "Tracie Thoms",
+     "Vanessa Ferlito",
+     "Zoe Bell",
+     "Zoë Bell"
+    ]
+   }
+  },
+  {
+   "name": "Django Unchained",
+   "qid": "Q571032",
+   "cells": {
+    "release_year": [
+     "2012",
+     "2013"
+    ],
+    "lead_actor": [
+     "Amber Rose Tamblyn",
+     "Amber Tamblyn",
+     "Ato Essandoh",
+     "Ato Essilfi Bracato Essandoh",
+     "Bruce Dern",
+     "Bruce MacLeish Dern",
+     "Christoph Waltz",
+     "Cooper Huckabee",
+     "Dana Gourrier",
+     "Dana Michelle Gourrier",
+     "Daniele Watts",
+     "Danièle Watts",
+     "David Steen",
+     "Dennis Christopher",
+     "Don Johnson",
+     "Don Stroud",
+     "Donald Lee Stroud",
+     "Donny Wayne Johnson",
+     "Eric Bishop",
+     "Evan Parke",
+     "Francesco Clemente Giuseppe Sparanero",
+     "Francesco Sparanero",
+     "Franco Nero",
+     "Gary Grubbs",
+     "J. D. Evermore",
+     "JD Evermore",
+     "Jake Garber",
+     "Jamal Duff",
+     "James Jean Parks",
+     "James Parks",
+     "James Remar",
+     "James Russo",
+     "James Vincent Russo",
+     "Jamie Foxx",
+     "Jarrod Bunch",
+     "Jarrod Ray Bunch",
+     "John Daniel Evermore",
+     "John Jarratt",
+     "John McConnell",
+     "Johnny Otto",
+     "Jon Gary Grubbs",
+     "Jonah Hill",
+     "Jonah Hill Feldstein",
+     "Kerry Marisa Washington",
+     "Kerry Washington",
+     "Laura Cayouette",
+     "Lee Arthur Horsley",
+     "Lee Horsley",
+     "Leonardo DiCaprio",
+     "Leonardo Wilhelm DiCaprio",
+     "Lewis Smith",
+     "Louise Stratten",
+     "M.C. Gainey",
+     "Mark Ulano",
+     "Michael Bacall",
+     "Michael Bowen",
+     "Michael Connor Gainey",
+     "Michael Parks",
+     "Misty Anne Upham",
+     "Misty Upham",
+     "Ned Bellamy",
+     "Nichole Galicia",
+     "Nichole Mercedes Galicia",
+     "Quentin Tarantino",
+     "Rex Linn",
+     "Rex Maynard Linn",
+     "Robert Carradine",
+     "Robert Reed Carradine",
+     "Russ Tamblyn",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Sammi Rotibi",
+     "Samuel L. Jackson",
+     "Sharon Pierre-Louis",
+     "Spud McConnell",
+     "Ted Neeley",
+     "Teddie Joe \"Ted\" Neeley",
+     "Teddie Joe Neeley",
+     "Theodore Joseph Neeley",
+     "Theodore Neeley",
+     "Thomas Cooper Huckabee",
+     "Thomas Steven Wopat",
+     "Thomas Wopat",
+     "Tom Savini",
+     "Tom Steven Wopat",
+     "Tom Wopat",
+     "Walton Goggins",
+     "William James Remar",
+     "Zoe Bell",
+     "Zoë Bell"
+    ]
+   }
+  },
+  {
+   "name": "Four Rooms",
+   "qid": "Q1137372",
+   "cells": {
+    "release_year": [
+     "1995",
+     "1996"
+    ],
+    "lead_actor": [
+     "Alicia Roanne Witt",
+     "Alicia Witt",
+     "Amanda de Cadenet",
+     "Antonio Banderas",
+     "Bruce Willis",
+     "David Aaron Proval",
+     "David Proval",
+     "Iona Skye",
+     "Ione Skye",
+     "Ione Skye Lee",
+     "Ione Skye Leitch",
+     "Jennifer Beals",
+     "Kathy Griffin",
+     "Lawrence Bender",
+     "Lili Anne Taylor",
+     "Lili Taylor",
+     "Madge",
+     "Madonna",
+     "Madonna Ciccone",
+     "Madonna L. Ciccone",
+     "Marc Lawrence",
+     "Marisa Tomei",
+     "Marisa Veriga Tomei",
+     "Max Goldsmith",
+     "Patricia Rodriguez",
+     "Patricia Vonne",
+     "Paul Calderon",
+     "Paul Calderón",
+     "Quentin Tarantino",
+     "Salma Hayek",
+     "Salma Hayek Jimenez",
+     "Salma Hayek Jiménez",
+     "Salma Hayek Pinault",
+     "Samantha \"Sammi\" Davis",
+     "Sammi Davis",
+     "Sammi Davis-Voss",
+     "Tamlyn Naomi Tomita",
+     "Tamlyn Tomita",
+     "Taylor Lili Anne",
+     "Tim Roth",
+     "Timothy Simon Roth",
+     "Valeria Golino",
+     "Valéria Golino"
+    ]
+   }
+  },
+  {
+   "name": "Inglourious Basterds",
+   "qid": "Q153723",
+   "cells": {
+    "release_year": [
+     "2009"
+    ],
+    "lead_actor": [
+     "Alexander Fehling",
+     "Andre Penvern",
+     "André Penvern",
+     "Anne-Sophie Franck",
+     "Arndt Schwering-Sohnrey",
+     "August Diehl",
+     "B. J. Manaly Novak",
+     "B. J. Novak",
+     "B.J. Novak",
+     "Bela B",
+     "Bela B.",
+     "Benjamin Joseph Manaly",
+     "Bo Svenson",
+     "Brad Pitt",
+     "Christian Berkel",
+     "Christian Brückner",
+     "Christoph Waltz",
+     "Cloris Leachman",
+     "Daniel Brühl",
+     "Denis Menochet",
+     "Denis Ménochet",
+     "Diane Kruger",
+     "Dirk Albert Felsenheimer",
+     "Eli Roth",
+     "Enzo G. Castellari",
+     "Enzo Girolami Castellari",
+     "Eva Loebau",
+     "Eva Löbau",
+     "Fassy",
+     "Gedeon Burkhard",
+     "Gregory Nicotero",
+     "Harvey Keitel",
+     "Hilmar Eichhorn",
+     "Jacky Ido",
+     "Jana Pallaske",
+     "Julie Dreyfus",
+     "Ken Duken",
+     "Ludger Pistor",
+     "Martin Wuttke",
+     "Michael Bacall",
+     "Michael Fassbender",
+     "Michael Kranz",
+     "Mélanie Laurent",
+     "Noemi Besedes",
+     "Noémi Besedes",
+     "Omar Doom",
+     "Omar Makhdomi",
+     "Patrick Elias",
+     "Paul Robert Rust",
+     "Paul Rust",
+     "Quentin Tarantino",
+     "Rainer Bock",
+     "Richard Sammel",
+     "Rod Taylor",
+     "Rodney Taylor",
+     "Sabrina Rattey",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Samm Levine",
+     "Samuel Franklin \"Samm\" Levine",
+     "Samuel Franklin Levine",
+     "Samuel L. Jackson",
+     "Sebastian Hülk",
+     "Sonke Mohring",
+     "Sylvester Groth",
+     "Sönke Möhring",
+     "Til Schweiger",
+     "Volker Jablinski",
+     "Volker Michalowski",
+     "Volker Möller",
+     "Volker Zack",
+     "Wilfried Hochholdinger"
+    ]
+   }
+  },
+  {
+   "name": "Jackie Brown",
+   "qid": "Q431252",
+   "cells": {
+    "release_year": [
+     "1997",
+     "1998"
+    ],
+    "lead_actor": [
+     "Aimee Graham",
+     "Bridget Fonda",
+     "Bridget Jane Fonda Elfman",
+     "Chris Tucker",
+     "Christopher Tucker",
+     "De Niro",
+     "Denise Crosby",
+     "Denise Michelle Crosby",
+     "Ellis E. Williams",
+     "Ellis Williams",
+     "Hattie Mae Winston",
+     "Hattie Winston",
+     "Lisa Gay Hamilton",
+     "LisaGay Hamilton",
+     "Michael Bowen",
+     "Michael Keaton",
+     "Pam Grier",
+     "Quentin Tarantino",
+     "Robert Anthony De Niro",
+     "Robert De Niro",
+     "Robert Forster",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Samuel L. Jackson",
+     "Sid Haig",
+     "Sidney Eddie Mosesian",
+     "Thomas \"Tiny\" Lister",
+     "Thomas \"Tiny\" Lister Jr.",
+     "Thomas \"Tommy\" Lister",
+     "Thomas \"Tommy\" Lister Jr.",
+     "Thomas Lister",
+     "Thomas Lister Jr.",
+     "Tiny Lister",
+     "Tiny Lister Jr.",
+     "Tom Lister",
+     "Tommy \"Tiny\" Lister",
+     "Tommy \"Tiny\" Lister Jr.",
+     "Tommy Lister",
+     "Tommy Lister Jr.",
+     "Zeus"
+    ]
+   }
+  },
+  {
+   "name": "Kill Bill: The Whole Bloody Affair",
+   "qid": "Q18126825",
+   "cells": {
+    "release_year": [
+     "2004",
+     "2006",
+     "2025",
+     "2026"
+    ],
+    "lead_actor": [
+     "Chiaki Kuriyama",
+     "Daryl Christina Hannah",
+     "Daryl Christine Hannah",
+     "Daryl Hannah",
+     "David Carradine",
+     "JJ Sonny Chiba",
+     "Julie Dreyfus",
+     "Kuriyama Chiaki",
+     "Lucy Liu",
+     "Michael Madsen",
+     "Michael Søren Madsen",
+     "Sadaho Maeda",
+     "Shinichi Chiba",
+     "Sonny Chiba",
+     "Uma Karuna Thurman",
+     "Uma Thurman",
+     "Vivica A. Fox",
+     "Vivica Anjanetta Fox",
+     "dhlovelife",
+     "千葉真一"
+    ]
+   }
+  },
+  {
+   "name": "Kill Bill: Volume 1",
+   "qid": "Q165325",
+   "cells": {
+    "release_year": [
+     "2003"
+    ],
+    "lead_actor": [
+     "Akaji Maro",
+     "Ambrosia Kelley",
+     "Chiaki Kuriyama",
+     "Daryl Christina Hannah",
+     "Daryl Christine Hannah",
+     "Daryl Hannah",
+     "David Carradine",
+     "Gordon Liu",
+     "Issei Takahashi",
+     "Issey Takahashi",
+     "JJ Sonny Chiba",
+     "James Jean Parks",
+     "James Parks",
+     "Jonathan Loughran",
+     "Julie Dreyfus",
+     "Jun Kunimura",
+     "Juri Manase",
+     "Kazuki Kitamura",
+     "Kenji Oba",
+     "Kenji Ohba",
+     "Kenji Takahashi",
+     "Kenji Ōba",
+     "Kunimura Jun",
+     "Kuriyama Chiaki",
+     "Lau Kar Fai",
+     "Liu Chia Hui",
+     "Lucy Liu",
+     "Michael Bowen",
+     "Michael Madsen",
+     "Michael Parks",
+     "Michael Søren Madsen",
+     "Quentin Tarantino",
+     "Sadaho Maeda",
+     "Sakichi Sato",
+     "Sakichi Satou",
+     "Sakichi Satō",
+     "Sato Sakichi",
+     "Satō Sakichi",
+     "Shinichi Chiba",
+     "Shun Sugata",
+     "Sonny Chiba",
+     "Takahashi Issei",
+     "Tanaka Yoji",
+     "Tanaka Yōji",
+     "The 5.6.7.8's",
+     "Uma Karuna Thurman",
+     "Uma Thurman",
+     "Vivica A. Fox",
+     "Vivica Anjanetta Fox",
+     "Xian Jinxi",
+     "Yoji Tanaka",
+     "Yoshiyuki Morishita",
+     "Youji Tanaka",
+     "Yuki Kazamatsuri",
+     "Yōji Tanaka",
+     "Zoe Bell",
+     "Zoë Bell",
+     "dhlovelife",
+     "千葉真一"
+    ]
+   }
+  },
+  {
+   "name": "Kill Bill: Volume 2",
+   "qid": "Q928019",
+   "cells": {
+    "release_year": [
+     "2004"
+    ],
+    "lead_actor": [
+     "Bo Svenson",
+     "Caitlin Keats",
+     "Daryl Christina Hannah",
+     "Daryl Christine Hannah",
+     "Daryl Hannah",
+     "David Carradine",
+     "Gordon Liu",
+     "James Jean Parks",
+     "James Parks",
+     "Julie Dreyfus",
+     "Larry Bishop",
+     "Lau Kar Fai",
+     "Laura Cayouette",
+     "Lawrence Bender",
+     "Liu Chia Hui",
+     "Lucy Liu",
+     "Michael Bowen",
+     "Michael Jai White",
+     "Michael Madsen",
+     "Michael Parks",
+     "Michael Søren Madsen",
+     "Perla Haney-Jardine",
+     "Quentin Tarantino",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Samuel L. Jackson",
+     "Uma Karuna Thurman",
+     "Uma Thurman",
+     "Vivica A. Fox",
+     "Vivica Anjanetta Fox",
+     "Xian Jinxi",
+     "Zoe Bell",
+     "Zoë Bell",
+     "dhlovelife"
+    ]
+   }
+  },
+  {
+   "name": "Once Upon a Time in Hollywood",
+   "qid": "Q47300912",
+   "cells": {
+    "release_year": [
+     "2019"
+    ],
+    "lead_actor": [
+     "Al Pacino",
+     "Alfred James Pacino",
+     "Alfred Pacino",
+     "Alfredo James Pacino",
+     "Alfredo Pacino",
+     "Andrea Bensussen",
+     "Andrea Desiree Bensussen",
+     "Antonia Basilotta",
+     "Antonia Christina Basilotta Anderson",
+     "Austin Butler",
+     "Brad Pitt",
+     "Brenda Buell Vaccaro",
+     "Brenda Vaccaro",
+     "Brian Butler",
+     "Brian Butler Patrick",
+     "Brian P. Butler",
+     "Brian Patrick",
+     "Brian Patrick Butler",
+     "Bruce Dern",
+     "Bruce MacLeish Dern",
+     "Burt",
+     "Burt Reynolds",
+     "Burton Leon Reynolds, Jr.",
+     "Burton Milo Reynolds Jr.",
+     "Category:Brian Patrick Butler",
+     "Clifton Collins",
+     "Clifton Collins Jr.",
+     "Clifton Craig Collins, Jr.",
+     "Clu Gulager",
+     "Corey Burton",
+     "Corey Gregg Weinberg",
+     "Corey Weinberg",
+     "Costa Ronin",
+     "Coy Luther Perry III",
+     "Dakota Fanning",
+     "Damian Lewis",
+     "Damon Herriman",
+     "Danielle Andrea Harris",
+     "Danielle Harris",
+     "Danny Strong",
+     "David Steen",
+     "Dreama Elyse Walker",
+     "Dreama Walker",
+     "Eddie Perez",
+     "Emile Davenport Hirsch",
+     "Emile Hirsch",
+     "Hannah Dakota Fanning",
+     "Harley Quinn Smith",
+     "James Landry Hébert",
+     "James Marsden",
+     "James Remar",
+     "John Marcus \"Scoot\" McNairy",
+     "Julia Butters",
+     "Kansas Bowling",
+     "Kazree",
+     "Keith Hector Jardine",
+     "Keith Jardine",
+     "Konstantin Ronin",
+     "Kurt Russell",
+     "Lena Dunham",
+     "Leonardo DiCaprio",
+     "Leonardo Wilhelm DiCaprio",
+     "Lew Temple",
+     "Lorenza Francesca Izzo Parsons",
+     "Lorenza Izzo",
+     "Luke",
+     "Luke Perry",
+     "Madisen Beaty",
+     "Marco Rodriguez",
+     "Marco Rodríguez",
+     "Margaret Qualley",
+     "Margot Elise Robbie",
+     "Margot Robbie",
+     "Maya Hawke",
+     "Maya Ray Thurman-Hawke",
+     "Michael Madsen",
+     "Michael Søren Madsen",
+     "Mikaela Madison",
+     "Mikaela Madison Rosberg",
+     "Mike Moh",
+     "Mikey Madison",
+     "Nicholas Hammond",
+     "Nichole Galicia",
+     "Nichole Mercedes Galicia",
+     "Omar Doom",
+     "Omar Makhdomi",
+     "Perla Haney-Jardine",
+     "Quentin Tarantino",
+     "Rachel Redleaf",
+     "Rafał Zawierucha",
+     "Rebecca Gayheart",
+     "Rebecca Rittenhouse",
+     "Rumer Willis",
+     "Samantha Robinson",
+     "Sarah Qualley",
+     "Scoot McNairy",
+     "Slim K",
+     "Slim Khezri",
+     "Sydney Sweeney",
+     "Tim Roth",
+     "Timothy David Olyphant",
+     "Timothy Olyphant",
+     "Timothy Simon Roth",
+     "Toni Basel",
+     "Toni Basil",
+     "Victoria Pedretti",
+     "Victoria Truscott",
+     "Vincent Laresca",
+     "Walton Goggins",
+     "William James Remar",
+     "Zoe Bell",
+     "Zoë Bell"
+    ]
+   }
+  },
+  {
+   "name": "Pulp Fiction",
+   "qid": "Q104123",
+   "cells": {
+    "release_year": [
+     "1994"
+    ],
+    "lead_actor": [
+     "Alexis Arquette",
+     "Amanda Michael Plummer",
+     "Amanda Plummer",
+     "Angela Jones",
+     "BJ Hughes",
+     "Brenda Hillhouse",
+     "Bronagh Gallagher",
+     "Bruce Willis",
+     "Burr Gore Steers",
+     "Burr Steers",
+     "Christopher Walken",
+     "Dick Miller",
+     "Duane Whitaker",
+     "Emil Sitka",
+     "Eric Cameron Stoltz",
+     "Eric Stoltz",
+     "Eva Destruction",
+     "Frank Joseph Whaley",
+     "Frank Whaley",
+     "Harvey Keitel",
+     "Irving R. Rhames",
+     "Joe Pilato",
+     "John Travolta",
+     "Jonathan Travolta",
+     "Joseph Pilato",
+     "Julia A. Sweeney",
+     "Julia Sweeney",
+     "Karen Maruyama",
+     "Kathy Griffin",
+     "Lawrence Bender",
+     "Linda Kaye",
+     "Maria Esteves de Medeiros Victorino de Almeida",
+     "Maria de Medeiros",
+     "Maria de Medeiros Esteves Vitorino de Almeida",
+     "Michael Gilden",
+     "Michael Jeffrey Gilden",
+     "Paul Calderon",
+     "Paul Calderón",
+     "Peter Greene",
+     "Phil LaMarr",
+     "Phillip LaMarr",
+     "Quentin Tarantino",
+     "Richard Miller",
+     "Robert Arquette",
+     "Ronald Walken",
+     "Rosanna Arquette",
+     "Rosanna Lauren Arquette",
+     "Rosanna Lisa Arquette",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Samuel L. Jackson",
+     "Stephen Hibbert",
+     "Steve Buscemi",
+     "Susan Griffiths",
+     "Tim Roth",
+     "Timothy Simon Roth",
+     "Uma Karuna Thurman",
+     "Uma Thurman",
+     "Ving Rhames"
+    ]
+   }
+  },
+  {
+   "name": "Reservoir Dogs",
+   "qid": "Q72962",
+   "cells": {
+    "release_year": [
+     "1992"
+    ],
+    "lead_actor": [
+     "Burr Gore Steers",
+     "Burr Steers",
+     "Chris Penn",
+     "Christopher Penn",
+     "Christopher Shannon Penn",
+     "David Steen",
+     "Eddie Bunker",
+     "Edward Bunker",
+     "Edward Heward Bunker",
+     "Frederick Randolph Brooks",
+     "Harvey Keitel",
+     "Kirk Baltz",
+     "Lawrence Bender",
+     "Lawrence James Tierney",
+     "Lawrence Tierney",
+     "Michael Madsen",
+     "Michael Søren Madsen",
+     "Quentin Tarantino",
+     "Randy Brooks",
+     "Steve Buscemi",
+     "Steven Alexander Wright",
+     "Steven Wright",
+     "Tim Roth",
+     "Timothy Simon Roth",
+     "William Kirk Baltz"
+    ]
+   }
+  },
+  {
+   "name": "Sin City (film)",
+   "qid": "Q192115",
+   "cells": {
+    "release_year": [
+     "2005"
+    ],
+    "lead_actor": [
+     "Agustin Islas",
+     "Alexis Bledel",
+     "Amanda Phillips",
+     "Amanda Vaez Phillips",
+     "Arie Verveen",
+     "Benicio Del Toro",
+     "Benicio del Toro",
+     "Brittany Anne Murphy",
+     "Brittany Anne Murphy-Monjack",
+     "Brittany Bertolotti",
+     "Brittany Murphy",
+     "Brittany Murphy-Monjack",
+     "Bruce Willis",
+     "Carla Gugino",
+     "Clark Middleton",
+     "Clark Tinsley Middleton",
+     "Clive Owen",
+     "Devon Aoki",
+     "Devon Edwenna Aoki",
+     "Elijah Wood",
+     "Ethan Maniquis",
+     "Frank Miller",
+     "Jaime Barbara King",
+     "Jaime King",
+     "Jaime King-Newman",
+     "Jason Douglas",
+     "Jessica Alba",
+     "Jessica Marie Alba",
+     "Jessica Marie Warren",
+     "Jessica Warren",
+     "Josh Hartnett",
+     "Jude Ciccolella",
+     "Lisa Marie Newmyer",
+     "Makenzie Jade Vega",
+     "Makenzie Jade Vega Norfolk",
+     "Makenzie Vega",
+     "Makenzie Vega Norfolk",
+     "Marley Shelton",
+     "Michael C. Duncan",
+     "Michael Clarke Duncan",
+     "Michael Duncan",
+     "Michael Madsen",
+     "Michael Søren Madsen",
+     "Mickey Mickey Rourke",
+     "Mickey Rourke",
+     "Miller Rodriguez",
+     "Nicholas Offerman",
+     "Nick Offerman",
+     "Nick Stahl",
+     "Nicky Katt",
+     "Nicolas Kent \"Nick\" Stahl",
+     "Nicolas Kent Stahl",
+     "Patricia Rodriguez",
+     "Patricia Vonne",
+     "Penny Drake",
+     "Penny Vital",
+     "Philip Andre Rourke Jr.",
+     "Powers Boothe",
+     "Pretty Puke",
+     "Randal Reeder",
+     "Richard Gomez",
+     "Richard Harper Gomez",
+     "Rick Gomez",
+     "Robert Anthony Rodriguez",
+     "Robert Anthony Rodríguez",
+     "Robert Rodriguez",
+     "Rosario Dawson",
+     "Rutger Hauer",
+     "Texas Presley",
+     "Thomas Flanagan",
+     "Tommy Flanagan"
+    ]
+   }
+  },
+  {
+   "name": "The Hateful Eight",
+   "qid": "Q18225084",
+   "cells": {
+    "release_year": [
+     "2015",
+     "2016"
+    ],
+    "lead_actor": [
+     "Bichir, Demián",
+     "Bruce Dern",
+     "Bruce MacLeish Dern",
+     "Channing Tatum",
+     "Dana Gourrier",
+     "Dana Michelle Gourrier",
+     "Demian Bichir",
+     "Demián Bichir",
+     "Demián Bichir Nájera",
+     "Gene Jones",
+     "James Jean Parks",
+     "James Parks",
+     "Jennifer Jason Leigh",
+     "Jennifer Leigh Morrow",
+     "Kurt Russell",
+     "Lee Arthur Horsley",
+     "Lee Horsley",
+     "Michael Madsen",
+     "Michael Søren Madsen",
+     "Quentin Tarantino",
+     "Sam Jackson",
+     "Sam L Jackson",
+     "Sam L. Jackson",
+     "Sam Leroy Jackson",
+     "Samuel L. Jackson",
+     "Tim Roth",
+     "Timothy Simon Roth",
+     "Walton Goggins",
+     "Zoe Bell",
+     "Zoë Bell"
+    ]
+   }
+  }
+ ],
+ "album-radiohead": [
+  {
+   "name": "A Moon Shaped Pool",
+   "qid": "Q24037694",
+   "cells": {
+    "release_year": [
+     "2016"
+    ],
+    "label": [
+     "LC 05667",
+     "LC 5667",
+     "XL Recordings"
+    ]
+   }
+  },
+  {
+   "name": "Amnesiac (album)",
+   "qid": "Q223650",
+   "cells": {
+    "release_year": [
+     "2001"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Hail to the Thief",
+   "qid": "Q274963",
+   "cells": {
+    "release_year": [
+     "2003"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "In Rainbows",
+   "qid": "Q223295",
+   "cells": {
+    "release_year": [
+     "2007"
+    ],
+    "label": [
+     "LC 05667",
+     "LC 5667",
+     "XL Recordings"
+    ]
+   }
+  },
+  {
+   "name": "Kid A",
+   "qid": "Q220726",
+   "cells": {
+    "release_year": [
+     "2000"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "OK Computer",
+   "qid": "Q202996",
+   "cells": {
+    "release_year": [
+     "1997"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Pablo Honey",
+   "qid": "Q221241",
+   "cells": {
+    "release_year": [
+     "1993"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "The Bends (album)",
+   "qid": "Q221246",
+   "cells": {
+    "release_year": [
+     "1995"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "The King of Limbs",
+   "qid": "Q472918",
+   "cells": {
+    "release_year": [
+     "2011"
+    ],
+    "label": [
+     "Hostess Entertainment",
+     "Hostess Entertainment Unlimited",
+     "LC 05667",
+     "LC 5667",
+     "TBD Records",
+     "XL Recordings",
+     "independent music",
+     "indie music"
+    ]
+   }
+  }
+ ],
+ "office-prime-minister-of-india": [
+  {
+   "name": "Atal Bihari Vajpayee",
+   "qid": "Q233289",
+   "cells": {
+    "birth_year": [
+     "1924"
+    ],
+    "start_year": [
+     "1996"
+    ]
+   }
+  },
+  {
+   "name": "Chandra Shekhar",
+   "qid": "Q334279",
+   "cells": {
+    "birth_year": [
+     "1927"
+    ],
+    "start_year": [
+     "1990"
+    ]
+   }
+  },
+  {
+   "name": "Charan Singh",
+   "qid": "Q319824",
+   "cells": {
+    "birth_year": [
+     "1902"
+    ],
+    "start_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "Gulzarilal Nanda",
+   "qid": "Q317769",
+   "cells": {
+    "birth_year": [
+     "1898"
+    ],
+    "start_year": [
+     "1964"
+    ]
+   }
+  },
+  {
+   "name": "H. D. Deve Gowda",
+   "qid": "Q377870",
+   "cells": {
+    "birth_year": [
+     "1933"
+    ],
+    "start_year": [
+     "1996"
+    ]
+   }
+  },
+  {
+   "name": "Inder Kumar Gujral",
+   "qid": "Q248484",
+   "cells": {
+    "birth_year": [
+     "1919"
+    ],
+    "start_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "Indira Gandhi",
+   "qid": "Q1149",
+   "cells": {
+    "birth_year": [
+     "1917"
+    ],
+    "start_year": [
+     "1966"
+    ]
+   }
+  },
+  {
+   "name": "Jawaharlal Nehru",
+   "qid": "Q1047",
+   "cells": {
+    "birth_year": [
+     "1889"
+    ],
+    "start_year": [
+     "1947"
+    ]
+   }
+  },
+  {
+   "name": "Lal Bahadur Shastri",
+   "qid": "Q244689",
+   "cells": {
+    "birth_year": [
+     "1904"
+    ],
+    "start_year": [
+     "1964"
+    ]
+   }
+  },
+  {
+   "name": "Manmohan Singh",
+   "qid": "Q41914",
+   "cells": {
+    "birth_year": [
+     "1932"
+    ],
+    "start_year": [
+     "2004"
+    ]
+   }
+  },
+  {
+   "name": "Morarji Desai",
+   "qid": "Q218661",
+   "cells": {
+    "birth_year": [
+     "1896"
+    ],
+    "start_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Narendra Modi",
+   "qid": "Q1058",
+   "cells": {
+    "birth_year": [
+     "1950"
+    ],
+    "start_year": [
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "P. V. Narasimha Rao",
+   "qid": "Q275146",
+   "cells": {
+    "birth_year": [
+     "1921"
+    ],
+    "start_year": [
+     "1991"
+    ]
+   }
+  },
+  {
+   "name": "Rajiv Gandhi",
+   "qid": "Q4593",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "start_year": [
+     "1984"
+    ]
+   }
+  },
+  {
+   "name": "V. P. Singh",
+   "qid": "Q315338",
+   "cells": {
+    "birth_year": [
+     "1931"
+    ],
+    "start_year": [
+     "1989"
+    ]
+   }
+  }
+ ],
+ "novel-virginia-woolf": [
+  {
+   "name": "Between the Acts",
+   "qid": "Q2342630",
+   "cells": {
+    "release_year": [
+     "1941"
+    ]
+   }
+  },
+  {
+   "name": "Flush: A Biography",
+   "qid": "Q2270838",
+   "cells": {
+    "release_year": [
+     "1933"
+    ]
+   }
+  },
+  {
+   "name": "Jacob's Room",
+   "qid": "Q1677745",
+   "cells": {
+    "release_year": [
+     "1922"
+    ]
+   }
+  },
+  {
+   "name": "Mrs Dalloway",
+   "qid": "Q752584",
+   "cells": {
+    "release_year": [
+     "1925"
+    ]
+   }
+  },
+  {
+   "name": "Night and Day (Woolf novel)",
+   "qid": "Q1610831",
+   "cells": {
+    "release_year": [
+     "1919"
+    ]
+   }
+  },
+  {
+   "name": "Orlando: A Biography",
+   "qid": "Q1629456",
+   "cells": {
+    "release_year": [
+     "1928"
+    ]
+   }
+  },
+  {
+   "name": "The Voyage Out",
+   "qid": "Q599198",
+   "cells": {
+    "release_year": [
+     "1915",
+     "1920"
+    ]
+   }
+  },
+  {
+   "name": "The Waves",
+   "qid": "Q1217475",
+   "cells": {
+    "release_year": [
+     "1931"
+    ]
+   }
+  },
+  {
+   "name": "The Years (Woolf novel)",
+   "qid": "Q1616684",
+   "cells": {
+    "release_year": [
+     "1937"
+    ]
+   }
+  },
+  {
+   "name": "To the Lighthouse",
+   "qid": "Q478016",
+   "cells": {
+    "release_year": [
+     "1927"
+    ]
+   }
+  }
+ ],
+ "element-lanthanide": [
+  {
+   "name": "Cerium",
+   "qid": "Q1385",
+   "cells": {
+    "symbol": [
+     "Ce"
+    ],
+    "atomic_number": [
+     "58"
+    ]
+   }
+  },
+  {
+   "name": "Dysprosium",
+   "qid": "Q1843",
+   "cells": {
+    "symbol": [
+     "Dy"
+    ],
+    "atomic_number": [
+     "66"
+    ]
+   }
+  },
+  {
+   "name": "Erbium",
+   "qid": "Q1849",
+   "cells": {
+    "symbol": [
+     "Er"
+    ],
+    "atomic_number": [
+     "68"
+    ]
+   }
+  },
+  {
+   "name": "Europium",
+   "qid": "Q1396",
+   "cells": {
+    "symbol": [
+     "Eu"
+    ],
+    "atomic_number": [
+     "63"
+    ]
+   }
+  },
+  {
+   "name": "Gadolinium",
+   "qid": "Q1832",
+   "cells": {
+    "symbol": [
+     "Gd"
+    ],
+    "atomic_number": [
+     "64"
+    ]
+   }
+  },
+  {
+   "name": "Holmium",
+   "qid": "Q1846",
+   "cells": {
+    "symbol": [
+     "Ho"
+    ],
+    "atomic_number": [
+     "67"
+    ]
+   }
+  },
+  {
+   "name": "Lanthanum",
+   "qid": "Q1801",
+   "cells": {
+    "symbol": [
+     "La"
+    ],
+    "atomic_number": [
+     "57"
+    ]
+   }
+  },
+  {
+   "name": "Lutetium",
+   "qid": "Q1857",
+   "cells": {
+    "symbol": [
+     "Lu"
+    ],
+    "atomic_number": [
+     "71"
+    ]
+   }
+  },
+  {
+   "name": "Neodymium",
+   "qid": "Q1388",
+   "cells": {
+    "symbol": [
+     "Nd"
+    ],
+    "atomic_number": [
+     "60"
+    ]
+   }
+  },
+  {
+   "name": "Praseodymium",
+   "qid": "Q1386",
+   "cells": {
+    "symbol": [
+     "Pr"
+    ],
+    "atomic_number": [
+     "59"
+    ]
+   }
+  },
+  {
+   "name": "Promethium",
+   "qid": "Q1809",
+   "cells": {
+    "symbol": [
+     "Pm"
+    ],
+    "atomic_number": [
+     "61"
+    ]
+   }
+  },
+  {
+   "name": "Samarium",
+   "qid": "Q1819",
+   "cells": {
+    "symbol": [
+     "Sm"
+    ],
+    "atomic_number": [
+     "62"
+    ]
+   }
+  },
+  {
+   "name": "Terbium",
+   "qid": "Q1838",
+   "cells": {
+    "symbol": [
+     "Tb"
+    ],
+    "atomic_number": [
+     "65"
+    ]
+   }
+  },
+  {
+   "name": "Thulium",
+   "qid": "Q1853",
+   "cells": {
+    "symbol": [
+     "Tm"
+    ],
+    "atomic_number": [
+     "69"
+    ]
+   }
+  },
+  {
+   "name": "Ytterbium",
+   "qid": "Q1855",
+   "cells": {
+    "symbol": [
+     "Yb"
+    ],
+    "atomic_number": [
+     "70"
+    ]
+   }
+  }
+ ],
+ "country-south-america": [
+  {
+   "name": "Argentina",
+   "qid": "Q414",
+   "cells": {
+    "capital": [
+     "Buenos Aires",
+     "Ciudad Autonoma de Buenos Aires",
+     "Ciudad de Buenos Aires"
+    ]
+   }
+  },
+  {
+   "name": "Bolivia",
+   "qid": "Q750",
+   "cells": {
+    "capital": [
+     "Charcas",
+     "Chuqi Yapu",
+     "Chuqiyapu",
+     "Chuquisaca",
+     "La Paz",
+     "La Plata",
+     "Nuestra Señora de La Paz",
+     "Sucre",
+     "The Illustrious and Heroic Sucre"
+    ]
+   }
+  },
+  {
+   "name": "Brazil",
+   "qid": "Q155",
+   "cells": {
+    "capital": [
+     "Brasília"
+    ]
+   }
+  },
+  {
+   "name": "Chile",
+   "qid": "Q298",
+   "cells": {
+    "capital": [
+     "Greater Santiago",
+     "Santiago",
+     "Santiago, Chile"
+    ]
+   }
+  },
+  {
+   "name": "Colombia",
+   "qid": "Q739",
+   "cells": {
+    "capital": [
+     "Bogota, Colombia",
+     "Bogotá",
+     "Bogotá, D.C.",
+     "Santafé de Bogotá"
+    ]
+   }
+  },
+  {
+   "name": "Ecuador",
+   "qid": "Q736",
+   "cells": {
+    "capital": [
+     "Kitu",
+     "Quito",
+     "Quito, Ecuador"
+    ]
+   }
+  },
+  {
+   "name": "Guyana",
+   "qid": "Q734",
+   "cells": {
+    "capital": [
+     "Garden City of the Caribbean",
+     "Georgetown",
+     "Georgetown, British Guiana"
+    ]
+   }
+  },
+  {
+   "name": "Paraguay",
+   "qid": "Q733",
+   "cells": {
+    "capital": [
+     "Assumption",
+     "Asu",
+     "Asuncion",
+     "Asunción"
+    ]
+   }
+  },
+  {
+   "name": "Peru",
+   "qid": "Q419",
+   "cells": {
+    "capital": [
+     "City of the Kings",
+     "Lima"
+    ]
+   }
+  },
+  {
+   "name": "Suriname",
+   "qid": "Q730",
+   "cells": {
+    "capital": [
+     "Paramaribo",
+     "Parbo"
+    ]
+   }
+  },
+  {
+   "name": "Uruguay",
+   "qid": "Q77",
+   "cells": {
+    "capital": [
+     "Montevideo",
+     "Montevideo, Uruguay"
+    ]
+   }
+  },
+  {
+   "name": "Venezuela",
+   "qid": "Q717",
+   "cells": {
+    "capital": [
+     "CCS",
+     "Caracas",
+     "Carracas",
+     "Santiago de León de Caracas"
+    ]
+   }
+  }
+ ],
+ "nobel-literature-france": [
+  {
+   "name": "Anatole France",
+   "qid": "Q42443",
+   "cells": {
+    "birth_year": [
+     "1844"
+    ],
+    "prize_year": [
+     "1921"
+    ]
+   }
+  },
+  {
+   "name": "André Gide",
+   "qid": "Q47484",
+   "cells": {
+    "birth_year": [
+     "1869"
+    ],
+    "prize_year": [
+     "1947"
+    ]
+   }
+  },
+  {
+   "name": "Annie Ernaux",
+   "qid": "Q1153825",
+   "cells": {
+    "birth_year": [
+     "1940"
+    ],
+    "prize_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "François Mauriac",
+   "qid": "Q81685",
+   "cells": {
+    "birth_year": [
+     "1885"
+    ],
+    "prize_year": [
+     "1952"
+    ]
+   }
+  },
+  {
+   "name": "Frédéric Mistral",
+   "qid": "Q42596",
+   "cells": {
+    "birth_year": [
+     "1830"
+    ],
+    "prize_year": [
+     "1904"
+    ]
+   }
+  },
+  {
+   "name": "Henri Bergson",
+   "qid": "Q42156",
+   "cells": {
+    "birth_year": [
+     "1859"
+    ],
+    "prize_year": [
+     "1927"
+    ]
+   }
+  },
+  {
+   "name": "J. M. G. Le Clézio",
+   "qid": "Q42037",
+   "cells": {
+    "birth_year": [
+     "1940"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Jean-Paul Sartre",
+   "qid": "Q9364",
+   "cells": {
+    "birth_year": [
+     "1905"
+    ],
+    "prize_year": [
+     "1964"
+    ]
+   }
+  },
+  {
+   "name": "Patrick Modiano",
+   "qid": "Q222944",
+   "cells": {
+    "birth_year": [
+     "1945"
+    ],
+    "prize_year": [
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "Roger Martin du Gard",
+   "qid": "Q129155",
+   "cells": {
+    "birth_year": [
+     "1881"
+    ],
+    "prize_year": [
+     "1937"
+    ]
+   }
+  },
+  {
+   "name": "Romain Rolland",
+   "qid": "Q47162",
+   "cells": {
+    "birth_year": [
+     "1866"
+    ],
+    "prize_year": [
+     "1915"
+    ]
+   }
+  },
+  {
+   "name": "Saint-John Perse",
+   "qid": "Q132684",
+   "cells": {
+    "birth_year": [
+     "1887"
+    ],
+    "prize_year": [
+     "1960"
+    ]
+   }
+  },
+  {
+   "name": "Sully Prudhomme",
+   "qid": "Q42247",
+   "cells": {
+    "birth_year": [
+     "1839"
+    ],
+    "prize_year": [
+     "1901"
+    ]
+   }
+  }
+ ],
+ "film-david-fincher": [
+  {
+   "name": "Alien 3",
+   "qid": "Q108543",
+   "cells": {
+    "release_year": [
+     "1992"
+    ],
+    "lead_actor": [
+     "Brian Glover",
+     "Charles Dance",
+     "Charles S. Dutton",
+     "Charles Stanley Dutton",
+     "Christopher John Fields",
+     "Clive Andrew Mantle",
+     "Clive Mantle",
+     "Danny Webb",
+     "DeObia Oparei",
+     "Deobia Operei",
+     "Dhobi Oparei",
+     "Holt McCallany",
+     "Lance Hendrickson",
+     "Lance Hendriksen",
+     "Lance Henricksen",
+     "Lance Henriksen",
+     "Lance J. Henriksen",
+     "Lance James Henriksen",
+     "Leon Herbert",
+     "Paul John McGann",
+     "Paul McGann",
+     "Pete Postlethwaite",
+     "Peter Guinness",
+     "Peter William Postlethwaite",
+     "Phil Davis",
+     "Philip Davis",
+     "Ralph Brown",
+     "Sigourney Weaver",
+     "Susan Alexandra Weaver",
+     "Tom Woodruff",
+     "Tom Woodruff Jr.",
+     "Tom Woodruff, Jr.",
+     "Walter Charles Dance"
+    ]
+   }
+  },
+  {
+   "name": "Fight Club",
+   "qid": "Q190050",
+   "cells": {
+    "release_year": [
+     "1999"
+    ],
+    "lead_actor": [
+     "Bob Stephenson",
+     "Brad Pitt",
+     "Brian Tochi",
+     "Carl Ciarfalio",
+     "Carl Nick Ciarfalio",
+     "Charlie Dell",
+     "Christina Cabot",
+     "David Andrews",
+     "David Lee Smith",
+     "Eddie Hargitay",
+     "Edward Norton",
+     "Eion Bailey",
+     "Eion Francis Hamilton Bailey",
+     "Eugenie Bondurant",
+     "Ezra Buzzington",
+     "Helena Bonham Carter",
+     "Helena Bonham-Carter",
+     "Holt McCallany",
+     "Jared Leto",
+     "Jonathan Harris",
+     "Matt Winston",
+     "Matthew \"Matt\" Winston",
+     "Meat Loaf",
+     "Michael Shamus Wiles",
+     "Pat MacNamara",
+     "Pat McNamara",
+     "Patrick MacNamara",
+     "Patrick McNamara",
+     "Patrick Sarsfield McNamara",
+     "Paul Carafotes",
+     "Paul Dillon",
+     "Phil Hawn",
+     "Rachel Singer",
+     "Richmond Arquette",
+     "Robert J. Stephenson",
+     "Robert Stephenson",
+     "Stuart Blumberg",
+     "Tim de Zarn",
+     "Tim deZarn",
+     "Timothy Joseph DeZarn",
+     "Zach Grenier"
+    ]
+   }
+  },
+  {
+   "name": "Gone Girl (film)",
+   "qid": "Q14920425",
+   "cells": {
+    "release_year": [
+     "2014"
+    ],
+    "lead_actor": [
+     "Andrea Kay \"Missi\" Pyle",
+     "Ben Affleck-Boldt",
+     "Ben Geza Affleck",
+     "Ben Geza Affleck-Boldt",
+     "Ben Géza Affleck",
+     "Ben Géza Affleck-Boldt",
+     "Benjami Geza Affleck",
+     "Benjami Géza Affleck",
+     "Benjamin Affleck-Boldt",
+     "Benjamin Geza Affleck-Boldt",
+     "Boyd Holbrook",
+     "Carrie Alexandra Coon",
+     "Carrie Coon",
+     "Casey Wilson",
+     "David Clennon",
+     "EmRata",
+     "Emily O'Hara Ratajkowski",
+     "Emily Ratajkowski",
+     "Emmitt Perry Jr.",
+     "Jamie McShane",
+     "John Marcus \"Scoot\" McNairy",
+     "Kathleen Rose Perkins",
+     "Kim Dickens",
+     "Kimberly Jan Dickens",
+     "Lee Michael Norris",
+     "Lee Norris",
+     "Lisa Banes",
+     "Lisa Lou Banes",
+     "Lola Clementine Kirke",
+     "Lola Kirke",
+     "Missi Pyle",
+     "Neil Patrick Harris",
+     "Patrick Fugit",
+     "Robert Boyd Holbrook",
+     "Rosamund Mary Ellen Pike",
+     "Rosamund Pike",
+     "Scoot McNairy",
+     "Sela Ann Ward Sherman",
+     "Sela Ward",
+     "Tyler Perry"
+    ]
+   }
+  },
+  {
+   "name": "Mank",
+   "qid": "Q73093591",
+   "cells": {
+    "release_year": [
+     "2020"
+    ],
+    "lead_actor": [
+     "Adam Shapiro",
+     "Amanda Michelle Seyfried",
+     "Amanda Seyfried",
+     "Arliss Howard",
+     "Bill Nye",
+     "Bill Nye the Science Guy",
+     "Charles Dance",
+     "Craig Robert Young",
+     "Craig Welzbacher",
+     "David Lee Smith",
+     "Derek Petropolis",
+     "Emily Joy Lemus",
+     "Ferdinand Kingsley",
+     "Gary Leonard Oldman",
+     "Gary Oldman",
+     "Grace Kennedy-Piehl",
+     "Isabel Dresden",
+     "Jack Romano",
+     "Jamie McShane",
+     "Jeff Harms",
+     "Jessie Cohen",
+     "Joanne Thomson",
+     "John Churchill",
+     "Joseph Cross",
+     "Joseph Michael Cross",
+     "Leven Alice Rambin",
+     "Leven Rambin",
+     "Lily Collins",
+     "Michelle Twarowska",
+     "Monika Gossmann",
+     "Natalie Denise Sperl",
+     "Paul Carafotes",
+     "Paul Fox",
+     "Randy Davidson",
+     "Randy Davison",
+     "Richmond Arquette",
+     "Sam John Troughton",
+     "Sam Troughton",
+     "The Science Guy",
+     "Toby Leonard Moore",
+     "Tom Burke",
+     "Tom Liam Benedict Burke",
+     "Tom Pelphrey",
+     "Trevor Powers",
+     "Tuppence Middleton",
+     "Walter Charles Dance",
+     "William S. Nye",
+     "William Sanford \"Bill\" Nye"
+    ]
+   }
+  },
+  {
+   "name": "Panic Room",
+   "qid": "Q741042",
+   "cells": {
+    "release_year": [
+     "2002"
+    ],
+    "lead_actor": [
+     "Alicia Christian Foster",
+     "Andrew Kevin Walker",
+     "Ann Magnuson",
+     "Dwight David Yoakam",
+     "Dwight Yoakam",
+     "Forest Steven Whitaker",
+     "Forest Whitaker",
+     "Hōkūlani",
+     "Ian Buchanan",
+     "Jared Leto",
+     "Jodie Foster",
+     "Kristen Jaymes Stewart",
+     "Kristen Stewart",
+     "Mel Rodriguez",
+     "Nicole Kidman",
+     "Nicole Mary Kidman",
+     "Patrick Bauchau",
+     "Patrick Nicolas Jean Sixte Ghislain Bauchau",
+     "Paul Schulze"
+    ]
+   }
+  },
+  {
+   "name": "Seven (1995 film)",
+   "qid": "Q190908",
+   "cells": {
+    "release_year": [
+     "1995"
+    ],
+    "lead_actor": [
+     "Alfonso Freeman",
+     "Andrew Kevin Walker",
+     "Brad Pitt",
+     "Charles S. Dutton",
+     "Charles Stanley Dutton",
+     "Daniel Zacapa",
+     "Endre Hules",
+     "Gwyneth Kate Paltrow",
+     "Gwyneth Kate Paltrow Falchuk",
+     "Gwyneth Kate Paltrow Martin",
+     "Gwyneth Paltrow",
+     "Gwyneth Paltrow Falchuk",
+     "Gwyneth Paltrow Martin",
+     "Haris Savides",
+     "Harris Savides",
+     "Hawthorne James",
+     "John C. McGinley",
+     "John Cassini",
+     "John Christopher McGinley",
+     "Kevin Spacey",
+     "Lee Ermey",
+     "Lee Ermy",
+     "Leland Jones Orser",
+     "Leland Orser",
+     "Mark Boone Junior",
+     "Michael Groo Massee",
+     "Michael Massee",
+     "Morgan Freeman",
+     "Peter Crombie",
+     "R Lee Ermey",
+     "R Lee Ermy",
+     "R. Lee Ermey",
+     "R. Lee Ermy",
+     "Reg E. Cathey",
+     "Reginald Cathey",
+     "Reginald E. Cathey",
+     "Reginald Eurias Cathey",
+     "Richard Arnold Roundtree",
+     "Richard Portnow",
+     "Richard Roundtree",
+     "Richard Schiff",
+     "Richmond Arquette",
+     "Ronald Ermey",
+     "Ronald Ermy",
+     "Ronald Lee Ermey",
+     "Ronald Lee Ermy",
+     "Ronald Li Ermey",
+     "Savides、Harris"
+    ]
+   }
+  },
+  {
+   "name": "The Curious Case of Benjamin Button (film)",
+   "qid": "Q183239",
+   "cells": {
+    "release_year": [
+     "2008",
+     "2009"
+    ],
+    "lead_actor": [
+     "Brad Pitt",
+     "Cate Blanchett",
+     "Catherine Blanchett",
+     "Catherine Élise Blanchett",
+     "Chandler Canterbury",
+     "Danny Nelson",
+     "David E. Jensen",
+     "David Jensen",
+     "Donna DuPlantier",
+     "Ed Metzger",
+     "Edward Metzger",
+     "Elias Koteas",
+     "Elle Fanning",
+     "Emma Degerstedt",
+     "Emma Degs",
+     "Emma Kristina Degerstedt",
+     "Eve Brent",
+     "Faune A. Chambers",
+     "Faune Alecia Chambers",
+     "Jared Harris",
+     "Jason Flemyng",
+     "Jason Iain Flemyng",
+     "Josh Stewart",
+     "Joshua Regnall \"Josh\" Stewart",
+     "Joshua Regnall Stewart",
+     "Julia Ormond",
+     "Katherine Matilda \"Tilda\" Swinton",
+     "Katherine Matilda Swinton",
+     "Louis Herthum",
+     "Madisen Beaty",
+     "Mahershala Ali",
+     "Mahershala Gilmore",
+     "Mahershalalhashbaz Ali",
+     "Mahershalalhashbaz Gilmore",
+     "Phyllis Somerville",
+     "Richmond Arquette",
+     "Rus Blackwell",
+     "Rus D. Blackwell",
+     "Russ Blackwell",
+     "Taraji Henson",
+     "Taraji P. Henson",
+     "Taraji Penda Henson",
+     "Tilda Swinton",
+     "Tom Everett"
+    ]
+   }
+  },
+  {
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "qid": "Q134236545",
+   "cells": {
+    "release_year": [
+     "2026"
+    ],
+    "lead_actor": [
+     "Barry Gordon Livingston",
+     "Barry Livingston",
+     "Brad Pitt",
+     "Carla Gugino",
+     "Corey Fogelmanis",
+     "Corey Shain Fogelmanis",
+     "Elizabeth Debicki",
+     "Holt McCallany",
+     "JB Tadena",
+     "Karen Karagulyan",
+     "Karren Karagulian",
+     "Lauren Christie Glazier",
+     "Lauren Glazier",
+     "Mad Skillz",
+     "Peter Frederick Weller",
+     "Peter Weller",
+     "Scott Andrew Caan",
+     "Scott Caan",
+     "Scotty Caan",
+     "Timothy David Olyphant",
+     "Timothy Olyphant",
+     "Yahya Abdul-Mateen II"
+    ]
+   }
+  },
+  {
+   "name": "The Game (1997 film)",
+   "qid": "Q723187",
+   "cells": {
+    "release_year": [
+     "1997"
+    ],
+    "lead_actor": [
+     "Ana Alexander",
+     "Armin Mueller-Stahl",
+     "Bob Stephenson",
+     "Carroll Baker",
+     "Charles A. Martinet",
+     "Charles Andre Martinet",
+     "Charles Martinet",
+     "Deborah Kara Unger",
+     "Deborah Unger",
+     "Elizabeth Dennehy",
+     "Haris Savides",
+     "Harris Savides",
+     "Jack Kehoe",
+     "James Rebhorn",
+     "James Robert Rebhorn",
+     "Karolina Piekarski",
+     "Mark Boone Junior",
+     "Michael Douglas",
+     "Michael Groo Massee",
+     "Michael Kirk Douglas",
+     "Michael Massee",
+     "Nugget",
+     "Peter Donat",
+     "Pierre Collingwood Donat",
+     "Robert J. Stephenson",
+     "Robert Stephenson",
+     "Savides、Harris",
+     "Sean Penn",
+     "Spike Jonze",
+     "Thomas Flanagan",
+     "Tommy Flanagan",
+     "Yuji Okumoto"
+    ]
+   }
+  },
+  {
+   "name": "The Girl with the Dragon Tattoo (2011 film)",
+   "qid": "Q474093",
+   "cells": {
+    "release_year": [
+     "2011",
+     "2012"
+    ],
+    "lead_actor": [
+     "Al",
+     "Alan Dale",
+     "Alan Hugh Dale",
+     "Anders Berg",
+     "Araceli Jover",
+     "Arly Jover",
+     "Arthur Christopher Orme Plummer",
+     "Bengt C.W. Carlsson",
+     "Bengt Carl Wilhelm Carlsson",
+     "Carl Gustaf Hammarsten",
+     "Charles Joel Nordström",
+     "Charles Joel Nordström Kinnaman",
+     "Christopher Plummer",
+     "Dan Craig",
+     "Daniel Craig",
+     "Donald Sumpter",
+     "Elodie Yung",
+     "Embeth Davidtz",
+     "Embeth Jean Davidtz",
+     "Fredrik Dolk",
+     "Geraldine James",
+     "Geraldine Thomas",
+     "Goran Visnjic",
+     "Goran Višnjić",
+     "Gustaf Hammarsten",
+     "Gustav Fredrik Dolk",
+     "Joel Kinnaman",
+     "Joel Nordström",
+     "Joely Richardson",
+     "Josefin Asplund",
+     "Joyce Giraud",
+     "Joyce Marie Giraud Mojica",
+     "Julian Richard Morley Sands",
+     "Julian Sands",
+     "Karl David Sebastian Dencik",
+     "Lena Strömdahl",
+     "Leslie Steven Berkoff",
+     "Leslie Steven Berks",
+     "Maria Josefin Asplund",
+     "Robin Wright",
+     "Rooney Mara",
+     "Sandra Andreis",
+     "Stellan John Skarsgård",
+     "Stellan Skarsgård",
+     "Steven Berkoff",
+     "Ulf Friberg",
+     "Ulf Sven Friberg",
+     "Yorick van Wageningen",
+     "Élodie Yung"
+    ]
+   }
+  },
+  {
+   "name": "The Killer (2023 film)",
+   "qid": "Q111008873",
+   "cells": {
+    "release_year": [
+     "2023"
+    ],
+    "lead_actor": [
+     "Arliss Howard",
+     "Charles Parnell",
+     "Emiliano Pernia Gardeazabal",
+     "Emiliano Pernía",
+     "Emiliano Pernía Gardeazabal",
+     "Endre Hules",
+     "Fassy",
+     "Gabriel Polanco",
+     "Jack Kesy",
+     "Katherine Matilda \"Tilda\" Swinton",
+     "Katherine Matilda Swinton",
+     "Kerry O'Malley",
+     "Michael Fassbender",
+     "Monique Ganderton",
+     "Sala Baker",
+     "Sophie Charlotte",
+     "Sophie Charlotte Wolf da Silva",
+     "Tilda Swinton"
+    ]
+   }
+  },
+  {
+   "name": "The Social Network",
+   "qid": "Q185888",
+   "cells": {
+    "release_year": [
+     "2010"
+    ],
+    "lead_actor": [
+     "Aaron Benjamin Sorkin",
+     "Aaron Sorkin",
+     "Adina Elizabeth Porter",
+     "Adina Porter",
+     "Alecia Svensen",
+     "Andrew Garfield",
+     "Armand Hammer",
+     "Armie Hammer",
+     "Barry Gordon Livingston",
+     "Barry Livingston",
+     "Caitlin Beverly Gerard",
+     "Caitlin Gerard",
+     "Caleb Jones",
+     "Caleb Landry Jones",
+     "Cherilyn Wilson",
+     "David Selby",
+     "Douglas Urbanski",
+     "Dustin Fitzsimons",
+     "Elizabeth Melise Jow",
+     "Emma Fitzpatrick",
+     "Felicia Terrell",
+     "Felicity Terrell",
+     "Felisha Terrell",
+     "James Shanklin",
+     "James Wallace Langham II",
+     "Jared Hillman",
+     "Jesse Eisenberg",
+     "Jesse Heiman",
+     "Jesse Wayne Heiman",
+     "Jessica Franz",
+     "Joe Mazzello",
+     "John Getz",
+     "John William Getz",
+     "Joseph Francis Mazzello III",
+     "Joseph Mazzello",
+     "Josh Pence",
+     "Joshua Charles Pence",
+     "Malese Jow",
+     "Mariah Bonner",
+     "Mark Adam Saul",
+     "Mark Saul",
+     "Max Minghella",
+     "Melise",
+     "Nancy Linari",
+     "Natalina Maggio",
+     "Pamela Roylance",
+     "Patrick Mapel",
+     "Rashida Jones",
+     "Rashida Leah Jones",
+     "Riley Emilia Voelkel",
+     "Riley Voelkel",
+     "Rooney Mara",
+     "Scott Lawrence",
+     "Shelby Young",
+     "Steve Sires",
+     "Trevor Wright",
+     "Wallace Langham"
+    ]
+   }
+  },
+  {
+   "name": "Zodiac (film)",
+   "qid": "Q218172",
+   "cells": {
+    "release_year": [
+     "2007"
+    ],
+    "lead_actor": [
+     "Adam Charles Goldberg",
+     "Adam Goldberg",
+     "Anthony Charles Edwards",
+     "Anthony Edwards",
+     "Barry Gordon Livingston",
+     "Barry Livingston",
+     "Bob Stephenson",
+     "Brian Cox",
+     "Candy Clark",
+     "Charles Fleischer",
+     "Charlie Fleischer",
+     "Chloë Sevigny",
+     "David Lee Smith",
+     "Dermot Mulroney",
+     "Donal Francis Logue",
+     "Donal Logue",
+     "Ed Setrakian",
+     "Elias Koteas",
+     "Iona Skye",
+     "Ione Skye",
+     "Ione Skye Lee",
+     "Ione Skye Leitch",
+     "J. D. Cullum",
+     "J.D. Cullum",
+     "JD Cullum",
+     "Jake Gyllenhaal",
+     "James LeGros",
+     "James Raymond \"Jimmi\" Simpson",
+     "James Raymond Simpson",
+     "Jason Austin Wiles",
+     "Jason Wiles",
+     "Jeff Daniel Phillips",
+     "Jimmi Simpson",
+     "Joel Bissonnette",
+     "John Carroll Lynch",
+     "John David Cullum",
+     "John Ennis",
+     "John Getz",
+     "John Hemphill",
+     "John Lacy",
+     "John Mahon",
+     "John Patrick Mahon",
+     "John Terry",
+     "John William Getz",
+     "Jules Bruff",
+     "June Diane Raphael",
+     "Lee Michael Norris",
+     "Lee Norris",
+     "Matt Winston",
+     "Matthew \"Matt\" Winston",
+     "Paul Schulze",
+     "Pell James",
+     "Philip Baker Hall",
+     "Richmond Arquette",
+     "Robert Downey Jr.",
+     "Robert J. Stephenson",
+     "Robert Stephenson",
+     "Shane Woodson",
+     "Thomas Kopache",
+     "Thomas Verica",
+     "Tom Verica",
+     "Zach Grenier"
+    ]
+   }
+  }
+ ],
+ "album-metallica": [
+  {
+   "name": "...And Justice for All (album)",
+   "qid": "Q214973",
+   "cells": {
+    "release_year": [
+     "1988"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 0192",
+     "SME",
+     "SME Japan",
+     "SMEJ",
+     "Sony Music Entertainment (Japan) Inc.",
+     "Sony Music Entertainment Japan",
+     "Sony Music Japan",
+     "SonyMusic Entertainment Japan",
+     "SonyMusic Japan"
+    ]
+   }
+  },
+  {
+   "name": "72 Seasons",
+   "qid": "Q115485147",
+   "cells": {
+    "release_year": [
+     "2023"
+    ],
+    "label": [
+     "Blackened Recordings",
+     "UMG Recordings, Inc.",
+     "Universal Music",
+     "Universal Music Group"
+    ]
+   }
+  },
+  {
+   "name": "Death Magnetic",
+   "qid": "Q151657",
+   "cells": {
+    "release_year": [
+     "2008"
+    ],
+    "label": [
+     "LC 01633",
+     "LC 1633",
+     "Vertigo Records",
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Hardwired... to Self-Destruct",
+   "qid": "Q24034571",
+   "cells": {
+    "release_year": [
+     "2016"
+    ],
+    "label": [
+     "Blackened Recordings"
+    ]
+   }
+  },
+  {
+   "name": "Kill 'Em All",
+   "qid": "Q182826",
+   "cells": {
+    "release_year": [
+     "1983"
+    ],
+    "label": [
+     "Megaforce Records"
+    ]
+   }
+  },
+  {
+   "name": "Load (album)",
+   "qid": "Q276546",
+   "cells": {
+    "release_year": [
+     "1996"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 01633",
+     "LC 0192",
+     "LC 1633",
+     "Vertigo Records"
+    ]
+   }
+  },
+  {
+   "name": "Lulu (Lou Reed and Metallica album)",
+   "qid": "Q221580",
+   "cells": {
+    "release_year": [
+     "2011"
+    ],
+    "label": [
+     "LC 01633",
+     "LC 1633",
+     "Vertigo Records",
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Master of Puppets",
+   "qid": "Q187507",
+   "cells": {
+    "release_year": [
+     "1986"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 0192"
+    ]
+   }
+  },
+  {
+   "name": "Metallica (album)",
+   "qid": "Q213516",
+   "cells": {
+    "release_year": [
+     "1991"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 01633",
+     "LC 0192",
+     "LC 1633",
+     "UMG Recordings, Inc.",
+     "Universal Music",
+     "Universal Music Group",
+     "Vertigo Records"
+    ]
+   }
+  },
+  {
+   "name": "Reload (Metallica album)",
+   "qid": "Q715465",
+   "cells": {
+    "release_year": [
+     "1997"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 01633",
+     "LC 0192",
+     "LC 1633",
+     "Vertigo Records"
+    ]
+   }
+  },
+  {
+   "name": "Ride the Lightning",
+   "qid": "Q190989",
+   "cells": {
+    "release_year": [
+     "1984"
+    ],
+    "label": [
+     "Megaforce Records"
+    ]
+   }
+  },
+  {
+   "name": "St. Anger",
+   "qid": "Q154111",
+   "cells": {
+    "release_year": [
+     "2003"
+    ],
+    "label": [
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 01633",
+     "LC 0192",
+     "LC 1633",
+     "Vertigo Records"
+    ]
+   }
+  }
+ ],
+ "office-president-of-india": [
+  {
+   "name": "A. P. J. Abdul Kalam",
+   "qid": "Q9513",
+   "cells": {
+    "birth_year": [
+     "1931"
+    ],
+    "start_year": [
+     "2002"
+    ]
+   }
+  },
+  {
+   "name": "B. D. Jatti",
+   "qid": "Q555247",
+   "cells": {
+    "birth_year": [
+     "1912"
+    ],
+    "start_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Droupadi Murmu",
+   "qid": "Q19901232",
+   "cells": {
+    "birth_year": [
+     "1958"
+    ],
+    "start_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "Fakhruddin Ali Ahmed",
+   "qid": "Q317778",
+   "cells": {
+    "birth_year": [
+     "1905"
+    ],
+    "start_year": [
+     "1974"
+    ]
+   }
+  },
+  {
+   "name": "K. R. Narayanan",
+   "qid": "Q235454",
+   "cells": {
+    "birth_year": [
+     "1920"
+    ],
+    "start_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "Mohammad Hidayatullah",
+   "qid": "Q557749",
+   "cells": {
+    "birth_year": [
+     "1905"
+    ],
+    "start_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "Neelam Sanjiva Reddy",
+   "qid": "Q336913",
+   "cells": {
+    "birth_year": [
+     "1913"
+    ],
+    "start_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Pranab Mukherjee",
+   "qid": "Q57446",
+   "cells": {
+    "birth_year": [
+     "1935"
+    ],
+    "start_year": [
+     "2012"
+    ]
+   }
+  },
+  {
+   "name": "Pratibha Patil",
+   "qid": "Q47854",
+   "cells": {
+    "birth_year": [
+     "1934"
+    ],
+    "start_year": [
+     "2007"
+    ]
+   }
+  },
+  {
+   "name": "Rajendra Prasad",
+   "qid": "Q197736",
+   "cells": {
+    "birth_year": [
+     "1884"
+    ],
+    "start_year": [
+     "1950"
+    ]
+   }
+  },
+  {
+   "name": "Ram Nath Kovind",
+   "qid": "Q16845347",
+   "cells": {
+    "birth_year": [
+     "1945"
+    ],
+    "start_year": [
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "Ramaswamy Venkataraman",
+   "qid": "Q297950",
+   "cells": {
+    "birth_year": [
+     "1910"
+    ],
+    "start_year": [
+     "1987"
+    ]
+   }
+  },
+  {
+   "name": "Sarvepalli Radhakrishnan",
+   "qid": "Q156349",
+   "cells": {
+    "birth_year": [
+     "1888"
+    ],
+    "start_year": [
+     "1962"
+    ]
+   }
+  },
+  {
+   "name": "Shankar Dayal Sharma",
+   "qid": "Q332157",
+   "cells": {
+    "birth_year": [
+     "1918"
+    ],
+    "start_year": [
+     "1992"
+    ]
+   }
+  },
+  {
+   "name": "V. V. Giri",
+   "qid": "Q312557",
+   "cells": {
+    "birth_year": [
+     "1894"
+    ],
+    "start_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "Zail Singh",
+   "qid": "Q334851",
+   "cells": {
+    "birth_year": [
+     "1916"
+    ],
+    "start_year": [
+     "1982"
+    ]
+   }
+  },
+  {
+   "name": "Zakir Husain",
+   "qid": "Q144732",
+   "cells": {
+    "birth_year": [
+     "1897"
+    ],
+    "start_year": [
+     "1967"
+    ]
+   }
+  }
+ ],
+ "novel-toni-morrison": [
+  {
+   "name": "A Mercy",
+   "qid": "Q1533003",
+   "cells": {
+    "release_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Beloved (novel)",
+   "qid": "Q971767",
+   "cells": {
+    "release_year": [
+     "1987"
+    ]
+   }
+  },
+  {
+   "name": "God Help the Child",
+   "qid": "Q19824684",
+   "cells": {
+    "release_year": [
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "Home (Morrison novel)",
+   "qid": "Q5888076",
+   "cells": {
+    "release_year": [
+     "2012"
+    ]
+   }
+  },
+  {
+   "name": "Jazz (novel)",
+   "qid": "Q3163324",
+   "cells": {
+    "release_year": [
+     "1992"
+    ]
+   }
+  },
+  {
+   "name": "Love (Morrison novel)",
+   "qid": "Q3614534",
+   "cells": {
+    "release_year": [
+     "2003"
+    ]
+   }
+  },
+  {
+   "name": "Paradise (Morrison novel)",
+   "qid": "Q7134233",
+   "cells": {
+    "release_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "Song of Solomon (novel)",
+   "qid": "Q3480330",
+   "cells": {
+    "release_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Sula (novel)",
+   "qid": "Q3503405",
+   "cells": {
+    "release_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Tar Baby (novel)",
+   "qid": "Q7684981",
+   "cells": {
+    "release_year": [
+     "1981"
+    ]
+   }
+  },
+  {
+   "name": "The Bluest Eye",
+   "qid": "Q1069956",
+   "cells": {
+    "release_year": [
+     "1970"
+    ]
+   }
+  }
+ ],
+ "element-actinide": [
+  {
+   "name": "Actinium",
+   "qid": "Q1121",
+   "cells": {
+    "symbol": [
+     "Ac"
+    ],
+    "atomic_number": [
+     "89"
+    ]
+   }
+  },
+  {
+   "name": "Americium",
+   "qid": "Q1872",
+   "cells": {
+    "symbol": [
+     "Am"
+    ],
+    "atomic_number": [
+     "95"
+    ]
+   }
+  },
+  {
+   "name": "Berkelium",
+   "qid": "Q1882",
+   "cells": {
+    "symbol": [
+     "Bk"
+    ],
+    "atomic_number": [
+     "97"
+    ]
+   }
+  },
+  {
+   "name": "Californium",
+   "qid": "Q1888",
+   "cells": {
+    "symbol": [
+     "Cf"
+    ],
+    "atomic_number": [
+     "98"
+    ]
+   }
+  },
+  {
+   "name": "Curium",
+   "qid": "Q1876",
+   "cells": {
+    "symbol": [
+     "Cm"
+    ],
+    "atomic_number": [
+     "96"
+    ]
+   }
+  },
+  {
+   "name": "Einsteinium",
+   "qid": "Q1892",
+   "cells": {
+    "symbol": [
+     "Es"
+    ],
+    "atomic_number": [
+     "99"
+    ]
+   }
+  },
+  {
+   "name": "Fermium",
+   "qid": "Q1896",
+   "cells": {
+    "symbol": [
+     "Fm"
+    ],
+    "atomic_number": [
+     "100"
+    ]
+   }
+  },
+  {
+   "name": "Lawrencium",
+   "qid": "Q1905",
+   "cells": {
+    "symbol": [
+     "Lr"
+    ],
+    "atomic_number": [
+     "103"
+    ]
+   }
+  },
+  {
+   "name": "Mendelevium",
+   "qid": "Q1898",
+   "cells": {
+    "symbol": [
+     "Md"
+    ],
+    "atomic_number": [
+     "101"
+    ]
+   }
+  },
+  {
+   "name": "Neptunium",
+   "qid": "Q1105",
+   "cells": {
+    "symbol": [
+     "Np"
+    ],
+    "atomic_number": [
+     "93"
+    ]
+   }
+  },
+  {
+   "name": "Nobelium",
+   "qid": "Q1901",
+   "cells": {
+    "symbol": [
+     "No"
+    ],
+    "atomic_number": [
+     "102"
+    ]
+   }
+  },
+  {
+   "name": "Plutonium",
+   "qid": "Q1102",
+   "cells": {
+    "symbol": [
+     "Pu"
+    ],
+    "atomic_number": [
+     "94"
+    ]
+   }
+  },
+  {
+   "name": "Protactinium",
+   "qid": "Q1109",
+   "cells": {
+    "symbol": [
+     "Pa"
+    ],
+    "atomic_number": [
+     "91"
+    ]
+   }
+  },
+  {
+   "name": "Thorium",
+   "qid": "Q1115",
+   "cells": {
+    "symbol": [
+     "Th"
+    ],
+    "atomic_number": [
+     "90"
+    ]
+   }
+  },
+  {
+   "name": "Uranium",
+   "qid": "Q1098",
+   "cells": {
+    "symbol": [
+     "U"
+    ],
+    "atomic_number": [
+     "92"
+    ]
+   }
+  }
+ ],
+ "country-asean": [
+  {
+   "name": "Brunei",
+   "qid": "Q921",
+   "cells": {
+    "capital": [
+     "BSB",
+     "Bandar",
+     "Bandar Brunei",
+     "Bandar Seri Begawan",
+     "Brunei Town",
+     "Seri Begawan"
+    ]
+   }
+  },
+  {
+   "name": "Cambodia",
+   "qid": "Q424",
+   "cells": {
+    "capital": [
+     "Phnom Penh"
+    ]
+   }
+  },
+  {
+   "name": "Indonesia",
+   "qid": "Q252",
+   "cells": {
+    "capital": [
+     "Jakarta",
+     "Jakarta Province",
+     "Jakarta Specific Region",
+     "Jakarta, Indonesia",
+     "Specific Capital Region of Jakarta",
+     "Specific Region of Jakarta"
+    ]
+   }
+  },
+  {
+   "name": "Laos",
+   "qid": "Q819",
+   "cells": {
+    "capital": [
+     "Bientani",
+     "Nakhon Viangchan",
+     "Viang chan",
+     "Viangchan",
+     "Vien Chang",
+     "Vienchan",
+     "Vieng-Cæn",
+     "Viengchan",
+     "Vientane",
+     "Vientiane",
+     "Vieṅ Čan",
+     "Vieṅg-Čăn",
+     "Vyentyan",
+     "Wei-t'ien",
+     "Wiangcan",
+     "Wīangčhan",
+     "urban Vientiane"
+    ]
+   }
+  },
+  {
+   "name": "Malaysia",
+   "qid": "Q833",
+   "cells": {
+    "capital": [
+     "Federal Territory of Kuala Lumpur",
+     "K.L.",
+     "KL",
+     "Kuala Lumpur"
+    ]
+   }
+  },
+  {
+   "name": "Myanmar",
+   "qid": "Q836",
+   "cells": {
+    "capital": [
+     "Nay Pyi Taw",
+     "Naypyidaw",
+     "Naypyitaw"
+    ]
+   }
+  },
+  {
+   "name": "Philippines",
+   "qid": "Q928",
+   "cells": {
+    "capital": [
+     "City of Manila",
+     "Manila",
+     "Pearl of the Orient",
+     "Queen City of the Pacific and others"
+    ]
+   }
+  },
+  {
+   "name": "Singapore",
+   "qid": "Q334",
+   "cells": {
+    "capital": [
+     "Garden City",
+     "Lion City",
+     "Republic of Singapore",
+     "S'pore",
+     "Singapore",
+     "Singapore City",
+     "sg"
+    ]
+   }
+  },
+  {
+   "name": "Thailand",
+   "qid": "Q869",
+   "cells": {
+    "capital": [
+     "Bangkok",
+     "Bangkok, Thailand",
+     "Krung Thep",
+     "Krungthepmahanakhon Amonrattanakosin Mahintharayutthaya Mahadilokphop Noppharatratchathaniburirom Udomratchaniwetmahasathan Amonphimanawatansathit Sakkathattiyawitsanukamprasit",
+     "Sia-Yut'hia"
+    ]
+   }
+  },
+  {
+   "name": "Timor-Leste",
+   "qid": "Q574",
+   "cells": {
+    "capital": [
+     "City of Dili",
+     "Dili"
+    ]
+   }
+  },
+  {
+   "name": "Vietnam",
+   "qid": "Q881",
+   "cells": {
+    "capital": [
+     "Dong Do",
+     "Ha Noi",
+     "Hanoi",
+     "Hà Nội",
+     "Thang Long",
+     "Tonkin",
+     "Đại La"
+    ]
+   }
+  }
+ ],
+ "nobel-medicine-germany": [
+  {
+   "name": "Albrecht Kossel",
+   "qid": "Q57128",
+   "cells": {
+    "birth_year": [
+     "1853"
+    ],
+    "prize_year": [
+     "1910"
+    ]
+   }
+  },
+  {
+   "name": "Bernard Katz",
+   "qid": "Q4517",
+   "cells": {
+    "birth_year": [
+     "1911"
+    ],
+    "prize_year": [
+     "1970"
+    ]
+   }
+  },
+  {
+   "name": "Bert Sakmann",
+   "qid": "Q77081",
+   "cells": {
+    "birth_year": [
+     "1942"
+    ],
+    "prize_year": [
+     "1991"
+    ]
+   }
+  },
+  {
+   "name": "Christiane Nüsslein-Volhard",
+   "qid": "Q77174",
+   "cells": {
+    "birth_year": [
+     "1942"
+    ],
+    "prize_year": [
+     "1995"
+    ]
+   }
+  },
+  {
+   "name": "Ernst Chain",
+   "qid": "Q58054",
+   "cells": {
+    "birth_year": [
+     "1906"
+    ],
+    "prize_year": [
+     "1945"
+    ]
+   }
+  },
+  {
+   "name": "Erwin Neher",
+   "qid": "Q77126",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "prize_year": [
+     "1991"
+    ]
+   }
+  },
+  {
+   "name": "Feodor Lynen",
+   "qid": "Q44597",
+   "cells": {
+    "birth_year": [
+     "1911"
+    ],
+    "prize_year": [
+     "1964"
+    ]
+   }
+  },
+  {
+   "name": "Georg Nagel",
+   "qid": "Q1247068",
+   "cells": {
+    "birth_year": [
+     "1953"
+    ],
+    "prize_year": [
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "Georges J. F. Köhler",
+   "qid": "Q77160",
+   "cells": {
+    "birth_year": [
+     "1946"
+    ],
+    "prize_year": [
+     "1984"
+    ]
+   }
+  },
+  {
+   "name": "Hans Krebs (biochemist)",
+   "qid": "Q57191",
+   "cells": {
+    "birth_year": [
+     "1900"
+    ],
+    "prize_year": [
+     "1953"
+    ]
+   }
+  },
+  {
+   "name": "Hans Spemann",
+   "qid": "Q57568",
+   "cells": {
+    "birth_year": [
+     "1869"
+    ],
+    "prize_year": [
+     "1935"
+    ]
+   }
+  },
+  {
+   "name": "Harald zur Hausen",
+   "qid": "Q75847",
+   "cells": {
+    "birth_year": [
+     "1936"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Max Delbrück",
+   "qid": "Q76807",
+   "cells": {
+    "birth_year": [
+     "1906"
+    ],
+    "prize_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "Otto Fritz Meyerhof",
+   "qid": "Q57132",
+   "cells": {
+    "birth_year": [
+     "1884"
+    ],
+    "prize_year": [
+     "1922"
+    ]
+   }
+  },
+  {
+   "name": "Otto Heinrich Warburg",
+   "qid": "Q76464",
+   "cells": {
+    "birth_year": [
+     "1883"
+    ],
+    "prize_year": [
+     "1931"
+    ]
+   }
+  },
+  {
+   "name": "Otto Loewi",
+   "qid": "Q77173",
+   "cells": {
+    "birth_year": [
+     "1873"
+    ],
+    "prize_year": [
+     "1936"
+    ]
+   }
+  },
+  {
+   "name": "Peter Hegemann",
+   "qid": "Q2075526",
+   "cells": {
+    "birth_year": [
+     "1954"
+    ],
+    "prize_year": [
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "Robert Koch",
+   "qid": "Q37193",
+   "cells": {
+    "birth_year": [
+     "1843"
+    ],
+    "prize_year": [
+     "1905"
+    ]
+   }
+  },
+  {
+   "name": "Thomas C. Südhof",
+   "qid": "Q97270",
+   "cells": {
+    "birth_year": [
+     "1955"
+    ],
+    "prize_year": [
+     "2013"
+    ]
+   }
+  },
+  {
+   "name": "Werner Forssmann",
+   "qid": "Q77152",
+   "cells": {
+    "birth_year": [
+     "1904"
+    ],
+    "prize_year": [
+     "1956"
+    ]
+   }
+  }
+ ],
+ "film-andrei-tarkovsky": [
+  {
+   "name": "Andrei Rublev (film)",
+   "qid": "Q503046",
+   "cells": {
+    "release_year": [
+     "1966",
+     "1969",
+     "1971"
+    ],
+    "lead_actor": [
+     "Anatoliy Obukhov",
+     "Anatoly Alekseyevich Solonitsyn",
+     "Anatoly Solonitsyn",
+     "Bolot Beishenaliev",
+     "Bolotovich Beyshenaliyev",
+     "Dmitry Dmitriyevich Orlovsky",
+     "Dmitry Orlovsky",
+     "Igor Donskoy",
+     "Irina Miroshnichenko",
+     "Irma Raush",
+     "Irma Yakovlevna Raush",
+     "Ivan Gerasimovich Lapikov",
+     "Ivan Lapikov",
+     "Klara Mikhailovna Rumianova",
+     "Klara Mikhaylovna Rumyanova",
+     "Klara Rumianova",
+     "Klara Rumyanova",
+     "Mikhail Ivanovich Kononov",
+     "Mikhail Kononov",
+     "Mykola Hryhorovych Hrynko",
+     "Nellie Snegina",
+     "Nikolai Burlyayev",
+     "Nikolai Grinko",
+     "Nikolai Ivanovich Glazkov",
+     "Nikolai Petrovich Burlyayev",
+     "Nikolaj P. Burljaev",
+     "Nikolaj Sergejew",
+     "Nikolay Glazkov",
+     "Nikolay Grabbe",
+     "Nikolay Ivanovich Glazkov",
+     "Nikolay Karlovich Grabbe",
+     "Nikolay Petrovich Burlyayev",
+     "Nikolay Sergeev",
+     "Nikolaï Sergueïev",
+     "Rolan Antonovich Bykov",
+     "Rolan Bykov",
+     "Stepan Ivanovich Krylov",
+     "Stepan Krylov",
+     "Yuri Nikulin",
+     "Yuri Vladimirovich Nikulin",
+     "Yuriy Nazarov",
+     "Yuriy Vladimirovich Nazarov",
+     "Yury Vladimirovich Nikulin",
+     "İrina Miroşniçenko"
+    ]
+   }
+  },
+  {
+   "name": "Ivan's Childhood",
+   "qid": "Q147878",
+   "cells": {
+    "release_year": [
+     "1962"
+    ],
+    "lead_actor": [
+     "Andrei Konchalovsky",
+     "Andrei Sergeyevich Mikhalkov-Konchalovsky",
+     "Evgeny Ilich Zharikov",
+     "Irma Raush",
+     "Irma Yakovlevna Raush",
+     "Jevgenij Žarikov",
+     "Mykola Hryhorovych Hrynko",
+     "Nikolai Burlyayev",
+     "Nikolai Grinko",
+     "Nikolai Petrovich Burlyayev",
+     "Nikolaj P. Burljaev",
+     "Nikolay Petrovich Burlyayev",
+     "Stepan Ivanovich Krylov",
+     "Stepan Krylov",
+     "Valentin Ivanovich Zubkov",
+     "Valentin Zubkov",
+     "Valentina Aleksandrovna Malyavina",
+     "Valentina Malyavina",
+     "Yevgeny Ilich Zharikov",
+     "Yevgeny Zharikov"
+    ]
+   }
+  },
+  {
+   "name": "Mirror (1975 film)",
+   "qid": "Q838149",
+   "cells": {
+    "release_year": [
+     "1975"
+    ],
+    "lead_actor": [
+     "Aleksandr Misharin",
+     "Aleksandr Nikolaevich Misharin",
+     "Aleksandr Nikolayevich Misharin",
+     "Alla Demidova",
+     "Alla Sergeyevna Demidova",
+     "Anatoly Alekseyevich Solonitsyn",
+     "Anatoly Solonitsyn",
+     "Arseny Aleksandrovich Tarkovsky",
+     "Arseny Tarkovsky",
+     "Filipp Yankovskiy",
+     "Filipp Yankovsky",
+     "Innokenty Mikhailovich Smoktunovsky",
+     "Innokenty Mikhaylovich Smoktunovsky",
+     "Innokenty Smoktunovsky",
+     "Larisa Egorkina",
+     "Larisa Pavlovna Tarkovskaya",
+     "Larisa Tarkovskaya",
+     "Larisa Yegorkina",
+     "Margarita Borisovna Terekhova",
+     "Margarita Terekhova",
+     "Mykola Hryhorovych Hrynko",
+     "Nikolai Grinko",
+     "Oleg Ivanovich Yankovsky",
+     "Oleg Yankovsky",
+     "Olga Kizilova",
+     "Yuriy Nazarov",
+     "Yuriy Vladimirovich Nazarov"
+    ]
+   }
+  },
+  {
+   "name": "Nostalghia",
+   "qid": "Q1138968",
+   "cells": {
+    "release_year": [
+     "1983",
+     "1984",
+     "1985",
+     "1987"
+    ],
+    "lead_actor": [
+     "Delia Boccardo",
+     "Domiziana Giordano",
+     "Elena Magoia",
+     "Erland Josephson",
+     "Laura De Marchi",
+     "Maria Cumani Quasimodo",
+     "Milena Vucotich",
+     "Milena Vukotic",
+     "Milena Vukotić",
+     "Oleg Ivanovich Yankovsky",
+     "Oleg Yankovsky",
+     "Piero Vida",
+     "Raffaele Di Mario",
+     "Rate Furlan"
+    ]
+   }
+  },
+  {
+   "name": "Solaris (1972 film)",
+   "qid": "Q125772",
+   "cells": {
+    "release_year": [
+     "1972",
+     "1973"
+    ],
+    "lead_actor": [
+     "Aleksandr Misharin",
+     "Aleksandr Nikolaevich Misharin",
+     "Aleksandr Nikolayevich Misharin",
+     "Anatoly Alekseyevich Solonitsyn",
+     "Anatoly Solonitsyn",
+     "Artyom Karapetyan",
+     "Artyom Yakovlevich Karapetyan",
+     "Bagrat Hovhannisyan",
+     "Donatas Banionis",
+     "Donatas Banjonis",
+     "Georgi Teich",
+     "Georgy Nikolayevich Teykh",
+     "Georgy Teykh",
+     "Jüri Järvet",
+     "Mykola Hryhorovych Hrynko",
+     "Natalya Bondarchuk",
+     "Natalya Sergeyevna Bondarchuk",
+     "Natalʹja Sergeevna Bondarčuk",
+     "Nikolai Grinko",
+     "Olga Barnet",
+     "Olga Borisovna Barnet",
+     "Olga Kizilova",
+     "Sargsyan, Sos Artashesi",
+     "Sos Artashesi Sargsyan",
+     "Sos Sargsyan",
+     "Vladimir Mikhailovich Tatosov",
+     "Vladimir Petrovich Zamansky",
+     "Vladimir Tatosov",
+     "Vladimir Zamanskiy",
+     "Vladislav Dvorzhetsky",
+     "Vladislav Vatslavovich Dvorzhetsky",
+     "Yulian Semyonov",
+     "Yulian Semyonovich Lyandres",
+     "Yulian Semyonovich Semyonov"
+    ]
+   }
+  },
+  {
+   "name": "Stalker (1979 film)",
+   "qid": "Q200437",
+   "cells": {
+    "release_year": [
+     "1979"
+    ],
+    "lead_actor": [
+     "Aleksandr Kaydanovskiy",
+     "Aleksandr Leonidovich Kaydanovsky",
+     "Alexander Kaidanovsky",
+     "Alisa Brunovna Freindlich",
+     "Alisa Brunovna Freyndlikh",
+     "Alisa Freindlich",
+     "Anatoly Alekseyevich Solonitsyn",
+     "Anatoly Solonitsyn",
+     "Mykola Hryhorovych Hrynko",
+     "Nikolai Grinko",
+     "Vladimir Petrovich Zamansky",
+     "Vladimir Zamanskiy"
+    ]
+   }
+  },
+  {
+   "name": "The Killers (1956 film)",
+   "qid": "Q3017093",
+   "cells": {
+    "release_year": [
+     "1956"
+    ],
+    "lead_actor": [
+     "Aleksandr Gordon",
+     "Aleksandr Vitalyevich Gordon",
+     "And. Arsenʹevich Tarkovskiĭ",
+     "Andrei Arsen'evich Tarkovskii",
+     "Andrei Tarkovski",
+     "Andrei Tarkovskij",
+     "Andrei Tarkovsky",
+     "Andreiĭ Arsen'evich Tarkovskiĭ",
+     "Andrej Tarkovskij",
+     "Andrej Tarkovszkij",
+     "Andrej Tarkowskij",
+     "Andrey Arsenyevich Tarkovsky",
+     "Andrey Tarkovsky",
+     "Andreĭ Arsen'evich Tarkovskiĭ",
+     "Andreĭ Arsenévich Tarkovskiĭ",
+     "Andreĭ Arsenʹevich Tarkovskĭi",
+     "Vasily Makarovich Shukshin",
+     "Vasily Shukshin"
+    ]
+   }
+  },
+  {
+   "name": "The Sacrifice (1986 film)",
+   "qid": "Q281988",
+   "cells": {
+    "release_year": [
+     "1986",
+     "1987"
+    ],
+    "lead_actor": [
+     "Allan Edwall",
+     "Birgit Carlsten",
+     "Birgit Carlstén",
+     "Erland Josephson",
+     "Johan Allan Edwall",
+     "Susan Fleetwood",
+     "Susan Maureen Fleetwood",
+     "Sven Justus Fredrik Wollter",
+     "Sven Wollter",
+     "Valerie Mairesse",
+     "Valérie Mairesse"
+    ]
+   }
+  },
+  {
+   "name": "Voyage in Time",
+   "qid": "Q3983334",
+   "cells": {
+    "release_year": [
+     "1983"
+    ],
+    "lead_actor": [
+     "And. Arsenʹevich Tarkovskiĭ",
+     "Andrei Arsen'evich Tarkovskii",
+     "Andrei Tarkovski",
+     "Andrei Tarkovskij",
+     "Andrei Tarkovsky",
+     "Andreiĭ Arsen'evich Tarkovskiĭ",
+     "Andrej Tarkovskij",
+     "Andrej Tarkovszkij",
+     "Andrej Tarkowskij",
+     "Andrey Arsenyevich Tarkovsky",
+     "Andrey Tarkovsky",
+     "Andreĭ Arsen'evich Tarkovskiĭ",
+     "Andreĭ Arsenévich Tarkovskiĭ",
+     "Andreĭ Arsenʹevich Tarkovskĭi",
+     "Antonio Guerra",
+     "Tonino Gkouera",
+     "Tonino Guerra"
+    ]
+   }
+  }
+ ],
+ "album-coldplay": [
+  {
+   "name": "A Head Full of Dreams",
+   "qid": "Q19363369",
+   "cells": {
+    "release_year": [
+     "2015"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "A Rush of Blood to the Head",
+   "qid": "Q207970",
+   "cells": {
+    "release_year": [
+     "2002"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Everyday Life (Coldplay album)",
+   "qid": "Q72087708",
+   "cells": {
+    "release_year": [
+     "2019"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK",
+     "Third Man Records"
+    ]
+   }
+  },
+  {
+   "name": "Ghost Stories (Coldplay album)",
+   "qid": "Q15885808",
+   "cells": {
+    "release_year": [
+     "2014"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Moon Music",
+   "qid": "Q126710155",
+   "cells": {
+    "release_year": [
+     "2024"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Music of the Spheres (Coldplay album)",
+   "qid": "Q107597380",
+   "cells": {
+    "release_year": [
+     "2021"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Mylo Xyloto",
+   "qid": "Q679632",
+   "cells": {
+    "release_year": [
+     "2011"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Parachutes (Coldplay album)",
+   "qid": "Q131977",
+   "cells": {
+    "release_year": [
+     "2000"
+    ],
+    "label": [
+     "EMI",
+     "EMI Records",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Viva la Vida or Death and All His Friends",
+   "qid": "Q158740",
+   "cells": {
+    "release_year": [
+     "2008"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "X&Y",
+   "qid": "Q158738",
+   "cells": {
+    "release_year": [
+     "2005"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  }
+ ],
+ "office-president-of-ireland": [
+  {
+   "name": "Catherine Connolly",
+   "qid": "Q5052598",
+   "cells": {
+    "birth_year": [
+     "1955"
+    ],
+    "start_year": [
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "Cearbhall Ó Dálaigh",
+   "qid": "Q380894",
+   "cells": {
+    "birth_year": [
+     "1911"
+    ],
+    "start_year": [
+     "1974"
+    ]
+   }
+  },
+  {
+   "name": "Douglas Hyde",
+   "qid": "Q237951",
+   "cells": {
+    "birth_year": [
+     "1860"
+    ],
+    "start_year": [
+     "1938"
+    ]
+   }
+  },
+  {
+   "name": "Erskine Hamilton Childers",
+   "qid": "Q356450",
+   "cells": {
+    "birth_year": [
+     "1905"
+    ],
+    "start_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Mary McAleese",
+   "qid": "Q174662",
+   "cells": {
+    "birth_year": [
+     "1951"
+    ],
+    "start_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "Mary Robinson",
+   "qid": "Q188214",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "start_year": [
+     "1990"
+    ]
+   }
+  },
+  {
+   "name": "Michael D. Higgins",
+   "qid": "Q57276",
+   "cells": {
+    "birth_year": [
+     "1941"
+    ],
+    "start_year": [
+     "2011"
+    ]
+   }
+  },
+  {
+   "name": "Patrick Hillery",
+   "qid": "Q310994",
+   "cells": {
+    "birth_year": [
+     "1923"
+    ],
+    "start_year": [
+     "1976"
+    ]
+   }
+  },
+  {
+   "name": "Seán T. O'Kelly",
+   "qid": "Q327203",
+   "cells": {
+    "birth_year": [
+     "1882"
+    ],
+    "start_year": [
+     "1945"
+    ]
+   }
+  },
+  {
+   "name": "Éamon de Valera",
+   "qid": "Q173347",
+   "cells": {
+    "birth_year": [
+     "1882"
+    ],
+    "start_year": [
+     "1959"
+    ]
+   }
+  }
+ ],
+ "novel-kurt-vonnegut": [
+  {
+   "name": "Bluebeard (Vonnegut novel)",
+   "qid": "Q2443804",
+   "cells": {
+    "release_year": [
+     "1987"
+    ]
+   }
+  },
+  {
+   "name": "Breakfast of Champions",
+   "qid": "Q788777",
+   "cells": {
+    "release_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Cat's Cradle",
+   "qid": "Q41359",
+   "cells": {
+    "release_year": [
+     "1963"
+    ]
+   }
+  },
+  {
+   "name": "Deadeye Dick",
+   "qid": "Q2568569",
+   "cells": {
+    "release_year": [
+     "1982"
+    ]
+   }
+  },
+  {
+   "name": "Galápagos (novel)",
+   "qid": "Q2527126",
+   "cells": {
+    "release_year": [
+     "1985"
+    ]
+   }
+  },
+  {
+   "name": "God Bless You, Mr. Rosewater",
+   "qid": "Q2637474",
+   "cells": {
+    "release_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "Hocus Pocus (novel)",
+   "qid": "Q2085170",
+   "cells": {
+    "release_year": [
+     "1990"
+    ]
+   }
+  },
+  {
+   "name": "Jailbird (novel)",
+   "qid": "Q1403962",
+   "cells": {
+    "release_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "Mother Night",
+   "qid": "Q1470593",
+   "cells": {
+    "release_year": [
+     "1961"
+    ]
+   }
+  },
+  {
+   "name": "Player Piano (novel)",
+   "qid": "Q649267",
+   "cells": {
+    "release_year": [
+     "1952"
+    ]
+   }
+  },
+  {
+   "name": "Slapstick (novel)",
+   "qid": "Q2077107",
+   "cells": {
+    "release_year": [
+     "1976"
+    ]
+   }
+  },
+  {
+   "name": "Slaughterhouse-Five",
+   "qid": "Q265954",
+   "cells": {
+    "release_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "The Sirens of Titan",
+   "qid": "Q2294155",
+   "cells": {
+    "release_year": [
+     "1959"
+    ]
+   }
+  },
+  {
+   "name": "Timequake",
+   "qid": "Q2627355",
+   "cells": {
+    "release_year": [
+     "1997"
+    ]
+   }
+  }
+ ],
+ "element-period-4": [
+  {
+   "name": "Arsenic",
+   "qid": "Q871",
+   "cells": {
+    "symbol": [
+     "As"
+    ],
+    "atomic_number": [
+     "33"
+    ]
+   }
+  },
+  {
+   "name": "Bromine",
+   "qid": "Q879",
+   "cells": {
+    "symbol": [
+     "Br"
+    ],
+    "atomic_number": [
+     "35"
+    ]
+   }
+  },
+  {
+   "name": "Calcium",
+   "qid": "Q706",
+   "cells": {
+    "symbol": [
+     "Ca"
+    ],
+    "atomic_number": [
+     "20"
+    ]
+   }
+  },
+  {
+   "name": "Chromium",
+   "qid": "Q725",
+   "cells": {
+    "symbol": [
+     "Cr"
+    ],
+    "atomic_number": [
+     "24"
+    ]
+   }
+  },
+  {
+   "name": "Cobalt",
+   "qid": "Q740",
+   "cells": {
+    "symbol": [
+     "Co"
+    ],
+    "atomic_number": [
+     "27"
+    ]
+   }
+  },
+  {
+   "name": "Copper",
+   "qid": "Q753",
+   "cells": {
+    "symbol": [
+     "Cu"
+    ],
+    "atomic_number": [
+     "29"
+    ]
+   }
+  },
+  {
+   "name": "Gallium",
+   "qid": "Q861",
+   "cells": {
+    "symbol": [
+     "Ga"
+    ],
+    "atomic_number": [
+     "31"
+    ]
+   }
+  },
+  {
+   "name": "Germanium",
+   "qid": "Q867",
+   "cells": {
+    "symbol": [
+     "Ge"
+    ],
+    "atomic_number": [
+     "32"
+    ]
+   }
+  },
+  {
+   "name": "Iron",
+   "qid": "Q677",
+   "cells": {
+    "symbol": [
+     "Fe"
+    ],
+    "atomic_number": [
+     "26"
+    ]
+   }
+  },
+  {
+   "name": "Krypton",
+   "qid": "Q888",
+   "cells": {
+    "symbol": [
+     "Kr"
+    ],
+    "atomic_number": [
+     "36"
+    ]
+   }
+  },
+  {
+   "name": "Manganese",
+   "qid": "Q731",
+   "cells": {
+    "symbol": [
+     "Mn"
+    ],
+    "atomic_number": [
+     "25"
+    ]
+   }
+  },
+  {
+   "name": "Nickel",
+   "qid": "Q744",
+   "cells": {
+    "symbol": [
+     "Ni"
+    ],
+    "atomic_number": [
+     "28"
+    ]
+   }
+  },
+  {
+   "name": "Potassium",
+   "qid": "Q703",
+   "cells": {
+    "symbol": [
+     "K"
+    ],
+    "atomic_number": [
+     "19"
+    ]
+   }
+  },
+  {
+   "name": "Scandium",
+   "qid": "Q713",
+   "cells": {
+    "symbol": [
+     "Sc"
+    ],
+    "atomic_number": [
+     "21"
+    ]
+   }
+  },
+  {
+   "name": "Selenium",
+   "qid": "Q876",
+   "cells": {
+    "symbol": [
+     "Se"
+    ],
+    "atomic_number": [
+     "34"
+    ]
+   }
+  },
+  {
+   "name": "Titanium",
+   "qid": "Q716",
+   "cells": {
+    "symbol": [
+     "Ti"
+    ],
+    "atomic_number": [
+     "22"
+    ]
+   }
+  },
+  {
+   "name": "Vanadium",
+   "qid": "Q722",
+   "cells": {
+    "symbol": [
+     "V"
+    ],
+    "atomic_number": [
+     "23"
+    ]
+   }
+  },
+  {
+   "name": "Zinc",
+   "qid": "Q758",
+   "cells": {
+    "symbol": [
+     "Zn"
+    ],
+    "atomic_number": [
+     "30"
+    ]
+   }
+  }
+ ],
+ "country-landlocked-africa": [
+  {
+   "name": "Botswana",
+   "qid": "Q963",
+   "cells": {
+    "capital": [
+     "Gaberones",
+     "Gaborone",
+     "Gabs",
+     "Motse-Mshate"
+    ]
+   }
+  },
+  {
+   "name": "Burkina Faso",
+   "qid": "Q965",
+   "cells": {
+    "capital": [
+     "Kumbee-Tenga",
+     "Ouaga",
+     "Ouagadougou",
+     "Wagadugu"
+    ]
+   }
+  },
+  {
+   "name": "Burundi",
+   "qid": "Q967",
+   "cells": {
+    "capital": [
+     "Gitega",
+     "Kitega"
+    ]
+   }
+  },
+  {
+   "name": "Central African Republic",
+   "qid": "Q929",
+   "cells": {
+    "capital": [
+     "Bangui"
+    ]
+   }
+  },
+  {
+   "name": "Chad",
+   "qid": "Q657",
+   "cells": {
+    "capital": [
+     "N'Djamena",
+     "N'Djaména",
+     "NDjamena"
+    ]
+   }
+  },
+  {
+   "name": "Eswatini",
+   "qid": "Q1050",
+   "cells": {
+    "capital": [
+     "Lobamba",
+     "Mbabane",
+     "Mbabané"
+    ]
+   }
+  },
+  {
+   "name": "Ethiopia",
+   "qid": "Q115",
+   "cells": {
+    "capital": [
+     "Addis Ababa",
+     "Addis Abäba",
+     "Finfinne"
+    ]
+   }
+  },
+  {
+   "name": "Lesotho",
+   "qid": "Q1013",
+   "cells": {
+    "capital": [
+     "Maseru"
+    ]
+   }
+  },
+  {
+   "name": "Malawi",
+   "qid": "Q1020",
+   "cells": {
+    "capital": [
+     "Lilongwe"
+    ]
+   }
+  },
+  {
+   "name": "Mali",
+   "qid": "Q912",
+   "cells": {
+    "capital": [
+     "Bamako"
+    ]
+   }
+  },
+  {
+   "name": "Niger",
+   "qid": "Q1032",
+   "cells": {
+    "capital": [
+     "Niamey",
+     "Niamey Urban Community"
+    ]
+   }
+  },
+  {
+   "name": "South Sudan",
+   "qid": "Q958",
+   "cells": {
+    "capital": [
+     "Juba"
+    ]
+   }
+  },
+  {
+   "name": "Uganda",
+   "qid": "Q1036",
+   "cells": {
+    "capital": [
+     "Kampala"
+    ]
+   }
+  },
+  {
+   "name": "Zambia",
+   "qid": "Q953",
+   "cells": {
+    "capital": [
+     "Lusaka"
+    ]
+   }
+  },
+  {
+   "name": "Zimbabwe",
+   "qid": "Q954",
+   "cells": {
+    "capital": [
+     "Fort Salisbury",
+     "Harare",
+     "Salisbury, Rhodesia",
+     "Salisbury, Zimbabwe"
+    ]
+   }
+  }
+ ],
+ "nobel-chemistry-france": [
+  {
+   "name": "Alfred Werner",
+   "qid": "Q123014",
+   "cells": {
+    "birth_year": [
+     "1866"
+    ],
+    "prize_year": [
+     "1913"
+    ]
+   }
+  },
+  {
+   "name": "Emmanuelle Charpentier",
+   "qid": "Q17280087",
+   "cells": {
+    "birth_year": [
+     "1968"
+    ],
+    "prize_year": [
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "Frédéric Joliot-Curie",
+   "qid": "Q150989",
+   "cells": {
+    "birth_year": [
+     "1900"
+    ],
+    "prize_year": [
+     "1935"
+    ]
+   }
+  },
+  {
+   "name": "Henri B. Kagan",
+   "qid": "Q354979",
+   "cells": {
+    "birth_year": [
+     "1930"
+    ],
+    "prize_year": [
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "Henri Moissan",
+   "qid": "Q102804",
+   "cells": {
+    "birth_year": [
+     "1852"
+    ],
+    "prize_year": [
+     "1906"
+    ]
+   }
+  },
+  {
+   "name": "Irène Joliot-Curie",
+   "qid": "Q7504",
+   "cells": {
+    "birth_year": [
+     "1897"
+    ],
+    "prize_year": [
+     "1935"
+    ]
+   }
+  },
+  {
+   "name": "Jean-Marie Lehn",
+   "qid": "Q107690",
+   "cells": {
+    "birth_year": [
+     "1939"
+    ],
+    "prize_year": [
+     "1987"
+    ]
+   }
+  },
+  {
+   "name": "Jean-Pierre Sauvage",
+   "qid": "Q3169751",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "prize_year": [
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "Luis Federico Leloir",
+   "qid": "Q233985",
+   "cells": {
+    "birth_year": [
+     "1906"
+    ],
+    "prize_year": [
+     "1970"
+    ]
+   }
+  },
+  {
+   "name": "Moungi Bawendi",
+   "qid": "Q15433043",
+   "cells": {
+    "birth_year": [
+     "1961"
+    ],
+    "prize_year": [
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "Paul Sabatier (chemist)",
+   "qid": "Q104575",
+   "cells": {
+    "birth_year": [
+     "1854"
+    ],
+    "prize_year": [
+     "1912"
+    ]
+   }
+  },
+  {
+   "name": "Victor Grignard",
+   "qid": "Q104582",
+   "cells": {
+    "birth_year": [
+     "1871"
+    ],
+    "prize_year": [
+     "1912"
+    ]
+   }
+  }
+ ],
+ "film-bong-joon-ho": [
+  {
+   "name": "Barking Dogs Never Bite",
+   "qid": "Q498765",
+   "cells": {
+    "release_year": [
+     "2000"
+    ],
+    "lead_actor": [
+     "Bae Doo-na",
+     "Bae Doona",
+     "Bae Du-na",
+     "Bae Duna",
+     "Byeon Hee-bong",
+     "Byeon Hui-bong",
+     "Byun Hee-bong",
+     "Byun In-chul",
+     "Go Soo-hee",
+     "Go Su-hee",
+     "Go Su-hi",
+     "Im Sang-soo",
+     "Lee Sung-jae"
+    ]
+   }
+  },
+  {
+   "name": "Memories of Murder",
+   "qid": "Q488169",
+   "cells": {
+    "release_year": [
+     "2003",
+     "2005"
+    ],
+    "lead_actor": [
+     "Byeon Hee-bong",
+     "Byeon Hui-bong",
+     "Byun Hee-bong",
+     "Byun In-chul",
+     "Jeon Mi-seon",
+     "Jeon Mi-sun",
+     "Jeong In-seon",
+     "Jun Mi-sun",
+     "Jung In Sun",
+     "Jung In-sun",
+     "Jung InSun",
+     "Kangho Song",
+     "Kim Roe-ha",
+     "Kim Roi-ha",
+     "Kim Sang-gyeong",
+     "Kim Sang-kyung",
+     "Ko Seo-hee",
+     "Ko Seo-hie",
+     "Ko Seo-hui",
+     "Kwon Byeong-gil",
+     "Kwon Byung-gil",
+     "Lee Jae-eung",
+     "Mi-seon Jeon",
+     "O Yong",
+     "Oh Yong",
+     "Oh Young",
+     "Park Hae-il",
+     "Song Gang-ho",
+     "Song Gangho",
+     "Song Kang Ho",
+     "Song Kang-Ho",
+     "Song Kang-ho",
+     "Song Kangho",
+     "Woo Yong"
+    ]
+   }
+  },
+  {
+   "name": "Mickey 17",
+   "qid": "Q112977213",
+   "cells": {
+    "release_year": [
+     "2025"
+    ],
+    "lead_actor": [
+     "Anamaria Vartolomei",
+     "Angus Imrie",
+     "Angus Whitrow",
+     "Angus William Jake Imrie",
+     "Anna Mouglalis",
+     "Bronwyn James",
+     "Cameron Britton",
+     "Daniel Edwin Henshall",
+     "Daniel Henshall",
+     "Holliday Clark Grainger",
+     "Holliday Grainger",
+     "Ian Hanmore",
+     "Naomi Ackie",
+     "Patsy Ferran",
+     "Robert Pattinson",
+     "Samuel Blenkin",
+     "Stephen Park",
+     "Steve Park",
+     "Steven Yeun",
+     "Thomas Aiden Turgoose",
+     "Thomas Turgoose",
+     "Tim Key",
+     "Toni Collette",
+     "Yeon Sang-yeop"
+    ]
+   }
+  },
+  {
+   "name": "Mother (2009 film)",
+   "qid": "Q483761",
+   "cells": {
+    "release_year": [
+     "2009",
+     "2010"
+    ],
+    "lead_actor": [
+     "Jeong Yeong-gi",
+     "Jin Goo",
+     "Jin Gu",
+     "Jung Young-ki",
+     "Kim Do-jin",
+     "Kim Dojin",
+     "Kim Hye-ja",
+     "Lee Mi-do",
+     "Min Gyeong-jin",
+     "Min Kyung-jin",
+     "Won Bin",
+     "Wonbin",
+     "Yoon Je-moon",
+     "Yoon Je-mun",
+     "Yun Je-moon",
+     "Yun Je-mun"
+    ]
+   }
+  },
+  {
+   "name": "Okja",
+   "qid": "Q23932553",
+   "cells": {
+    "release_year": [
+     "2017"
+    ],
+    "lead_actor": [
+     "Ahn Seo-hyun",
+     "An Seohyun",
+     "Byeon Hee-bong",
+     "Byeon Hui-bong",
+     "Byun Hee-bong",
+     "Byun In-chul",
+     "Choi Woo-shik",
+     "Devon Bostick",
+     "Devon Kenneth Thomas Bostick",
+     "Giancarlo Esposito",
+     "Giancarlo Giuseppe Alessandro Esposito",
+     "Jake Gyllenhaal",
+     "Katherine Matilda \"Tilda\" Swinton",
+     "Katherine Matilda Swinton",
+     "Kelly Dorothy Macdonald",
+     "Kelly Dorothy McDonald",
+     "Kelly Macdonald",
+     "Lily Collins",
+     "Paul Dano",
+     "Paul Franklin Dano",
+     "Shirley Henderson",
+     "Steven Yeun",
+     "Tilda Swinton",
+     "Yeon Sang-yeop"
+    ]
+   }
+  },
+  {
+   "name": "Parasite (2019 film)",
+   "qid": "Q61448040",
+   "cells": {
+    "release_year": [
+     "2019"
+    ],
+    "lead_actor": [
+     "Bak Myeong-hun",
+     "Cho Yeo Jeong",
+     "Cho Yeo-jeong",
+     "Cho Yeojeong",
+     "Choi Woo-shik",
+     "Hyeon Seung-min",
+     "Hyeon Seungmin",
+     "Hyun Seung-min",
+     "Hyun Seungmin",
+     "Jang Hye-jin",
+     "Jeong E-suh",
+     "Jeong Esuh",
+     "Jeong Ji-so",
+     "Jeong Jiso",
+     "Jeong Yi-seo",
+     "Jeong Zi-so",
+     "Jeong Ziso",
+     "Jo Yeo-jeong",
+     "Jo Yeojeong",
+     "Jung Hyeon-jun",
+     "Jung Hyun-joon",
+     "Jung Ji-so",
+     "Jung Jiso",
+     "Jung Yi-seo",
+     "Jung Zi So",
+     "Jung Zi-so",
+     "Jung Ziso",
+     "Kangho Song",
+     "Lee Jeong-eun",
+     "Lee Jung-eun",
+     "Lee Seon-gyun",
+     "Lee Sun-kyun",
+     "Myeong-hoon Park",
+     "Park Myeong-hoon",
+     "Park Myung-hoon",
+     "Park Seo Joon",
+     "Park Seo Jun",
+     "Park Seo-joon",
+     "Park Seo-jun",
+     "Park Seojoon",
+     "Park Seojun",
+     "Park So-dam",
+     "Park Sodam",
+     "Park Yong-gyu",
+     "Song Gang-ho",
+     "Song Gangho",
+     "Song Kang Ho",
+     "Song Kang-Ho",
+     "Song Kang-ho",
+     "Song Kangho"
+    ]
+   }
+  },
+  {
+   "name": "Snowpiercer",
+   "qid": "Q492908",
+   "cells": {
+    "release_year": [
+     "2013",
+     "2014",
+     "2015",
+     "2016"
+    ],
+    "lead_actor": [
+     "Adnan Hasković",
+     "Alison Pill",
+     "Andrew James Matfin \"Jamie\" Bell",
+     "Asung Ko",
+     "Chris Evans",
+     "Clark Middleton",
+     "Clark Tinsley Middleton",
+     "Dana Green",
+     "Ed Harris",
+     "Edward Allen Harris",
+     "Emma Levie",
+     "Ewen Bremner",
+     "Go A-seong",
+     "Go A-sung",
+     "Go Ah-seong",
+     "Go Aseong",
+     "Go Asung",
+     "Goh A-seong",
+     "Goh A-sung",
+     "Goh Ah-seong",
+     "Goh Ah-sung",
+     "Goh Aseong",
+     "Haruna Honcoop",
+     "Igor Jurić",
+     "James High",
+     "Jamie Bell",
+     "Jim High",
+     "John Hurt",
+     "John Vincent Hurt",
+     "Joseph Peréz Bertót",
+     "Kangho Song",
+     "Katherine Matilda \"Tilda\" Swinton",
+     "Katherine Matilda Swinton",
+     "Kenny Doughty",
+     "Ko A Sung",
+     "Ko A-seong",
+     "Ko A-sung",
+     "Ko Ah-seong",
+     "Ko Ah-sung",
+     "Ko Aseong",
+     "Ko Asung",
+     "Koh A-sung",
+     "Koh Ah-seong",
+     "Koh Ah-sung",
+     "Koh Asung",
+     "Luca Giuseppe Pasqualino",
+     "Luca Pasqualino",
+     "Lucas Giuseppe Pasqualino",
+     "Lucas Pasqualino",
+     "Luke Pasqualino",
+     "Magda Weigertová",
+     "Marcanthonee Jon Reis",
+     "Marcanthonee Reis",
+     "Octavia L. Spencer",
+     "Octavia Spencer",
+     "Paul Lazar",
+     "Peter Hallin",
+     "Sean Connor Renwick",
+     "Sir John Hurt",
+     "Sir John Vincent Hurt",
+     "Sir John Vincent Hurt CBE",
+     "Song Gang-ho",
+     "Song Gangho",
+     "Song Kang Ho",
+     "Song Kang-Ho",
+     "Song Kang-ho",
+     "Song Kangho",
+     "Stephen Park",
+     "Steve Park",
+     "Tilda Swinton",
+     "Tomas Dianiska",
+     "Tomas Lemarquis",
+     "Tomáš Dianiška",
+     "Tómas Lemarquis",
+     "Vlad Ivanov"
+    ]
+   }
+  },
+  {
+   "name": "The Host (2006 film)",
+   "qid": "Q488222",
+   "cells": {
+    "release_year": [
+     "2006",
+     "2007"
+    ],
+    "lead_actor": [
+     "Asung Ko",
+     "Bae Doo-na",
+     "Bae Doona",
+     "Bae Du-na",
+     "Bae Duna",
+     "Byeon Hee-bong",
+     "Byeon Hui-bong",
+     "Byun Hee-bong",
+     "Byun In-chul",
+     "Go A-seong",
+     "Go A-sung",
+     "Go Ah-seong",
+     "Go Aseong",
+     "Go Asung",
+     "Go Soo-hee",
+     "Go Su-hee",
+     "Go Su-hi",
+     "Goh A-seong",
+     "Goh A-sung",
+     "Goh Ah-seong",
+     "Goh Ah-sung",
+     "Goh Aseong",
+     "Jung In-gi",
+     "Kangho Song",
+     "Ko A Sung",
+     "Ko A-seong",
+     "Ko A-sung",
+     "Ko Ah-seong",
+     "Ko Ah-sung",
+     "Ko Aseong",
+     "Ko Asung",
+     "Ko Chang-seok",
+     "Koh A-sung",
+     "Koh Ah-seong",
+     "Koh Ah-sung",
+     "Koh Asung",
+     "Kwon Byeong-gil",
+     "Kwon Byung-gil",
+     "Lee Jae-eung",
+     "Lim Pil-seong",
+     "Min Gyeong-jin",
+     "Min Kyung-jin",
+     "O Dal-su",
+     "Oh Dal-soo",
+     "Oh Dal-su",
+     "Park Hae-il",
+     "Paul Lazar",
+     "Scott Wilson",
+     "Sohn Young-soon",
+     "Son Yeong-soon",
+     "Song Gang-ho",
+     "Song Gangho",
+     "Song Kang Ho",
+     "Song Kang-Ho",
+     "Song Kang-ho",
+     "Song Kangho",
+     "Yim Pil Sung",
+     "Yim Pil-sung"
+    ]
+   }
+  },
+  {
+   "name": "Tokyo!",
+   "qid": "Q485759",
+   "cells": {
+    "release_year": [
+     "2008"
+    ],
+    "lead_actor": [
+     "Andree Damant",
+     "Andrée Damant",
+     "Aoi Yu",
+     "Ayako Fujitani",
+     "Ayumi Ito",
+     "Ayumi Itoh",
+     "Ayumi Itou",
+     "Ayumi Itō",
+     "Denis Lavant",
+     "Fujitani Ayako",
+     "Heung Chuen Chiu Ji",
+     "Ichikawa Chusha IX",
+     "Ishimaru Kenjiro",
+     "Ishimaru Kenjirō",
+     "Jean-François Balmer",
+     "Julie Dreyfus",
+     "Kagawa Teruyuki",
+     "Kenjiro Ishimaru",
+     "Kenjirou Ishimaru",
+     "Kenjirō Ishimaru",
+     "Nao Omori",
+     "Nao Ōmori",
+     "Naoto Takenaka",
+     "Omori Nao",
+     "Ryo Kase",
+     "Ryou Kase",
+     "Ryō Kase",
+     "Satoshi Tsumabuki",
+     "TSUMABUKI Satoshi",
+     "Takenaka Naoto",
+     "Teruyuki Kagawa",
+     "Yu Aoi",
+     "Yuu Aoi",
+     "Yū Aoi",
+     "Ōmori Nao"
+    ]
+   }
+  }
+ ],
+ "album-led-zeppelin": [
+  {
+   "name": "Coda (Led Zeppelin album)",
+   "qid": "Q678221",
+   "cells": {
+    "release_year": [
+     "1982"
+    ],
+    "label": [
+     "Swan Song Records"
+    ]
+   }
+  },
+  {
+   "name": "Houses of the Holy",
+   "qid": "Q211413",
+   "cells": {
+    "release_year": [
+     "1973"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121"
+    ]
+   }
+  },
+  {
+   "name": "In Through the Out Door",
+   "qid": "Q432609",
+   "cells": {
+    "release_year": [
+     "1979"
+    ],
+    "label": [
+     "Swan Song Records"
+    ]
+   }
+  },
+  {
+   "name": "Led Zeppelin (album)",
+   "qid": "Q131392",
+   "cells": {
+    "release_year": [
+     "1969"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121"
+    ]
+   }
+  },
+  {
+   "name": "Led Zeppelin II",
+   "qid": "Q209539",
+   "cells": {
+    "release_year": [
+     "1969"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121"
+    ]
+   }
+  },
+  {
+   "name": "Led Zeppelin III",
+   "qid": "Q207438",
+   "cells": {
+    "release_year": [
+     "1970"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121"
+    ]
+   }
+  },
+  {
+   "name": "Led Zeppelin IV",
+   "qid": "Q201940",
+   "cells": {
+    "release_year": [
+     "1971"
+    ],
+    "label": [
+     "Atlantic Records",
+     "LC 00121",
+     "LC 0121"
+    ]
+   }
+  },
+  {
+   "name": "Physical Graffiti",
+   "qid": "Q210809",
+   "cells": {
+    "release_year": [
+     "1975"
+    ],
+    "label": [
+     "Swan Song Records"
+    ]
+   }
+  },
+  {
+   "name": "Presence (album)",
+   "qid": "Q215408",
+   "cells": {
+    "release_year": [
+     "1976"
+    ],
+    "label": [
+     "Swan Song Records"
+    ]
+   }
+  }
+ ],
+ "office-taoiseach-of-ireland": [
+  {
+   "name": "Albert Reynolds",
+   "qid": "Q380182",
+   "cells": {
+    "birth_year": [
+     "1932"
+    ],
+    "start_year": [
+     "1992"
+    ]
+   }
+  },
+  {
+   "name": "Bertie Ahern",
+   "qid": "Q154550",
+   "cells": {
+    "birth_year": [
+     "1951"
+    ],
+    "start_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "Brian Cowen",
+   "qid": "Q185272",
+   "cells": {
+    "birth_year": [
+     "1960"
+    ],
+    "start_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Charles Haughey",
+   "qid": "Q333735",
+   "cells": {
+    "birth_year": [
+     "1925"
+    ],
+    "start_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "Enda Kenny",
+   "qid": "Q57815",
+   "cells": {
+    "birth_year": [
+     "1951"
+    ],
+    "start_year": [
+     "2011"
+    ]
+   }
+  },
+  {
+   "name": "Garret FitzGerald",
+   "qid": "Q1425313",
+   "cells": {
+    "birth_year": [
+     "1926"
+    ],
+    "start_year": [
+     "1981"
+    ]
+   }
+  },
+  {
+   "name": "Jack Lynch",
+   "qid": "Q381681",
+   "cells": {
+    "birth_year": [
+     "1917"
+    ],
+    "start_year": [
+     "1966"
+    ]
+   }
+  },
+  {
+   "name": "John A. Costello",
+   "qid": "Q381690",
+   "cells": {
+    "birth_year": [
+     "1891"
+    ],
+    "start_year": [
+     "1948"
+    ]
+   }
+  },
+  {
+   "name": "John Bruton",
+   "qid": "Q333701",
+   "cells": {
+    "birth_year": [
+     "1947"
+    ],
+    "start_year": [
+     "1994"
+    ]
+   }
+  },
+  {
+   "name": "Leo Varadkar",
+   "qid": "Q1728820",
+   "cells": {
+    "birth_year": [
+     "1979"
+    ],
+    "start_year": [
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "Liam Cosgrave",
+   "qid": "Q381661",
+   "cells": {
+    "birth_year": [
+     "1920"
+    ],
+    "start_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Micheál Martin",
+   "qid": "Q920403",
+   "cells": {
+    "birth_year": [
+     "1960"
+    ],
+    "start_year": [
+     "2020"
+    ]
+   }
+  },
+  {
+   "name": "Seán Lemass",
+   "qid": "Q467680",
+   "cells": {
+    "birth_year": [
+     "1899"
+    ],
+    "start_year": [
+     "1959"
+    ]
+   }
+  },
+  {
+   "name": "Simon Harris",
+   "qid": "Q7518922",
+   "cells": {
+    "birth_year": [
+     "1986"
+    ],
+    "start_year": [
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "Éamon de Valera",
+   "qid": "Q173347",
+   "cells": {
+    "birth_year": [
+     "1882"
+    ],
+    "start_year": [
+     "1937"
+    ]
+   }
+  }
+ ],
+ "novel-haruki-murakami": [
+  {
+   "name": "1Q84",
+   "qid": "Q208971",
+   "cells": {
+    "release_year": [
+     "2009",
+     "2010"
+    ]
+   }
+  },
+  {
+   "name": "A Wild Sheep Chase",
+   "qid": "Q2279794",
+   "cells": {
+    "release_year": [
+     "1982"
+    ]
+   }
+  },
+  {
+   "name": "After Dark (novel)",
+   "qid": "Q2270009",
+   "cells": {
+    "release_year": [
+     "2004"
+    ]
+   }
+  },
+  {
+   "name": "Colorless Tsukuru Tazaki and His Years of Pilgrimage",
+   "qid": "Q10860215",
+   "cells": {
+    "release_year": [
+     "2013"
+    ]
+   }
+  },
+  {
+   "name": "Dance Dance Dance (novel)",
+   "qid": "Q2362776",
+   "cells": {
+    "release_year": [
+     "1988"
+    ]
+   }
+  },
+  {
+   "name": "Hard-Boiled Wonderland and the End of the World",
+   "qid": "Q594439",
+   "cells": {
+    "release_year": [
+     "1985"
+    ]
+   }
+  },
+  {
+   "name": "Hear the Wind Sing",
+   "qid": "Q2641274",
+   "cells": {
+    "release_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "Kafka on the Shore",
+   "qid": "Q579744",
+   "cells": {
+    "release_year": [
+     "2002"
+    ]
+   }
+  },
+  {
+   "name": "Killing Commendatore",
+   "qid": "Q28836534",
+   "cells": {
+    "release_year": [
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "Norwegian Wood (novel)",
+   "qid": "Q751348",
+   "cells": {
+    "release_year": [
+     "1987"
+    ]
+   }
+  },
+  {
+   "name": "Pinball, 1973",
+   "qid": "Q2670872",
+   "cells": {
+    "release_year": [
+     "1980"
+    ]
+   }
+  },
+  {
+   "name": "South of the Border, West of the Sun",
+   "qid": "Q466412",
+   "cells": {
+    "release_year": [
+     "1992"
+    ]
+   }
+  },
+  {
+   "name": "Sputnik Sweetheart",
+   "qid": "Q930228",
+   "cells": {
+    "release_year": [
+     "1999"
+    ]
+   }
+  },
+  {
+   "name": "The Strange Library",
+   "qid": "Q17221892",
+   "cells": {
+    "release_year": [
+     "2005",
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "The Wind-Up Bird Chronicle",
+   "qid": "Q976992",
+   "cells": {
+    "release_year": [
+     "1994"
+    ]
+   }
+  }
+ ],
+ "element-period-5": [
+  {
+   "name": "Antimony",
+   "qid": "Q1099",
+   "cells": {
+    "symbol": [
+     "Sb"
+    ],
+    "atomic_number": [
+     "51"
+    ]
+   }
+  },
+  {
+   "name": "Cadmium",
+   "qid": "Q1091",
+   "cells": {
+    "symbol": [
+     "Cd"
+    ],
+    "atomic_number": [
+     "48"
+    ]
+   }
+  },
+  {
+   "name": "Indium",
+   "qid": "Q1094",
+   "cells": {
+    "symbol": [
+     "In"
+    ],
+    "atomic_number": [
+     "49"
+    ]
+   }
+  },
+  {
+   "name": "Iodine",
+   "qid": "Q1103",
+   "cells": {
+    "symbol": [
+     "I"
+    ],
+    "atomic_number": [
+     "53"
+    ]
+   }
+  },
+  {
+   "name": "Molybdenum",
+   "qid": "Q1053",
+   "cells": {
+    "symbol": [
+     "Mo"
+    ],
+    "atomic_number": [
+     "42"
+    ]
+   }
+  },
+  {
+   "name": "Niobium",
+   "qid": "Q1046",
+   "cells": {
+    "symbol": [
+     "Nb"
+    ],
+    "atomic_number": [
+     "41"
+    ]
+   }
+  },
+  {
+   "name": "Palladium",
+   "qid": "Q1089",
+   "cells": {
+    "symbol": [
+     "Pd"
+    ],
+    "atomic_number": [
+     "46"
+    ]
+   }
+  },
+  {
+   "name": "Rhodium",
+   "qid": "Q1087",
+   "cells": {
+    "symbol": [
+     "Rh"
+    ],
+    "atomic_number": [
+     "45"
+    ]
+   }
+  },
+  {
+   "name": "Rubidium",
+   "qid": "Q895",
+   "cells": {
+    "symbol": [
+     "Rb"
+    ],
+    "atomic_number": [
+     "37"
+    ]
+   }
+  },
+  {
+   "name": "Ruthenium",
+   "qid": "Q1086",
+   "cells": {
+    "symbol": [
+     "Ru"
+    ],
+    "atomic_number": [
+     "44"
+    ]
+   }
+  },
+  {
+   "name": "Silver",
+   "qid": "Q1090",
+   "cells": {
+    "symbol": [
+     "Ag"
+    ],
+    "atomic_number": [
+     "47"
+    ]
+   }
+  },
+  {
+   "name": "Strontium",
+   "qid": "Q938",
+   "cells": {
+    "symbol": [
+     "Sr"
+    ],
+    "atomic_number": [
+     "38"
+    ]
+   }
+  },
+  {
+   "name": "Technetium",
+   "qid": "Q1054",
+   "cells": {
+    "symbol": [
+     "Tc"
+    ],
+    "atomic_number": [
+     "43"
+    ]
+   }
+  },
+  {
+   "name": "Tellurium",
+   "qid": "Q1100",
+   "cells": {
+    "symbol": [
+     "Te"
+    ],
+    "atomic_number": [
+     "52"
+    ]
+   }
+  },
+  {
+   "name": "Tin",
+   "qid": "Q1096",
+   "cells": {
+    "symbol": [
+     "Sn"
+    ],
+    "atomic_number": [
+     "50"
+    ]
+   }
+  },
+  {
+   "name": "Xenon",
+   "qid": "Q1106",
+   "cells": {
+    "symbol": [
+     "Xe"
+    ],
+    "atomic_number": [
+     "54"
+    ]
+   }
+  },
+  {
+   "name": "Yttrium",
+   "qid": "Q941",
+   "cells": {
+    "symbol": [
+     "Y"
+    ],
+    "atomic_number": [
+     "39"
+    ]
+   }
+  },
+  {
+   "name": "Zirconium",
+   "qid": "Q1038",
+   "cells": {
+    "symbol": [
+     "Zr"
+    ],
+    "atomic_number": [
+     "40"
+    ]
+   }
+  }
+ ],
+ "country-sadc": [
+  {
+   "name": "Angola",
+   "qid": "Q916",
+   "cells": {
+    "capital": [
+     "Loanda",
+     "Loanda, Angola",
+     "Luanda",
+     "Luanda, Angola",
+     "Saint Paul of Loanda",
+     "Saint Paul of Luanda",
+     "Sao Paulo de Loanda",
+     "Sao Paulo, Angola",
+     "St Paul of Loanda",
+     "St Paul of Luanda",
+     "St. Paul of Loanda",
+     "St. Paul of Luanda",
+     "São Paulo da Assunção de Loanda",
+     "São Paulo de Loanda",
+     "São Paulo, Angola"
+    ]
+   }
+  },
+  {
+   "name": "Botswana",
+   "qid": "Q963",
+   "cells": {
+    "capital": [
+     "Gaberones",
+     "Gaborone",
+     "Gabs",
+     "Motse-Mshate"
+    ]
+   }
+  },
+  {
+   "name": "Comoros",
+   "qid": "Q970",
+   "cells": {
+    "capital": [
+     "Moroni",
+     "Moroni, Comoros"
+    ]
+   }
+  },
+  {
+   "name": "Democratic Republic of the Congo",
+   "qid": "Q974",
+   "cells": {
+    "capital": [
+     "Kinshasa",
+     "Leopoldstad"
+    ]
+   }
+  },
+  {
+   "name": "Eswatini",
+   "qid": "Q1050",
+   "cells": {
+    "capital": [
+     "Lobamba",
+     "Mbabane",
+     "Mbabané"
+    ]
+   }
+  },
+  {
+   "name": "Lesotho",
+   "qid": "Q1013",
+   "cells": {
+    "capital": [
+     "Maseru"
+    ]
+   }
+  },
+  {
+   "name": "Madagascar",
+   "qid": "Q1019",
+   "cells": {
+    "capital": [
+     "Analamanga",
+     "Antananarivo",
+     "Iarivo",
+     "Tananarive"
+    ]
+   }
+  },
+  {
+   "name": "Malawi",
+   "qid": "Q1020",
+   "cells": {
+    "capital": [
+     "Lilongwe"
+    ]
+   }
+  },
+  {
+   "name": "Mauritius",
+   "qid": "Q1027",
+   "cells": {
+    "capital": [
+     "Polwi",
+     "Porlwi",
+     "Port Louis",
+     "Port-Louis"
+    ]
+   }
+  },
+  {
+   "name": "Mozambique",
+   "qid": "Q1029",
+   "cells": {
+    "capital": [
+     "Cam Phumo",
+     "Lourenço Marques",
+     "Maputo"
+    ]
+   }
+  },
+  {
+   "name": "Namibia",
+   "qid": "Q1030",
+   "cells": {
+    "capital": [
+     "Otjomuise",
+     "Windhoek",
+     "Windhuk",
+     "Windhök",
+     "ǀAi-ǁGams"
+    ]
+   }
+  },
+  {
+   "name": "Seychelles",
+   "qid": "Q1042",
+   "cells": {
+    "capital": [
+     "Port Victoria",
+     "Victoria",
+     "Victoria, Seychelles"
+    ]
+   }
+  },
+  {
+   "name": "South Africa",
+   "qid": "Q258",
+   "cells": {
+    "capital": [
+     "Bloemfontein",
+     "Cape",
+     "Cape Town",
+     "Cape Town, South Africa",
+     "Kaap",
+     "Mother City",
+     "Pretoria",
+     "Pretoria, Gauteng",
+     "Pretoria, Gauteng, South Africa",
+     "Pretoria, S Africa",
+     "Pretoria, S. Africa",
+     "Pretoria, South Africa",
+     "Tavern of the Seas",
+     "West side",
+     "iKapa"
+    ]
+   }
+  },
+  {
+   "name": "Tanzania",
+   "qid": "Q924",
+   "cells": {
+    "capital": [
+     "Dodoma",
+     "Dodoma City"
+    ]
+   }
+  },
+  {
+   "name": "Zambia",
+   "qid": "Q953",
+   "cells": {
+    "capital": [
+     "Lusaka"
+    ]
+   }
+  },
+  {
+   "name": "Zimbabwe",
+   "qid": "Q954",
+   "cells": {
+    "capital": [
+     "Fort Salisbury",
+     "Harare",
+     "Salisbury, Rhodesia",
+     "Salisbury, Zimbabwe"
+    ]
+   }
+  }
+ ],
+ "nobel-physics-japan": [
+  {
+   "name": "Hideki Yukawa",
+   "qid": "Q155777",
+   "cells": {
+    "birth_year": [
+     "1907"
+    ],
+    "prize_year": [
+     "1949"
+    ]
+   }
+  },
+  {
+   "name": "Hiroshi Amano",
+   "qid": "Q11443689",
+   "cells": {
+    "birth_year": [
+     "1960"
+    ],
+    "prize_year": [
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "Isamu Akasaki",
+   "qid": "Q1673706",
+   "cells": {
+    "birth_year": [
+     "1929"
+    ],
+    "prize_year": [
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "Leo Esaki",
+   "qid": "Q179852",
+   "cells": {
+    "birth_year": [
+     "1925"
+    ],
+    "prize_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Makoto Kobayashi",
+   "qid": "Q202164",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Masatoshi Koshiba",
+   "qid": "Q155773",
+   "cells": {
+    "birth_year": [
+     "1926"
+    ],
+    "prize_year": [
+     "2002"
+    ]
+   }
+  },
+  {
+   "name": "Shin'ichirō Tomonaga",
+   "qid": "Q184563",
+   "cells": {
+    "birth_year": [
+     "1906"
+    ],
+    "prize_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "Shuji Nakamura",
+   "qid": "Q730065",
+   "cells": {
+    "birth_year": [
+     "1954"
+    ],
+    "prize_year": [
+     "2014"
+    ]
+   }
+  },
+  {
+   "name": "Syukuro Manabe",
+   "qid": "Q3675789",
+   "cells": {
+    "birth_year": [
+     "1931"
+    ],
+    "prize_year": [
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "Takaaki Kajita",
+   "qid": "Q11538917",
+   "cells": {
+    "birth_year": [
+     "1959"
+    ],
+    "prize_year": [
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "Toshihide Maskawa",
+   "qid": "Q202168",
+   "cells": {
+    "birth_year": [
+     "1940"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Yoichiro Nambu",
+   "qid": "Q188120",
+   "cells": {
+    "birth_year": [
+     "1921"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  }
+ ],
+ "album-queen": [
+  {
+   "name": "A Day at the Races (album)",
+   "qid": "Q220756",
+   "cells": {
+    "release_year": [
+     "1976"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "A Kind of Magic",
+   "qid": "Q300447",
+   "cells": {
+    "release_year": [
+     "1986"
+    ],
+    "label": [
+     "EMI",
+     "EMI Records",
+     "LC 00542",
+     "LC 0542"
+    ]
+   }
+  },
+  {
+   "name": "A Night at the Opera (Queen album)",
+   "qid": "Q193477",
+   "cells": {
+    "release_year": [
+     "1975"
+    ],
+    "label": [
+     "EMI",
+     "EMI Records",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Hot Space",
+   "qid": "Q275828",
+   "cells": {
+    "release_year": [
+     "1982"
+    ],
+    "label": [
+     "EMI",
+     "EMI Records",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Innuendo (album)",
+   "qid": "Q210048",
+   "cells": {
+    "release_year": [
+     "1991"
+    ],
+    "label": [
+     "Hollywood Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Jazz (Queen album)",
+   "qid": "Q270083",
+   "cells": {
+    "release_year": [
+     "1978"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Made in Heaven",
+   "qid": "Q155593",
+   "cells": {
+    "release_year": [
+     "1995"
+    ],
+    "label": [
+     "Hollywood Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "News of the World (album)",
+   "qid": "Q309021",
+   "cells": {
+    "release_year": [
+     "1977"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Queen (Queen album)",
+   "qid": "Q193490",
+   "cells": {
+    "release_year": [
+     "1973"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd."
+    ]
+   }
+  },
+  {
+   "name": "Queen II",
+   "qid": "Q223181",
+   "cells": {
+    "release_year": [
+     "1974"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "Elektra",
+     "Elektra Records",
+     "LC 00192",
+     "LC 0192",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "Sheer Heart Attack",
+   "qid": "Q219747",
+   "cells": {
+    "release_year": [
+     "1974"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "The Cosmos Rocks",
+   "qid": "Q744503",
+   "cells": {
+    "release_year": [
+     "2008"
+    ],
+    "label": [
+     "Hollywood Records",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "The Game (Queen album)",
+   "qid": "Q211405",
+   "cells": {
+    "release_year": [
+     "1980"
+    ],
+    "label": [
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "LC 00542",
+     "LC 0542"
+    ]
+   }
+  },
+  {
+   "name": "The Miracle (album)",
+   "qid": "Q390295",
+   "cells": {
+    "release_year": [
+     "1989"
+    ],
+    "label": [
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  },
+  {
+   "name": "The Works (Queen album)",
+   "qid": "Q224641",
+   "cells": {
+    "release_year": [
+     "1984"
+    ],
+    "label": [
+     "Capitol",
+     "Capitol Records",
+     "EMI",
+     "EMI (United Kingdom)",
+     "EMI Music",
+     "EMI Records",
+     "EMI Records Inc.",
+     "EMI Records Limited",
+     "EMI Records Ltd.",
+     "EMI Records, Ltd.",
+     "Hollywood Records",
+     "LC 00542",
+     "LC 0542",
+     "Parlophone",
+     "Parlophone Communications",
+     "Parlophone Records",
+     "Parlophone UK"
+    ]
+   }
+  }
+ ],
+ "office-president-of-finland": [
+  {
+   "name": "Alexander Stubb",
+   "qid": "Q503143",
+   "cells": {
+    "birth_year": [
+     "1968"
+    ],
+    "start_year": [
+     "2024"
+    ]
+   }
+  },
+  {
+   "name": "Carl Gustaf Emil Mannerheim",
+   "qid": "Q152306",
+   "cells": {
+    "birth_year": [
+     "1867"
+    ],
+    "start_year": [
+     "1944"
+    ]
+   }
+  },
+  {
+   "name": "Juho Kusti Paasikivi",
+   "qid": "Q202171",
+   "cells": {
+    "birth_year": [
+     "1870"
+    ],
+    "start_year": [
+     "1946"
+    ]
+   }
+  },
+  {
+   "name": "Kaarlo Juho Ståhlberg",
+   "qid": "Q214029",
+   "cells": {
+    "birth_year": [
+     "1865"
+    ],
+    "start_year": [
+     "1919"
+    ]
+   }
+  },
+  {
+   "name": "Kyösti Kallio",
+   "qid": "Q209441",
+   "cells": {
+    "birth_year": [
+     "1873"
+    ],
+    "start_year": [
+     "1937"
+    ]
+   }
+  },
+  {
+   "name": "Lauri Kristian Relander",
+   "qid": "Q214009",
+   "cells": {
+    "birth_year": [
+     "1883"
+    ],
+    "start_year": [
+     "1925"
+    ]
+   }
+  },
+  {
+   "name": "Martti Ahtisaari",
+   "qid": "Q29230",
+   "cells": {
+    "birth_year": [
+     "1937"
+    ],
+    "start_year": [
+     "1994"
+    ]
+   }
+  },
+  {
+   "name": "Mauno Koivisto",
+   "qid": "Q29021",
+   "cells": {
+    "birth_year": [
+     "1923"
+    ],
+    "start_year": [
+     "1982"
+    ]
+   }
+  },
+  {
+   "name": "Pehr Evind Svinhufvud",
+   "qid": "Q209439",
+   "cells": {
+    "birth_year": [
+     "1861"
+    ],
+    "start_year": [
+     "1931"
+    ]
+   }
+  },
+  {
+   "name": "Risto Ryti",
+   "qid": "Q209435",
+   "cells": {
+    "birth_year": [
+     "1889"
+    ],
+    "start_year": [
+     "1940"
+    ]
+   }
+  },
+  {
+   "name": "Sauli Niinistö",
+   "qid": "Q29207",
+   "cells": {
+    "birth_year": [
+     "1948"
+    ],
+    "start_year": [
+     "2012"
+    ]
+   }
+  },
+  {
+   "name": "Tarja Halonen",
+   "qid": "Q29213",
+   "cells": {
+    "birth_year": [
+     "1943"
+    ],
+    "start_year": [
+     "2000"
+    ]
+   }
+  },
+  {
+   "name": "Urho Kekkonen",
+   "qid": "Q179858",
+   "cells": {
+    "birth_year": [
+     "1900"
+    ],
+    "start_year": [
+     "1956"
+    ]
+   }
+  }
+ ],
+ "novel-kazuo-ishiguro": [
+  {
+   "name": "A Pale View of Hills",
+   "qid": "Q4658705",
+   "cells": {
+    "release_year": [
+     "1982"
+    ]
+   }
+  },
+  {
+   "name": "An Artist of the Floating World",
+   "qid": "Q4003685",
+   "cells": {
+    "release_year": [
+     "1986"
+    ]
+   }
+  },
+  {
+   "name": "Klara and the Sun",
+   "qid": "Q105704813",
+   "cells": {
+    "release_year": [
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "Never Let Me Go (novel)",
+   "qid": "Q951587",
+   "cells": {
+    "release_year": [
+     "2005"
+    ]
+   }
+  },
+  {
+   "name": "The Buried Giant",
+   "qid": "Q19363462",
+   "cells": {
+    "release_year": [
+     "2015"
+    ]
+   }
+  },
+  {
+   "name": "The Remains of the Day",
+   "qid": "Q829934",
+   "cells": {
+    "release_year": [
+     "1989"
+    ]
+   }
+  },
+  {
+   "name": "The Unconsoled",
+   "qid": "Q7771331",
+   "cells": {
+    "release_year": [
+     "1995"
+    ]
+   }
+  },
+  {
+   "name": "When We Were Orphans",
+   "qid": "Q708490",
+   "cells": {
+    "release_year": [
+     "2000"
+    ]
+   }
+  }
+ ],
+ "nobel-medicine-france": [
+  {
+   "name": "Alexis Carrel",
+   "qid": "Q185777",
+   "cells": {
+    "birth_year": [
+     "1873"
+    ],
+    "prize_year": [
+     "1912"
+    ]
+   }
+  },
+  {
+   "name": "André Frédéric Cournand",
+   "qid": "Q271757",
+   "cells": {
+    "birth_year": [
+     "1895"
+    ],
+    "prize_year": [
+     "1956"
+    ]
+   }
+  },
+  {
+   "name": "André Michel Lwoff",
+   "qid": "Q223309",
+   "cells": {
+    "birth_year": [
+     "1902"
+    ],
+    "prize_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "Charles Louis Alphonse Laveran",
+   "qid": "Q189006",
+   "cells": {
+    "birth_year": [
+     "1845"
+    ],
+    "prize_year": [
+     "1907"
+    ]
+   }
+  },
+  {
+   "name": "Charles Nicolle",
+   "qid": "Q233965",
+   "cells": {
+    "birth_year": [
+     "1866"
+    ],
+    "prize_year": [
+     "1928"
+    ]
+   }
+  },
+  {
+   "name": "Charles Richet",
+   "qid": "Q214851",
+   "cells": {
+    "birth_year": [
+     "1850"
+    ],
+    "prize_year": [
+     "1913"
+    ]
+   }
+  },
+  {
+   "name": "François Jacob",
+   "qid": "Q218311",
+   "cells": {
+    "birth_year": [
+     "1920"
+    ],
+    "prize_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "Françoise Barré-Sinoussi",
+   "qid": "Q103844",
+   "cells": {
+    "birth_year": [
+     "1947"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Jacques Monod",
+   "qid": "Q231402",
+   "cells": {
+    "birth_year": [
+     "1910"
+    ],
+    "prize_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "Jean Dausset",
+   "qid": "Q152760",
+   "cells": {
+    "birth_year": [
+     "1916"
+    ],
+    "prize_year": [
+     "1980"
+    ]
+   }
+  },
+  {
+   "name": "Luc Montagnier",
+   "qid": "Q103598",
+   "cells": {
+    "birth_year": [
+     "1932"
+    ],
+    "prize_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Roger Guillemin",
+   "qid": "Q242169",
+   "cells": {
+    "birth_year": [
+     "1924"
+    ],
+    "prize_year": [
+     "1977"
+    ]
+   }
+  }
+ ],
+ "album-u2": [
+  {
+   "name": "Achtung Baby",
+   "qid": "Q308801",
+   "cells": {
+    "release_year": [
+     "1991"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "All That You Can't Leave Behind",
+   "qid": "Q296586",
+   "cells": {
+    "release_year": [
+     "2000"
+    ],
+    "label": [
+     "Interscope",
+     "Interscope Records",
+     "Interscope Records Inc.",
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Boy (album)",
+   "qid": "Q207662",
+   "cells": {
+    "release_year": [
+     "1980"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Carnaval de Luz",
+   "qid": "Q141556262",
+   "cells": {
+    "release_year": [
+     "2026"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "How to Dismantle an Atomic Bomb",
+   "qid": "Q370769",
+   "cells": {
+    "release_year": [
+     "2004"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "No Line on the Horizon",
+   "qid": "Q290949",
+   "cells": {
+    "release_year": [
+     "2009"
+    ],
+    "label": [
+     "Interscope",
+     "Interscope Records",
+     "Interscope Records Inc.",
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407",
+     "Mercury Music Group",
+     "Mercury Records"
+    ]
+   }
+  },
+  {
+   "name": "October (U2 album)",
+   "qid": "Q269674",
+   "cells": {
+    "release_year": [
+     "1981"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Pop (U2 album)",
+   "qid": "Q731908",
+   "cells": {
+    "release_year": [
+     "1997"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Songs of Experience (U2 album)",
+   "qid": "Q38250446",
+   "cells": {
+    "release_year": [
+     "2017"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Songs of Innocence (U2 album)",
+   "qid": "Q14037150",
+   "cells": {
+    "release_year": [
+     "2014"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "The Joshua Tree",
+   "qid": "Q152873",
+   "cells": {
+    "release_year": [
+     "1987"
+    ],
+    "label": [
+     "Interscope",
+     "Interscope Records",
+     "Interscope Records Inc.",
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "The Unforgettable Fire",
+   "qid": "Q536336",
+   "cells": {
+    "release_year": [
+     "1984"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "War (U2 album)",
+   "qid": "Q331811",
+   "cells": {
+    "release_year": [
+     "1983"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  },
+  {
+   "name": "Zooropa",
+   "qid": "Q220336",
+   "cells": {
+    "release_year": [
+     "1993"
+    ],
+    "label": [
+     "Island",
+     "Island Records",
+     "LC 00407",
+     "LC 0407"
+    ]
+   }
+  }
+ ],
+ "office-prime-minister-of-israel": [
+  {
+   "name": "Ariel Sharon",
+   "qid": "Q60206",
+   "cells": {
+    "birth_year": [
+     "1928"
+    ],
+    "start_year": [
+     "2001"
+    ]
+   }
+  },
+  {
+   "name": "Benjamin Netanyahu",
+   "qid": "Q43723",
+   "cells": {
+    "birth_year": [
+     "1949"
+    ],
+    "start_year": [
+     "1996"
+    ]
+   }
+  },
+  {
+   "name": "David Ben-Gurion",
+   "qid": "Q37610",
+   "cells": {
+    "birth_year": [
+     "1886"
+    ],
+    "start_year": [
+     "1948"
+    ]
+   }
+  },
+  {
+   "name": "Ehud Barak",
+   "qid": "Q125731",
+   "cells": {
+    "birth_year": [
+     "1942"
+    ],
+    "start_year": [
+     "1999"
+    ]
+   }
+  },
+  {
+   "name": "Ehud Olmert",
+   "qid": "Q93181",
+   "cells": {
+    "birth_year": [
+     "1945"
+    ],
+    "start_year": [
+     "2006"
+    ]
+   }
+  },
+  {
+   "name": "Gadi Eisenkot",
+   "qid": "Q796885",
+   "cells": {
+    "birth_year": [
+     "1960"
+    ],
+    "start_year": [
+     "2026"
+    ]
+   }
+  },
+  {
+   "name": "Golda Meir",
+   "qid": "Q42992",
+   "cells": {
+    "birth_year": [
+     "1898"
+    ],
+    "start_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "Levi Eshkol",
+   "qid": "Q191123",
+   "cells": {
+    "birth_year": [
+     "1895"
+    ],
+    "start_year": [
+     "1963"
+    ]
+   }
+  },
+  {
+   "name": "Menachem Begin",
+   "qid": "Q130873",
+   "cells": {
+    "birth_year": [
+     "1913"
+    ],
+    "start_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Moshe Sharett",
+   "qid": "Q208477",
+   "cells": {
+    "birth_year": [
+     "1894"
+    ],
+    "start_year": [
+     "1954"
+    ]
+   }
+  },
+  {
+   "name": "Naftali Bennett",
+   "qid": "Q39318",
+   "cells": {
+    "birth_year": [
+     "1972"
+    ],
+    "start_year": [
+     "2021"
+    ]
+   }
+  },
+  {
+   "name": "Shimon Peres",
+   "qid": "Q57410",
+   "cells": {
+    "birth_year": [
+     "1923"
+    ],
+    "start_year": [
+     "1977"
+    ]
+   }
+  },
+  {
+   "name": "Yair Lapid",
+   "qid": "Q1396120",
+   "cells": {
+    "birth_year": [
+     "1963"
+    ],
+    "start_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "Yigal Allon",
+   "qid": "Q319015",
+   "cells": {
+    "birth_year": [
+     "1918"
+    ],
+    "start_year": [
+     "1969"
+    ]
+   }
+  },
+  {
+   "name": "Yitzhak Rabin",
+   "qid": "Q34060",
+   "cells": {
+    "birth_year": [
+     "1922"
+    ],
+    "start_year": [
+     "1974"
+    ]
+   }
+  },
+  {
+   "name": "Yitzhak Shamir",
+   "qid": "Q184351",
+   "cells": {
+    "birth_year": [
+     "1915"
+    ],
+    "start_year": [
+     "1983"
+    ]
+   }
+  }
+ ],
+ "novel-cormac-mccarthy": [
+  {
+   "name": "All the Pretty Horses (novel)",
+   "qid": "Q264519",
+   "cells": {
+    "release_year": [
+     "1992"
+    ]
+   }
+  },
+  {
+   "name": "Blood Meridian",
+   "qid": "Q581426",
+   "cells": {
+    "release_year": [
+     "1985"
+    ]
+   }
+  },
+  {
+   "name": "Child of God",
+   "qid": "Q3744845",
+   "cells": {
+    "release_year": [
+     "1973"
+    ]
+   }
+  },
+  {
+   "name": "Cities of the Plain (novel)",
+   "qid": "Q1640710",
+   "cells": {
+    "release_year": [
+     "1998"
+    ]
+   }
+  },
+  {
+   "name": "No Country for Old Men (novel)",
+   "qid": "Q611689",
+   "cells": {
+    "release_year": [
+     "2005"
+    ]
+   }
+  },
+  {
+   "name": "Outer Dark",
+   "qid": "Q2364029",
+   "cells": {
+    "release_year": [
+     "1968"
+    ]
+   }
+  },
+  {
+   "name": "Stella Maris (novel)",
+   "qid": "Q113549027",
+   "cells": {
+    "release_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "Suttree",
+   "qid": "Q3978367",
+   "cells": {
+    "release_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "The Crossing (McCarthy novel)",
+   "qid": "Q1539874",
+   "cells": {
+    "release_year": [
+     "1994"
+    ]
+   }
+  },
+  {
+   "name": "The Orchard Keeper",
+   "qid": "Q1645692",
+   "cells": {
+    "release_year": [
+     "1965"
+    ]
+   }
+  },
+  {
+   "name": "The Passenger (McCarthy novel)",
+   "qid": "Q113456487",
+   "cells": {
+    "release_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "The Road",
+   "qid": "Q1140295",
+   "cells": {
+    "release_year": [
+     "2006"
+    ]
+   }
+  }
+ ],
+ "nobel-physics-france": [
+  {
+   "name": "Alain Aspect",
+   "qid": "Q364997",
+   "cells": {
+    "birth_year": [
+     "1947"
+    ],
+    "prize_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "Albert Fert",
+   "qid": "Q153219",
+   "cells": {
+    "birth_year": [
+     "1938"
+    ],
+    "prize_year": [
+     "2007"
+    ]
+   }
+  },
+  {
+   "name": "Alfred Kastler",
+   "qid": "Q71023",
+   "cells": {
+    "birth_year": [
+     "1902"
+    ],
+    "prize_year": [
+     "1966"
+    ]
+   }
+  },
+  {
+   "name": "Anne L'Huillier",
+   "qid": "Q565544",
+   "cells": {
+    "birth_year": [
+     "1958"
+    ],
+    "prize_year": [
+     "2023"
+    ]
+   }
+  },
+  {
+   "name": "Gérard Mourou",
+   "qid": "Q556543",
+   "cells": {
+    "birth_year": [
+     "1944"
+    ],
+    "prize_year": [
+     "2018"
+    ]
+   }
+  },
+  {
+   "name": "Hans Bethe",
+   "qid": "Q155794",
+   "cells": {
+    "birth_year": [
+     "1906"
+    ],
+    "prize_year": [
+     "1967"
+    ]
+   }
+  },
+  {
+   "name": "Henri Becquerel",
+   "qid": "Q41269",
+   "cells": {
+    "birth_year": [
+     "1852"
+    ],
+    "prize_year": [
+     "1903"
+    ]
+   }
+  },
+  {
+   "name": "Jean Perrin",
+   "qid": "Q134085",
+   "cells": {
+    "birth_year": [
+     "1870"
+    ],
+    "prize_year": [
+     "1926"
+    ]
+   }
+  },
+  {
+   "name": "Louis Néel",
+   "qid": "Q155781",
+   "cells": {
+    "birth_year": [
+     "1904"
+    ],
+    "prize_year": [
+     "1970"
+    ]
+   }
+  },
+  {
+   "name": "Louis de Broglie",
+   "qid": "Q83331",
+   "cells": {
+    "birth_year": [
+     "1892"
+    ],
+    "prize_year": [
+     "1929"
+    ]
+   }
+  },
+  {
+   "name": "Michel Devoret",
+   "qid": "Q26703310",
+   "cells": {
+    "birth_year": [
+     "1953"
+    ],
+    "prize_year": [
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "Pierre Curie",
+   "qid": "Q37463",
+   "cells": {
+    "birth_year": [
+     "1859"
+    ],
+    "prize_year": [
+     "1903"
+    ]
+   }
+  },
+  {
+   "name": "Pierre-Gilles de Gennes",
+   "qid": "Q187224",
+   "cells": {
+    "birth_year": [
+     "1932"
+    ],
+    "prize_year": [
+     "1991"
+    ]
+   }
+  }
+ ],
+ "album-rem": [
+  {
+   "name": "Accelerate (R.E.M. album)",
+   "qid": "Q338681",
+   "cells": {
+    "release_year": [
+     "2008"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Around the Sun",
+   "qid": "Q698493",
+   "cells": {
+    "release_year": [
+     "2004"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Automatic for the People",
+   "qid": "Q782550",
+   "cells": {
+    "release_year": [
+     "1992"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Collapse into Now",
+   "qid": "Q1108910",
+   "cells": {
+    "release_year": [
+     "2011"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records",
+     "Warner Records"
+    ]
+   }
+  },
+  {
+   "name": "Document (album)",
+   "qid": "Q904490",
+   "cells": {
+    "release_year": [
+     "1987"
+    ],
+    "label": [
+     "I.R.S. Records",
+     "IRS Records"
+    ]
+   }
+  },
+  {
+   "name": "Fables of the Reconstruction",
+   "qid": "Q338300",
+   "cells": {
+    "release_year": [
+     "1985"
+    ],
+    "label": [
+     "I.R.S. Records",
+     "IRS Records"
+    ]
+   }
+  },
+  {
+   "name": "Green (R.E.M. album)",
+   "qid": "Q920586",
+   "cells": {
+    "release_year": [
+     "1988"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Lifes Rich Pageant",
+   "qid": "Q2069748",
+   "cells": {
+    "release_year": [
+     "1986"
+    ],
+    "label": [
+     "I.R.S. Records",
+     "IRS Records"
+    ]
+   }
+  },
+  {
+   "name": "Monster (R.E.M. album)",
+   "qid": "Q1457873",
+   "cells": {
+    "release_year": [
+     "1994"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Murmur (album)",
+   "qid": "Q904480",
+   "cells": {
+    "release_year": [
+     "1983"
+    ],
+    "label": [
+     "I.R.S. Records",
+     "IRS Records"
+    ]
+   }
+  },
+  {
+   "name": "New Adventures in Hi-Fi",
+   "qid": "Q1508334",
+   "cells": {
+    "release_year": [
+     "1996"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Out of Time (album)",
+   "qid": "Q284854",
+   "cells": {
+    "release_year": [
+     "1991"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Reckoning (R.E.M. album)",
+   "qid": "Q2069740",
+   "cells": {
+    "release_year": [
+     "1984"
+    ],
+    "label": [
+     "I.R.S. Records",
+     "IRS Records"
+    ]
+   }
+  },
+  {
+   "name": "Reveal (R.E.M. album)",
+   "qid": "Q961275",
+   "cells": {
+    "release_year": [
+     "2001"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  },
+  {
+   "name": "Up (R.E.M. album)",
+   "qid": "Q1459277",
+   "cells": {
+    "release_year": [
+     "1998"
+    ],
+    "label": [
+     "Warner Bros. Records",
+     "Warner Brothers Records"
+    ]
+   }
+  }
+ ],
+ "office-president-of-south-korea": [
+  {
+   "name": "Choi Kyu-hah",
+   "qid": "Q313350",
+   "cells": {
+    "birth_year": [
+     "1919"
+    ],
+    "start_year": [
+     "1979"
+    ]
+   }
+  },
+  {
+   "name": "Chun Doo-hwan",
+   "qid": "Q14362",
+   "cells": {
+    "birth_year": [
+     "1931"
+    ],
+    "start_year": [
+     "1980"
+    ]
+   }
+  },
+  {
+   "name": "Hwang Kyo-ahn",
+   "qid": "Q12625765",
+   "cells": {
+    "birth_year": [
+     "1957"
+    ],
+    "start_year": [
+     "2016"
+    ]
+   }
+  },
+  {
+   "name": "Kim Dae-jung",
+   "qid": "Q45785",
+   "cells": {
+    "birth_year": [
+     "1924",
+     "1925"
+    ],
+    "start_year": [
+     "1998"
+    ]
+   }
+  },
+  {
+   "name": "Kim Young-sam",
+   "qid": "Q165210",
+   "cells": {
+    "birth_year": [
+     "1927"
+    ],
+    "start_year": [
+     "1993"
+    ]
+   }
+  },
+  {
+   "name": "Lee Jae Myung",
+   "qid": "Q12612463",
+   "cells": {
+    "birth_year": [
+     "1963"
+    ],
+    "start_year": [
+     "2025"
+    ]
+   }
+  },
+  {
+   "name": "Lee Myung-bak",
+   "qid": "Q14342",
+   "cells": {
+    "birth_year": [
+     "1941"
+    ],
+    "start_year": [
+     "2008"
+    ]
+   }
+  },
+  {
+   "name": "Moon Jae-in",
+   "qid": "Q21001",
+   "cells": {
+    "birth_year": [
+     "1953"
+    ],
+    "start_year": [
+     "2017"
+    ]
+   }
+  },
+  {
+   "name": "Park Chung Hee",
+   "qid": "Q14356",
+   "cells": {
+    "birth_year": [
+     "1917"
+    ],
+    "start_year": [
+     "1962"
+    ]
+   }
+  },
+  {
+   "name": "Park Geun-hye",
+   "qid": "Q138048",
+   "cells": {
+    "birth_year": [
+     "1952"
+    ],
+    "start_year": [
+     "2013"
+    ]
+   }
+  },
+  {
+   "name": "Roh Moo-hyun",
+   "qid": "Q14345",
+   "cells": {
+    "birth_year": [
+     "1946"
+    ],
+    "start_year": [
+     "2003"
+    ]
+   }
+  },
+  {
+   "name": "Roh Tae-woo",
+   "qid": "Q242651",
+   "cells": {
+    "birth_year": [
+     "1932"
+    ],
+    "start_year": [
+     "1988"
+    ]
+   }
+  },
+  {
+   "name": "Syngman Rhee",
+   "qid": "Q171684",
+   "cells": {
+    "birth_year": [
+     "1875"
+    ],
+    "start_year": [
+     "1948"
+    ]
+   }
+  },
+  {
+   "name": "Yoon Suk Yeol",
+   "qid": "Q16090635",
+   "cells": {
+    "birth_year": [
+     "1960"
+    ],
+    "start_year": [
+     "2022"
+    ]
+   }
+  },
+  {
+   "name": "Yun Po-sun",
+   "qid": "Q192049",
+   "cells": {
+    "birth_year": [
+     "1897"
+    ],
+    "start_year": [
+     "1960"
+    ]
+   }
+  }
+ ],
+ "nobel-peace-the-united-states": [
+  {
+   "name": "Al Gore",
+   "qid": "Q19673",
+   "cells": {
+    "birth_year": [
+     "1948"
+    ],
+    "prize_year": [
+     "2007"
+    ]
+   }
+  },
+  {
+   "name": "Barack Obama",
+   "qid": "Q76",
+   "cells": {
+    "birth_year": [
+     "1961"
+    ],
+    "prize_year": [
+     "2009"
+    ]
+   }
+  },
+  {
+   "name": "Charles G. Dawes",
+   "qid": "Q184565",
+   "cells": {
+    "birth_year": [
+     "1865"
+    ],
+    "prize_year": [
+     "1925"
+    ]
+   }
+  },
+  {
+   "name": "Cordell Hull",
+   "qid": "Q202979",
+   "cells": {
+    "birth_year": [
+     "1871"
+    ],
+    "prize_year": [
+     "1945"
+    ]
+   }
+  },
+  {
+   "name": "Elihu Root",
+   "qid": "Q220619",
+   "cells": {
+    "birth_year": [
+     "1845"
+    ],
+    "prize_year": [
+     "1912"
+    ]
+   }
+  },
+  {
+   "name": "Emily Greene Balch",
+   "qid": "Q215139",
+   "cells": {
+    "birth_year": [
+     "1867"
+    ],
+    "prize_year": [
+     "1946"
+    ]
+   }
+  },
+  {
+   "name": "Frank B. Kellogg",
+   "qid": "Q193009",
+   "cells": {
+    "birth_year": [
+     "1856"
+    ],
+    "prize_year": [
+     "1929"
+    ]
+   }
+  },
+  {
+   "name": "George C. Marshall",
+   "qid": "Q151414",
+   "cells": {
+    "birth_year": [
+     "1880"
+    ],
+    "prize_year": [
+     "1953"
+    ]
+   }
+  },
+  {
+   "name": "Jane Addams",
+   "qid": "Q180989",
+   "cells": {
+    "birth_year": [
+     "1860"
+    ],
+    "prize_year": [
+     "1931"
+    ]
+   }
+  },
+  {
+   "name": "Jimmy Carter",
+   "qid": "Q23685",
+   "cells": {
+    "birth_year": [
+     "1924"
+    ],
+    "prize_year": [
+     "2002"
+    ]
+   }
+  },
+  {
+   "name": "Jody Williams",
+   "qid": "Q211239",
+   "cells": {
+    "birth_year": [
+     "1950"
+    ],
+    "prize_year": [
+     "1997"
+    ]
+   }
+  },
+  {
+   "name": "John Mott",
+   "qid": "Q159726",
+   "cells": {
+    "birth_year": [
+     "1865"
+    ],
+    "prize_year": [
+     "1946"
+    ]
+   }
+  },
+  {
+   "name": "Linus Pauling",
+   "qid": "Q48983",
+   "cells": {
+    "birth_year": [
+     "1901"
+    ],
+    "prize_year": [
+     "1962"
+    ]
+   }
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "qid": "Q8027",
+   "cells": {
+    "birth_year": [
+     "1929"
+    ],
+    "prize_year": [
+     "1964"
+    ]
+   }
+  },
+  {
+   "name": "Nicholas Murray Butler",
+   "qid": "Q271517",
+   "cells": {
+    "birth_year": [
+     "1862"
+    ],
+    "prize_year": [
+     "1931"
+    ]
+   }
+  },
+  {
+   "name": "Norman Borlaug",
+   "qid": "Q154824",
+   "cells": {
+    "birth_year": [
+     "1914"
+    ],
+    "prize_year": [
+     "1970"
+    ]
+   }
+  },
+  {
+   "name": "Ralph Bunche",
+   "qid": "Q213500",
+   "cells": {
+    "birth_year": [
+     "1904"
+    ],
+    "prize_year": [
+     "1950"
+    ]
+   }
+  },
+  {
+   "name": "Theodore Roosevelt",
+   "qid": "Q33866",
+   "cells": {
+    "birth_year": [
+     "1858"
+    ],
+    "prize_year": [
+     "1906"
+    ]
+   }
+  },
+  {
+   "name": "Woodrow Wilson",
+   "qid": "Q34296",
+   "cells": {
+    "birth_year": [
+     "1856"
+    ],
+    "prize_year": [
+     "1919"
+    ]
+   }
+  }
+ ]
+}
