@@ -5,15 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lead Check: is that benchmark lead real?</title>
 <meta name="description" content="A 40-task toy benchmark that shows how often a small lead flips when you redraw the tasks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siddharth-14.github.io/lead-check/">
+<meta property="og:title" content="Lead Check: is that benchmark lead real?">
+<meta property="og:description" content="A 0.5-point lead flipped in 43% of redraws. A 40-task toy benchmark you can poke at.">
+<meta property="og:image" content="https://siddharth-14.github.io/lead-check/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="100 redraws of a 40-task benchmark. Hybrid leads in 57 and vector leads in 43.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='3' width='13' height='4' fill='%23257de0'/%3E%3Crect x='1' y='9' width='11' height='4' fill='%23f47230'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="wrap top">
-  <p class="name">Lead Check</p>
+  <div class="mast"><p class="name">Lead Check</p><a href="https://github.com/Siddharth-14/lead-check">Code on GitHub</a></div>
   <h1>Would this benchmark lead survive a different set of tasks?</h1>
-  <p class="intro">Three search setups, one small model, 40 list-finding tasks. Pick a gap to see what happens to it when the tasks are drawn again.</p>
+  <p class="answer">Often it wouldn't. In this 40-task test, a 0.5-point lead flipped in 43% of redraws, and even a 6.9-point lead was too close to call.</p>
+  <p class="intro">I ran three search setups through one small model. Pick a gap to see what happens to it when the tasks are drawn again.</p>
 </header>
 <main class="wrap">
   <noscript><p class="note">The charts need JavaScript. The scores are in <a href="data/scores.json">data/scores.json</a>.</p></noscript>
@@ -22,7 +32,8 @@
   <section id="board" aria-labelledby="h-board">
     <div class="text">
       <h2 id="h-board">Leaderboard</h2>
-      <p>Row F1 is the strict score: a row counts only if every cell in it is right. Entity F1 counts names found, and cell F1 counts single cells.</p>
+      <p>F1 is one score for two things: how much of the right answer was found, and how much of what came back was right. 100 is perfect.</p>
+      <p>Row F1 is the strict version: a row counts only if every cell in it is right. Entity F1 counts names found, and cell F1 counts single cells.</p>
       <p class="how"><b>How to read this:</b> each gap was redrawn 2,000 times. If the 95% interval includes zero, 40 tasks can't settle who is ahead.</p>
     </div>
     <div class="fig">
@@ -41,8 +52,9 @@
       <p>More tasks can separate a smaller gap. The curve uses how much the two setups disagreed on these 40 tasks. Only 40 was measured. Every other size is simulated from it.</p>
     </div>
     <div class="fig">
+      <div class="control inline"><label for="cmp-count">Comparing</label><select id="cmp-count" class="cmp"></select></div>
       <div class="control"><label for="n">Tasks in the benchmark</label><output id="n-out" for="n"></output>
-        <input type="range" id="n" min="10" max="800" step="1" value="547">
+        <input type="range" id="n" min="10" max="800" step="1" value="40">
         <div class="presets" id="presets" aria-label="Preset task counts"></div></div>
       <p id="count-say" class="say" aria-live="polite"></p>
       <div id="curve"></div>
@@ -68,6 +80,7 @@
       <p>The lenient grader gives each row the share of its cells that are right, with half credit for a near miss: one letter out, or a year out by one. The answers stay the same and only the marking changes.</p>
     </div>
     <div class="fig">
+      <div class="control inline"><label for="cmp-grader">Comparing</label><select id="cmp-grader" class="cmp"></select></div>
       <div class="seg" role="radiogroup" aria-label="Grader"><button role="radio" data-g="row">Strict</button><button role="radio" data-g="lenient">Lenient</button></div>
       <div id="grade-chart"></div>
       <p id="grade-say" class="say" aria-live="polite"></p>
@@ -83,7 +96,7 @@
     <div class="fig">
       <label for="own">Scores, two per line</label>
       <textarea id="own" rows="8" spellcheck="false" placeholder="0.62, 0.58&#10;1, 0&#10;0.40, 0.45"></textarea>
-      <div class="buttons"><button id="run" class="main">Check the lead</button><button id="example">Use my 40 tasks</button><button id="clear">Clear</button></div>
+      <div class="buttons"><button id="run" class="main">Check the lead</button><button id="example">Use my 40 tasks</button><button id="clear">Clear</button><button id="undo" hidden>Undo</button></div>
       <p id="own-msg" class="say" aria-live="polite"></p>
       <div id="own-chart"></div>
     </div>

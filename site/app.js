@@ -8,6 +8,8 @@ const signed = v => (v < 0 && pct(v) !== "0.0" ? "\u2212" : "+") + pct(Math.abs(
 const int = n => Math.round(n).toLocaleString("en-US");
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const verdict = sep => `<span class="verdict${sep ? " sep" : ""}">${sep ? "Lead holds" : "Too close to call"}</span>`;
+// A lead can flip rarely and still miss the bar, which reads like a contradiction without this line.
+const nearMiss = g => !g.separate && g.flip < .05 ? " To hold, a lead has to flip in fewer than about 2.5%, so this one just misses." : "";
 const svg = (w, h, body, label) => `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">${body}</svg>`;
 const wide = () => Math.max(300, Math.min(760, $("#board .fig").clientWidth));
 let S, picked = 0, grader = "row";
@@ -28,7 +30,8 @@ function drawBoard() {
       <span class="bar"><i style="width:calc((100% - 4.5rem) * ${x.mean / top});background:${color(x.setup)}"></i><span>${pct(x.mean)}</span></span>
       <span class="r">${pct(D[x.setup])}</span><span class="r">${pct(I[x.setup])}</span></div>`).join("");
   $("#gaps").innerHTML = S.gaps.row.map((g, i) => `<button class="gap" role="radio" data-i="${i}"><b>${NAME[g.leader]} over ${NAME[g.other].toLowerCase()}, ${signed(g.gap)} points</b>${verdict(g.separate)}
-      <span class="d">95% interval ${signed(g.lo)} to ${signed(g.hi)}. The order flips in ${pct(g.flip, 1)}% of redraws.</span></button>`).join("");
+      <span class="d">95% interval ${signed(g.lo)} to ${signed(g.hi)}. The order flips in ${pct(g.flip, 1)}% of redraws.${nearMiss(g)}</span></button>`).join("");
+  document.querySelectorAll(".cmp").forEach(c => { c.innerHTML = S.gaps.row.map((g, i) => `<option value="${i}">${NAME[g.leader]} and ${NAME[g.other].toLowerCase()}</option>`).join(""); c.addEventListener("change", () => pick(+c.value)); });
   $("#gaps").addEventListener("click", e => { const b = e.target.closest(".gap"); if (b) pick(+b.dataset.i); });
   arrows($("#gaps"), i => pick(i));
 }
@@ -41,6 +44,7 @@ function arrows(group, go) {
 function pick(i) {
   picked = i;
   document.querySelectorAll(".gap").forEach((b, k) => { b.setAttribute("aria-checked", k === i); b.tabIndex = k === i ? 0 : -1; });
+  document.querySelectorAll(".cmp").forEach(c => { c.value = i; });
   drawTally(); drawHist($("#hist"), diffs(gapNow().leader, gapNow().other, "row"), NAME[gapNow().leader], NAME[gapNow().other], color(gapNow().leader), color(gapNow().other));
   drawCount(); drawGrader();
 }
@@ -116,7 +120,7 @@ function drawGrader() {
   const g = gapNow(), a = g.leader, b = g.other, st = compare(diffs(a, b, "row")), le = compare(diffs(a, b, "lenient")), W = wide(), H = 150;
   document.querySelectorAll(".seg button").forEach(x => { x.setAttribute("aria-checked", x.dataset.g === grader); x.tabIndex = x.dataset.g === grader ? 0 : -1; });
   const lim = Math.max(...[st, le].flatMap(r => [Math.abs(r.lo), Math.abs(r.hi)])) * 1.12, L = 74, R = W - 10, x = v => L + (v + lim) / (2 * lim) * (R - L);
-  const row = (r, y, name, on) => `<g opacity="${on ? 1 : .38}"><text class="ink" x="0" y="${y + 5}">${name}</text><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><circle cx="${x(r.gap)}" cy="${y}" r="8" fill="${color(r.gap >= 0 ? a : b)}" stroke="var(--page)" stroke-width="2"/><text class="ink" x="${Math.abs(x(r.gap) - x(0)) < 24 ? x(0) + (r.gap < 0 ? -24 : 24) : x(r.gap)}" y="${y - 15}" text-anchor="middle">${signed(r.gap)}</text></g>`;
+  const row = (r, y, name, on) => `<g><text class="${on ? "ink" : ""}" x="0" y="${y + 5}">${name}</text><g opacity="${on ? 1 : .45}"><line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><circle cx="${x(r.gap)}" cy="${y}" r="8" fill="${color(r.gap >= 0 ? a : b)}" stroke="var(--page)" stroke-width="2"/></g><text class="${on ? "ink" : ""}" x="${Math.abs(x(r.gap) - x(0)) < 24 ? x(0) + (r.gap < 0 ? -24 : 24) : x(r.gap)}" y="${y - 15}" text-anchor="middle">${signed(r.gap)}</text></g>`;
   $("#grade-chart").innerHTML = svg(W, H, `<line x1="${x(0)}" x2="${x(0)}" y1="6" y2="118" stroke="var(--ink)" stroke-width="1.5"/>${row(st, 42, "Strict", grader === "row")}${row(le, 96, "Lenient", grader === "lenient")}
     <text x="${x(0)}" y="138" text-anchor="middle">No gap</text><text x="${L}" y="138">${NAME[b]} ahead</text><text x="${R}" y="138" text-anchor="end">${NAME[a]} ahead</text>`, `Gap between ${NAME[a]} and ${NAME[b]}: ${signed(st.gap)} strict, ${signed(le.gap)} lenient`);
   const now = grader === "row" ? st : le, avg = m => pct(mean(S.tasks.map(t => t.scores[m][grader])));
@@ -135,7 +139,7 @@ function runOwn() {
   const flip = mean(a) < mean(b), d = a.map((v, i) => (flip ? b[i] - v : v - b[i]) / k), [x, y] = flip ? ["B", "A"] : ["A", "B"];
   if (d.every(v => v === 0)) { msg.textContent = "Both columns are identical, so there's no gap to test."; return; }
   const r = drawHist(box, d, "System " + x, "System " + y, "var(--keyword)", "var(--vector)");
-  msg.innerHTML = `System ${x} leads by <b>${pct(r.gap)} points</b> over ${int(a.length)} tasks, and the order flips in ${pct(r.flip)}% of redraws.<br>${verdict(r.separate)}${a.length < 20 ? ". That's a small set, so treat the interval as rough." : ""}`;
+  msg.innerHTML = `System ${x} leads by <b>${pct(r.gap)} points</b> over ${int(a.length)} tasks, and the order flips in ${pct(r.flip)}% of redraws.${nearMiss(r)}<br>${verdict(r.separate)}${a.length < 20 ? ". That's a small set, so treat the interval as rough." : ""}`;
 }
 
 function drawLimits() {
@@ -150,14 +154,19 @@ function drawLimits() {
 async function start() {
   const res = await fetch("data/scores.json"); if (!res.ok) throw new Error("scores.json returned " + res.status);
   S = await res.json();
-  $("#presets").innerHTML = [[40, "40, measured"], [53, "53"], [200, "200"], [480, "480"], [547, "547, the size of ATLAS"]].map(([n, l]) => `<button data-n="${n}">${l}</button>`).join("");
+  $("#presets").innerHTML = [[40, "40, measured"], [100, "100"], [200, "200"], [400, "400"], [800, "800"]].map(([n, l]) => `<button data-n="${n}">${l}</button>`).join("");
   $("#presets").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("#n").value = b.dataset.n; drawCount(); } });
   $("#n").addEventListener("input", drawCount);
   document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => { grader = b.dataset.g; drawGrader(); }));
   arrows($(".seg"), i => { grader = ["row", "lenient"][i]; drawGrader(); });
   $("#run").addEventListener("click", runOwn);
-  $("#example").addEventListener("click", () => { const g = gapNow(); $("#own").value = S.tasks.map(t => `${t.scores[g.leader].row}, ${t.scores[g.other].row}`).join("\n"); runOwn(); });
-  $("#clear").addEventListener("click", () => { $("#own").value = ""; $("#own-msg").textContent = ""; $("#own-chart").innerHTML = ""; $("#own").focus(); });
+  // Both buttons replace what's in the box, so keep one step of undo.
+  let saved = null;
+  const replace = text => { const old = $("#own").value; if (old.trim() && old !== text) saved = { text: old, ran: !!$("#own-chart").innerHTML }; $("#own").value = text; $("#undo").hidden = !saved; };
+  $("#example").addEventListener("click", () => { const g = gapNow(); replace(S.tasks.map(t => `${t.scores[g.leader].row}, ${t.scores[g.other].row}`).join("\n")); runOwn(); });
+  $("#clear").addEventListener("click", () => { replace(""); $("#own-msg").textContent = ""; $("#own-chart").innerHTML = ""; $("#own").focus(); });
+  $("#undo").addEventListener("click", () => { const { text, ran } = saved; saved = null; $("#undo").hidden = true; $("#own").value = text; $("#own-msg").textContent = ""; $("#own-chart").innerHTML = ""; if (ran) runOwn(); $("#own").focus(); });
+  $("#own").addEventListener("input", () => { saved = null; $("#undo").hidden = true; });
   drawBoard(); drawCase(); drawMargins(); drawLimits();
   // Open on the closest race, because that is where a lead is easiest to misread.
   pick(S.gaps.row.reduce((m, g, i, all) => g.gap < all[m].gap ? i : m, 0));
